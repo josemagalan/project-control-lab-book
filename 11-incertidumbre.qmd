@@ -117,7 +117,7 @@ Un proyecto muy repetido tiene una banda del 80 % para el CPI entre 0,97 y 1,03.
 <details>
 <summary>**Ver la solución**</summary>
 
-En el repetido, investigar: está fuera de lo esperable. En el de investigación, seguir observando: 0,92 es un valor corriente. El semáforo trataría igual a los dos y no daría la alarma en ninguno, tampoco en el que la necesita.
+En el repetido, investigar: está fuera de lo esperable. En el de investigación, seguir observando: 0,92 es un valor corriente. El semáforo pondría a los dos en amarillo: trata igual al que necesita una alarma y al que no.
 </details>
 ::::
 
@@ -159,7 +159,7 @@ Está dentro de los dos, y es raro: lento y barato. En la figura cae por debajo 
 
 ## ¿Qué probabilidad hay de cumplir? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-incertidumbre-probabilidad}
 
-Las previsiones del capítulo [](#sec-proyectar){.capitulo} daban una cifra. Con las simulaciones se puede responder a otra pregunta: **de todas las ejecuciones que a estas alturas estaban como nosotros, ¿cuántas acabaron bien?**
+Las previsiones del capítulo [](#sec-proyectar){.capitulo} daban escenarios, cada uno con su condición, pero no decían cuál era más probable. Con las simulaciones se puede responder a otra pregunta: **de todas las ejecuciones que a estas alturas estaban como nosotros, ¿cuántas acabaron bien?**
 
 | Estado con la mitad del trabajo hecho | Acaba en 10 semanas | No pasa de 30.000 € |
 |:---|--:|--:|

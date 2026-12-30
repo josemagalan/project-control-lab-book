@@ -214,7 +214,7 @@ Además, todas permiten ganar valor **fuera de orden**: hacer lo caro y fácil a
 También queda fuera la **calidad**. Una estructura mal soldada gana el mismo valor que una buena hasta que alguien la rechaza. Por eso el criterio para dar un paquete por terminado debe incluir que se haya aceptado, no solo que se haya hecho. Si después hay que rehacerlo, se descuenta el valor ganado y se deja escrito por qué.
 
 ::: {.callout-tip .ejemplo #ejemplo-medir-incentivos title="Ejemplo reproducible · Empezar no es avanzar"}
-**Datos.** Electrona, al final del día 5, con la regla 50/50. Hay tres fabricaciones en curso: Y, al 13 %; Z, al 60 %, y X, al 11 %.
+**Datos.** Electrona, al final del día 5, con la regla 50/50. Hay tres fabricaciones en curso: Y, con 1/8 hecho (12,5 %); Z, al 60 %, y X, con 1/9 (11 %).
 
 **Predice.** ¿Cuánto valor ganan de más Y y X respecto a su avance real?
 

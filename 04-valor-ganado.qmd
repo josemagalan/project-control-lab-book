@@ -71,13 +71,15 @@ CV = +2.000 € y SV = +4.000 €: va adelantado y ha costado menos de lo pres
 
 ## Índices [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-valor-indices}
 
-Una variación de −3.000 € es enorme en una obra de 28.000 € y casi nada en una de 30 millones. Para comparar proyectos, o el mismo proyecto en dos fechas, se divide en lugar de restar. El libro muestra los índices con dos decimales, y el portal, con dos o tres, pero los dos calculan con todos. Si haces las cuentas a mano, conserva las fracciones hasta el final: 12.000/16.500 es mejor punto de partida que 0,73.
+Una variación de −3.000 € es enorme en una obra de 28.000 € y casi nada en una de 30 millones. Para comparar proyectos, o el mismo proyecto en dos fechas, se divide en lugar de restar.
 
 $$
 CPI = \frac{EV}{AC} = \frac{12.000}{15.000} = 0{,}80 \qquad\qquad SPI = \frac{EV}{PV} = \frac{12.000}{16.500} = 0{,}73
 $$
 
 El **índice de rendimiento del coste** (CPI) se lee así: por cada euro gastado se han hecho 80 céntimos de trabajo. El **índice de rendimiento del cronograma** (SPI): se ha hecho el 73 % del trabajo previsto para esta fecha. **Por debajo de 1**, el CPI avisa de que lo hecho ha costado más de lo presupuestado, y el SPI, de que hay menos hecho de lo previsto. ¿Cuál de los dos te haría revisar la fecha de entrega? Todavía ninguno: falta saber qué actividades van tarde.
+
+El libro muestra los índices con dos decimales, y el portal, con dos o tres, pero los dos calculan con todos. Si haces las cuentas a mano, conserva las fracciones hasta el final: 12.000/16.500 es mejor punto de partida que 0,73.
 
 Tres lecturas equivocadas son frecuentes:
 
@@ -146,17 +148,17 @@ La decoración no está en el PV, porque hoy no tocaba. Sí está en el EV y en 
 
 ## ¿Se puede salvar el presupuesto? [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-valor-tcpi}
 
-El CPI mira hacia atrás. El **índice de rendimiento para completar** (TCPI) mira hacia delante: ¿con qué eficiencia hay que hacer lo que falta para terminar con el dinero que queda?
+El CPI mira hacia atrás. Miremos ahora hacia delante. En la nave queda trabajo presupuestado en 16.000 € y quedan 13.000 €. ¿Con qué eficiencia hay que hacer lo que falta para terminar con ese dinero? Lo dice el **índice de rendimiento para completar** (TCPI):
 
 $$
 TCPI = \frac{BAC - EV}{BAC - AC} = \frac{28.000 - 12.000}{28.000 - 15.000} = \frac{16.000}{13.000} = 1{,}23
 $$
 
-Queda trabajo presupuestado en 16.000 € y quedan 13.000 €. Habría que hacer 1,23 € de trabajo con cada euro, cuando hasta ahora se han hecho 0,80. Es una mejora de más del 50 % (figura -@fig-valor-tcpi). Se puede escribir en un informe, pero hay que explicar qué va a cambiar para lograrlo.
+Habría que hacer 1,23 € de trabajo con cada euro, cuando hasta ahora se han hecho 0,80. Es una mejora de más del 50 % (figura -@fig-valor-tcpi). Se puede escribir en un informe, pero hay que explicar qué va a cambiar para lograrlo.
 
 ![El trabajo que falta en la nave, el dinero que queda y lo que ese dinero compraría al ritmo actual. Figura propia, generada con `figuras/04-figuras.py`.](figuras/04-tcpi.svg){#fig-valor-tcpi fig-alt="Tres barras de la nave en la semana 4. Trabajo que falta, 16.000 euros. Dinero que queda, 13.000 euros. Trabajo que compra ese dinero a 0,80 euros por euro, 10.400. Faltarían 5.600 euros de trabajo."}
 
-El TCPI es la mejor vacuna contra «ya recuperaremos». Cuanto más se tarda en reconocer el problema, más sube:
+El TCPI sirve para contestar a «ya recuperaremos». Cuanto más se tarda en reconocer el problema, más sube:
 
 | Semana | CPI | TCPI |
 |--:|--:|--:|

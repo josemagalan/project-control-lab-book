@@ -5,7 +5,7 @@
 ::: {.callout-warning .objetivos title="Objetivos del capítulo"}
 Al terminar el recorrido básico de este capítulo podrás:
 
-- explicar por qué un informe de gasto y otro de calendario, aunque los dos sean correctos, no bastan para saber cómo va un proyecto;
+- decir qué le falta a un informe de gasto y a otro de calendario para saber cómo va una obra;
 - justificar con un ejemplo por qué alcance, plazo y coste se controlan juntos;
 - separar la diferencia entre el gasto y el plan en dos partes: la que se debe al coste y la que se debe al avance;
 - explicar en qué se diferencia controlar un proyecto de controlar una operación repetitiva;
@@ -73,7 +73,7 @@ No van igual. Con el mismo dinero, la de al lado tiene hecha una semana más de 
 
 ## Por qué tiene que ser integrado [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-como-integrado}
 
-Antes de estudiar este tema, lo más habitual es controlar el tiempo por un lado y el coste por otro. También lo hacen muchas organizaciones, con el gasto en un departamento y el calendario en otro. ¿Qué se pierde?
+Quien no ha estudiado este tema suele pensar en controlar el tiempo por un lado y el coste por otro. También lo hacen muchas organizaciones, con el gasto en un departamento y el calendario en otro. ¿Qué se pierde?
 
 Lo primero que se pierde es **el diagnóstico**. Con los dos informes delante, tu obra y la de al lado eran la misma. Juntar los papeles encima de la mesa no arregla el problema, porque a los dos les falta el mismo dato. Hay otras dos razones.
 

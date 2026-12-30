@@ -36,7 +36,7 @@ Cuando ese plan se aprueba, se convierte en la **línea base**: la versión que 
 <details>
 <summary>**Ver el resultado**</summary>
 
-Dura 9 semanas: 3 de cimentación, 4 de estructura y 2 de montaje. La fabricación termina en la semana 5 y nadie la necesita hasta la 7, así que tiene 2 semanas de holgura. Las otras tres son críticas: si una se retrasa, se retrasa el proyecto.
+Dura 9 semanas: 3 de cimentación, 4 de estructura y 2 de montaje. La fabricación termina en la semana 5 y nadie la necesita hasta que acaba la 7, así que tiene 2 semanas de holgura. Las otras tres son críticas: si una se retrasa, se retrasa el proyecto.
 </details>
 :::
 

@@ -30,4 +30,4 @@ Las secciones están marcadas como Básico, Avanzado o Para saber más. El recor
 
 La segunda parte, «El portal en clase», es para el profesorado: un [recorrido por el portal](12-portal.qmd), los [ejercicios, el examen y Moodle](13-ejercicios.qmd) y cómo [preparar una asignatura](14-asignatura.qmd).
 
-Con poco tiempo, lee los capítulos 1, 4, 6 y 7, y resuelve algunas situaciones del 10. Al final hay una página de fórmulas, un glosario español–inglés y la lista de actividades. Si encuentras una errata, [cuéntanoslo](avisos.qmd#contacto). La edición en inglés está en preparación.
+Con poco tiempo, lee los capítulos 1, 4, 6 y 7, con las dos primeras secciones del 5 antes del 6, y resuelve algunas situaciones del 10. Al final hay una página de fórmulas, un glosario español–inglés y la lista de actividades. Si encuentras una errata, [cuéntanoslo](avisos.qmd#contacto). La edición en inglés está en preparación.

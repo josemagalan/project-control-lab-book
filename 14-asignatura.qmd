@@ -34,7 +34,7 @@ El recorrido básico está pensado para unas ocho sesiones de una hora.
 
 **Nivel avanzado.** El capítulo [](#sec-incertidumbre){.capitulo} queda fuera de las ocho sesiones. Encaja en un curso de máster o en un trabajo. Tiene su propio módulo, [Control con incertidumbre](https://josemagalan.github.io/project-control-lab/#v=risk&lang=es&ex=nave&at=4){target="_blank"}, separado del recorrido básico.
 
-**Con menos tiempo.** En cuatro sesiones caben los capítulos [](#sec-como){.capitulo}, [](#sec-valor){.capitulo}, [](#sec-proyectar){.capitulo} y [](#sec-localizar){.capitulo}, con las secciones básicas. El caso queda como trabajo.
+**Con menos tiempo.** En cuatro sesiones caben los capítulos [](#sec-como){.capitulo}, [](#sec-valor){.capitulo}, [](#sec-proyectar){.capitulo} y [](#sec-localizar){.capitulo}, con las secciones básicas. Antes del [](#sec-proyectar){.capitulo} hay que ver las dos primeras del [](#sec-tiempo){.capitulo}, porque las previsiones de plazo usan ES y SPI(t). El caso queda como trabajo.
 
 ## Dos clases, minuto a minuto {#sec-asignatura-clases}
 

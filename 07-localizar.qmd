@@ -28,7 +28,7 @@ La explicación está en la red (figura -@fig-localizar-red). La cimentación, l
 
 Es la **ceguera al camino crítico**, y afecta a todos los índices de los capítulos anteriores. Ninguno sabe qué actividad espera a cuál. La duración ganada tampoco: cambia el peso de cada actividad, no su posición en la red.
 
-Pasa en obras muy grandes. El aeropuerto internacional de Denver debía abrir en octubre de 1993. El sistema automático de equipajes no funcionaba, y sin equipajes no hay aeropuerto: abrió en febrero de 1995 [@gao1995]. Mientras esperaba, perdía entre 18 y 19 millones de dólares al mes [@gao1994].
+Que una sola pieza detenga todo lo demás pasa también en obras muy grandes. El aeropuerto internacional de Denver debía abrir en octubre de 1993. El sistema automático de equipajes no funcionaba, y sin equipajes no hay aeropuerto: abrió en febrero de 1995 [@gao1995]. Mientras esperaba, perdía entre 18 y 19 millones de dólares al mes [@gao1994].
 
 ::: {.callout-tip .ejemplo #ejemplo-localizar-ceguera title="Ejemplo reproducible · ¿Cuándo salta la alarma?"}
 **Datos.** El escenario anterior: 2 semanas de retraso en la cimentación y 1 de adelanto en la fabricación.

@@ -16,11 +16,7 @@ Al terminar el recorrido básico de este capítulo podrás:
 
 El SPI pregunta en vertical: *en esta fecha, ¿cuánto trabajo falta?* La respuesta sale en euros. La **programación ganada** (*earned schedule*, ES) mira la misma gráfica en horizontal y pregunta: **el trabajo que hoy está hecho, ¿cuándo debía estarlo?** La respuesta sale en semanas [@lipke2003].
 
-La figura -@fig-tiempo-mapa reúne las dos miradas en un proyecto que va tarde y sale caro. En vertical, en la fecha de hoy, están las desviaciones del capítulo [](#sec-valor){.capitulo}: SV, entre el valor ganado y el planificado, y CV, entre el valor ganado y el coste real. En horizontal, desde el valor ganado hasta la curva del plan, aparece la nueva: SV(t), el retraso medido en tiempo.
-
-![El mapa del valor ganado y la programación ganada: SV y CV se leen en dinero; ES y SV(t), en tiempo. Es un esquema, sin datos. Redibujada, con las siglas de este libro, a partir de la figura 1 de @santos2023 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es){target="_blank"}).](figuras/05-mapa.svg){#fig-tiempo-mapa fig-alt="Gráfico del coste frente al tiempo con tres curvas. La del valor planificado tiene forma de S y termina en el BAC. En la fecha de hoy, AT, el coste real está por encima de ella y el valor ganado, por debajo. La distancia vertical entre el valor ganado y el planificado es SV; entre el valor ganado y el coste real, CV. Desde el valor ganado de hoy, una línea horizontal llega a la curva del plan y baja al eje del tiempo: ahí termina la programación ganada, ES. Lo que falta hasta hoy es SV(t)."}
-
-Ahora con números. Volvamos a la nave en la semana 4. El valor ganado es de 12.000 €. ¿En qué momento preveía el plan tener hechos 12.000 €? En la tabla del capítulo [](#sec-plan){.capitulo}, al final de la semana 3. Entonces **ES = 3**: en cuatro semanas se ha hecho el trabajo de tres (figura -@fig-tiempo-es).
+Volvamos a la nave en la semana 4. El valor ganado es de 12.000 €. ¿En qué momento preveía el plan tener hechos 12.000 €? En la tabla del capítulo [](#sec-plan){.capitulo}, al final de la semana 3. Entonces **ES = 3**: en cuatro semanas se ha hecho el trabajo de tres (figura -@fig-tiempo-es).
 
 ![Cómo se lee la programación ganada. Desde el valor ganado de hoy se va en horizontal hasta la curva del plan y se baja al eje. Figura propia, generada con `figuras/05-figuras.py`.](figuras/05-es.svg){#fig-tiempo-es fig-alt="Curva del plan de la nave. Desde el punto del valor ganado, semana 4 y 12.000 euros, una línea horizontal hacia la izquierda corta la curva del plan en la semana 3. De ahí baja una vertical al eje, marcada ES = 3. La distancia horizontal entre 3 y 4 es SV(t), menos una semana."}
 
@@ -31,6 +27,10 @@ SV(t) = ES - AT = 3 - 4 = -1 \text{ semana} \qquad\qquad SPI(t) = \frac{ES}{AT} 
 $$
 
 La lectura es directa: **vamos una semana por detrás**, y cada semana de trabajo ha rendido como 0,75 semanas del plan.
+
+La figura -@fig-tiempo-mapa sirve de resumen: reúne las dos miradas en un proyecto cualquiera que va tarde y sale caro. En vertical, en la fecha de hoy, están las desviaciones del capítulo [](#sec-valor){.capitulo}: SV, entre el valor ganado y el planificado, y CV, entre el valor ganado y el coste real. En horizontal, desde el valor ganado hasta la curva del plan, está la que acabamos de calcular: SV(t), el retraso medido en tiempo.
+
+![El mapa del valor ganado y la programación ganada: SV y CV se leen en dinero; ES y SV(t), en tiempo. Es un esquema, sin datos. Redibujada, con las siglas de este libro, a partir de la figura 1 de @santos2023 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es){target="_blank"}).](figuras/05-mapa.svg){#fig-tiempo-mapa fig-alt="Gráfico del coste frente al tiempo con tres curvas. La del valor planificado tiene forma de S y termina en el BAC. En la fecha de hoy, AT, el coste real está por encima de ella y el valor ganado, por debajo. La distancia vertical entre el valor ganado y el planificado es SV; entre el valor ganado y el coste real, CV. Desde el valor ganado de hoy, una línea horizontal llega a la curva del plan y baja al eje del tiempo: ahí termina la programación ganada, ES. Lo que falta hasta hoy es SV(t)."}
 
 ¿Y si el plan alcanzaba ese valor a mitad de semana? Es lo habitual, y entonces se interpola. En la semana 5, EV = 16.200 €. El plan preveía 12.000 € en la semana 3 y 16.500 € en la 4, así que ES está entre las dos:
 
@@ -310,7 +310,7 @@ Para seguir el recorrido básico, continúa en el capítulo [](#sec-proyectar){.
 
 ## Ampliaciones [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas} {#sec-tiempo-ampliaciones}
 
-**Diez años después.** @lipke2013 hace balance de la programación ganada. Recoge estudios favorables, entre ellos simulaciones y datos de 64 proyectos de defensa, y admite límites: las previsiones empeoran en redes con muchas ramas en paralelo, y las paradas del trabajo distorsionan los índices en proyectos cortos. Es el balance de su propio autor, y conviene leerlo como tal.
+**Diez años después.** @lipke2013 hace balance de la programación ganada. Recoge estudios favorables, entre ellos simulaciones y datos de 64 proyectos de defensa, y admite límites: las previsiones empeoran en redes con muchas ramas en paralelo, y las paradas del trabajo distorsionan los índices en proyectos cortos. Es un balance escrito por el autor del método.
 
 **Otra «duración ganada».** Antes de la EDM ya existía un método llamado *earned duration*, el de Jacob, que multiplica AT por el SPI. Hereda los problemas del SPI. El portal lo incluye en el módulo de duración ganada para compararlo.
 
