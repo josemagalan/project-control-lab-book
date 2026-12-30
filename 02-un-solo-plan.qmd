@@ -254,6 +254,8 @@ En el tercer mes solo habrá una actividad en curso, y su avance será una estim
 - La holgura permite varias líneas base para el mismo proyecto, y el diagnóstico depende de cuál se aprobó.
 - La reserva para contingencias cubre riesgos identificados. La de gestión queda fuera de la línea base. Ninguna sirve para tapar una desviación.
 
+**El hilo del libro.** Si el presupuesto y el calendario no hablan de las mismas piezas, cada informe puede ser correcto y el conjunto no decir nada de la obra.
+
 **Puedes seguir cuando** sepas construir a mano la curva S de un proyecto de cuatro actividades y explicar qué pasa con ella si una actividad con holgura empieza más tarde.
 
 Para seguir el recorrido básico, continúa en el capítulo [](#sec-medir){.capitulo}: ya hay con qué comparar, falta saber cuánto se ha hecho.

@@ -242,6 +242,8 @@ Las falsas alarmas cuestan tiempo y, con el tiempo, hacen que nadie haga caso. L
 - El factor P avisa de que no se sigue el orden del plan.
 - Los umbrales fijos son una regla práctica. Un límite con fundamento necesita saber cuánta variación es normal.
 
+**El hilo del libro.** Un índice bueno y una entrega tarde caben en el mismo proyecto. Quien mira solo los índices pierde el orden del trabajo; quien mira solo la red no ve lo que cuesta.
+
 **Puedes seguir cuando** sepas explicar a alguien que solo mira índices por qué el proyecto de la figura -@fig-localizar-red va tarde.
 
 Para seguir el recorrido básico, continúa en el capítulo [](#sec-decidir){.capitulo}: sabemos dónde está el problema, toca decidir.

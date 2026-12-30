@@ -4,7 +4,7 @@
 
 El libro tiene 14 capítulos y 78 secciones. En la primera parte, 42 son de nivel [[Básico]{.largo}[B]{.corto}]{.nivel .basico}, 14 de nivel [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} y 9 de nivel [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas}. El **recorrido básico** son las secciones azules: se leen seguidas, capítulo a capítulo, sin las demás. Las avanzadas amplían el recorrido básico y suelen apoyarse en él; «Para saber más» cierra cada capítulo con lecturas y temas que el libro no desarrolla. La segunda parte, «El portal en clase», es para el profesorado: sus 13 secciones no llevan nivel.
 
-Las actividades —51 ejemplos reproducibles, 11 cajas «En el portal» y 64 ejercicios— están listadas en el [índice de actividades](actividades.qmd), por capítulo y por módulo del portal.
+Las actividades —51 ejemplos reproducibles, 11 cajas «En el portal» y 65 ejercicios— están listadas en el [índice de actividades](actividades.qmd), por capítulo y por módulo del portal.
 
 ## El libro de un vistazo {.unnumbered #vistazo}
 
@@ -19,12 +19,12 @@ Las actividades —51 ejemplos reproducibles, 11 cajas «En el portal» y 64 eje
 | [7. Lo que los índices no ven](07-localizar.qmd) | 3 | 2 | 1 | 5 | 1 | 5 |
 | [8. Decidir y cambiar](08-decidir.qmd) | 3 | 1 | 1 | 4 | 1 | 4 |
 | [9. Un caso completo: Electrona](09-electrona.qmd) | 5 | 0 | 0 | 5 | 0 | 5 |
-| [10. Interpretar situaciones](10-situaciones.qmd) | 5 | 0 | 0 | 2 | 1 | 14 |
+| [10. Interpretar situaciones](10-situaciones.qmd) | 5 | 0 | 0 | 2 | 1 | 15 |
 | [11. Control con incertidumbre](11-incertidumbre.qmd) | 0 | 6 | 1 | 5 | 1 | 6 |
 | [12. Un recorrido por el portal](12-portal.qmd) | — | — | — | 0 | 0 | 0 |
 | [13. Ejercicios, examen y Moodle](13-ejercicios.qmd) | — | — | — | 1 | 0 | 0 |
 | [14. Preparar una asignatura](14-asignatura.qmd) | — | — | — | 0 | 0 | 0 |
-| **Total** | **42** | **14** | **9** | **51** | **11** | **64** |
+| **Total** | **42** | **14** | **9** | **51** | **11** | **65** |
 
 ## 1. ¿Cómo va el proyecto? {.unnumbered #cap-1}
 

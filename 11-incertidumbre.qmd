@@ -288,6 +288,8 @@ Demasiado estrecha. Por separado, un retraso en una se compensa a menudo con un 
 - Lo que mueve el plazo y lo que mueve el coste pueden ser actividades distintas.
 - Todo depende del modelo de incertidumbre. Los supuestos se escriben al lado del resultado.
 
+**El hilo del libro.** El tiempo y el coste pueden parecer normales por separado. Solo juntos descubren al proyecto que ha ido rápido y caro.
+
 ## Ampliaciones [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas} {#sec-incertidumbre-ampliaciones}
 
 **Comparar límites.** @vanhoucke2019 repasa las tres familias de límites y sus variantes. Advierte de una dificultad que este capítulo comparte: quien dirige el proyecto no suele saber qué distribuciones son realistas.

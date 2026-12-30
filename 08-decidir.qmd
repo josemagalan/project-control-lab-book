@@ -216,6 +216,8 @@ Por ejemplo: si el BAC o la fecha final cambian sin un cambio de alcance registr
 - Un cambio aprobado no mueve los índices de lo ya hecho.
 - Una línea base nueva es legítima si reconoce la desviación, la aprueba quien corresponde y conserva la anterior.
 
+**El hilo del libro.** Lo que arregla una dimensión se suele pagar en otra: acortar cuesta dinero y ampliar el alcance cuesta dinero y tiempo. Quien decide mirando una sola se entera tarde del precio.
+
 **Puedes seguir cuando** sepas explicar por qué, al aprobar un cambio, el CPI debe quedarse como estaba.
 
 Para terminar el recorrido básico, el capítulo [](#sec-electrona){.capitulo} aplica todo lo anterior a un proyecto completo.

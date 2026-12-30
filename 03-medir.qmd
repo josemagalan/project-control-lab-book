@@ -246,6 +246,8 @@ Una posibilidad: datos recogidos y validados, 35 %; análisis con resultados rev
 - El esfuerzo continuo nunca va tarde. Sumado al resto, esconde retrasos.
 - Terminar incluye que el trabajo se haya aceptado.
 
+**El hilo del libro.** El mismo valor ganado entra en las cuentas del coste y en las del plazo. Si el avance se mide mal, las dos fallan a la vez.
+
 **Puedes seguir cuando** sepas decir, para un paquete de tu propia experiencia, qué regla usarías y cómo podría alguien engañarte con ella.
 
 Para seguir el recorrido básico, continúa en el capítulo [](#sec-valor){.capitulo}: con el plan, el avance y el gasto ya se puede calcular.

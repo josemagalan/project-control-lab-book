@@ -215,6 +215,8 @@ Con cuidado. El CPI baja en cada medición, así que suponer que se quedará en 
 - La programación ganada prevé mejor que el SPI en las simulaciones publicadas. Todos los métodos fallan más en redes muy paralelas.
 - La estabilidad del CPI a partir del 20 % no es una regla general.
 
+**El hilo del libro.** Una previsión de coste que cuenta con el ritmo normal y una de plazo que cuenta con recuperar tiempo no pueden cumplirse a la vez. Las dos se dan juntas y con los mismos supuestos.
+
 **Puedes seguir cuando** sepas dar dos previsiones para el mismo proyecto y explicar qué tendría que ser cierto para que se cumpliera cada una.
 
 Para seguir el recorrido básico, continúa en el capítulo [](#sec-localizar){.capitulo}. Las fórmulas de este han tratado el proyecto como un bloque, y eso esconde cosas.

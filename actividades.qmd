@@ -324,6 +324,7 @@ Aquí están todas las cajas de trabajo del libro. Los **ejemplos reproducibles*
 | [Ejercicio 10.12](10-situaciones.qmd#ejercicio-situaciones-tres-eac) | Tres previsiones, una historia | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejercicio 10.13](10-situaciones.qmd#ejercicio-situaciones-informe) | El informe completo | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejercicio 10.14](10-situaciones.qmd#ejercicio-situaciones-comite) | Cien palabras para el comité | [10.5](10-situaciones.qmd#sec-situaciones-decision) | Comparativa | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.15](10-situaciones.qmd#ejercicio-situaciones-nada) | ¿Y si no hacemos nada? | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [En el portal](10-situaciones.qmd#sec-situaciones-decision) | Exploración libre | [10.5](10-situaciones.qmd#sec-situaciones-decision) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
 
 ### 11. Control con incertidumbre {.unnumbered #a-cap-11}

@@ -291,6 +291,8 @@ La distinción entre las dos flechas que salen de «Decidir» es importante. Si 
 - El control es integrado porque mide alcance, plazo y coste sobre el mismo trabajo, relaciona las partes con el total y valora las decisiones en todas las dimensiones.
 - Controlar es un ciclo. Sin decisión no hay control, y cambiar la línea base no es la forma de corregir una desviación.
 
+**El hilo del libro.** Quien mira solo el gasto ve la misma cifra en tres obras distintas. Hace falta el trabajo hecho para distinguirlas.
+
 **Puedes seguir cuando** sepas inventar dos proyectos con el mismo gasto y el mismo plan, uno que va bien y otro que va mal, y explicar la diferencia.
 
 Para seguir el recorrido básico, continúa en el capítulo [](#sec-plan){.capitulo}, que construye la línea base con la que se compara todo lo demás.

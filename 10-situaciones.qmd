@@ -228,6 +228,18 @@ Para la reforma en la semana 7, la frase podría ser: «Va dos semanas tarde y a
 </details>
 ::::
 
+:::: {.callout-note .ejercicio #ejercicio-situaciones-nada title="Ejercicio · ¿Y si no hacemos nada?"}
+Una obra de 10 semanas y 50.000 €, con 5.000 € de trabajo previstos cada semana y una reserva para contingencias de 3.000 €. Al final de la semana 4, EV = 19.000 € y AC = 19.600 €. El retraso está en una actividad que aún tiene una semana de margen, y la red actualizada no mueve la entrega. En los ocho trabajos parecidos que ha hecho la empresa, el CPI a estas alturas estuvo entre 0,94 y 1,05. Alguien propone pagar 1.500 € en horas extra para recuperar el retraso. ¿Qué harías?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+No pagarlas, y seguir mirando. CPI = 0,97, dentro de lo que ha sido normal en trabajos parecidos. ES = 3,8 y SV(t) = −0,2 semanas, un día. Al ritmo actual, el coste final sería de unos 51.600 €, y el exceso cabe en la reserva. Las horas extra costarían casi lo mismo que ese exceso y no adelantarían la entrega ni un día, porque la actividad tiene margen.
+
+No hacer nada también es una decisión (capítulo [](#sec-decidir){.capitulo}). Se escribe, con la condición que la cambiaría: por ejemplo, que el margen baje de media semana o que el CPI caiga por debajo de 0,94. Con los mismos índices y el retraso en una actividad sin margen, la respuesta sería otra. El capítulo [](#sec-incertidumbre){.capitulo} explica cómo calcular qué es normal cuando no hay ocho trabajos parecidos.
+</details>
+::::
+
 ::: {.callout-note .en-app title="En el portal · Inventa tu situación"}
 [Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=nave&at=4){.explorar target="_blank"}
 
@@ -242,6 +254,9 @@ Para la reforma en la semana 7, la frase podría ser: «Va dos semanas tarde y a
 - Un salto en un índice acumulado casi siempre habla del dato o del plan. Mira el último periodo por separado.
 - Si dos índices de plazo discrepan, la diferencia dice qué tipo de actividades van tarde.
 - La previsión depende de la causa, y la causa no sale de la fórmula.
+- Una desviación dentro de lo normal y con margen se vigila. Actuar también cuesta.
+
+**El hilo del libro.** Muchas de estas situaciones engañan a quien mira una sola dimensión: un gasto bajo puede ser un retraso y un índice bueno, un dato que falta. Las cinco preguntas obligan a mirarlas todas.
 
 **Puedes seguir cuando**, ante un índice malo, lo primero que hagas sea una pregunta y no un diagnóstico.
 

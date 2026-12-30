@@ -302,6 +302,8 @@ Van tarde actividades caras que pesan poco en duración, es decir, caras y corta
 - La duración ganada pesa por la duración. También puede engañar, porque durar más no es ser más importante.
 - Comparar SPI(t) y DPI informa más que elegir uno.
 
+**El hilo del libro.** El SPI mira el plazo a través del dinero y acaba en 1 aunque se entregue tarde. Medir el plazo en tiempo lo arregla, pero no dice cuánto ha costado: el CPI sigue haciendo falta.
+
 **Puedes seguir cuando** sepas obtener ES a partir de una tabla de valores planificados y explicar con un ejemplo qué ve el DPI que no ve el SPI(t).
 
 Para seguir el recorrido básico, continúa en el capítulo [](#sec-proyectar){.capitulo}: ya sabemos cómo va, falta saber cómo acabará.

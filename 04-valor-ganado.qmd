@@ -356,6 +356,8 @@ Una posible redacción: «Lo hecho vale 16.350 € de los 21.000 previstos y ha
 - Los umbrales de los semáforos son convenciones.
 - Un informe separa el hecho, la explicación y la consecuencia. La explicación exige bajar a las actividades.
 
+**El hilo del libro.** Mirando solo el gasto, una obra que va tarde puede parecer un ahorro. Mirando solo el avance, una que cumple a fuerza de gastar de más puede parecer un éxito.
+
 **Puedes seguir cuando** sepas calcular a mano los índices de un proyecto de cuatro actividades a partir de su plan, sus partes y sus facturas, y explicar por qué el SPI de un proyecto terminado no informa de nada.
 
 Para seguir el recorrido básico, continúa en el capítulo [](#sec-tiempo){.capitulo}, donde el plazo se mide por fin en tiempo.

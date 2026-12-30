@@ -273,6 +273,8 @@ Lo que se puede llevar a otro proyecto:
 - La línea base se cambia cuando cambia el proyecto, no cuando molesta.
 - Un informe termina con una decisión.
 
+**El hilo del libro.** Mirando solo el coste, el día 5 no pasaba nada: CPI = 1,00. Mirando solo el SPI(t), el día 10 la entrega se iba al 22. Mirando solo el alcance, el ensayo era una tarea más, sin efecto en la fecha. Las tres lecturas llevaban a una mala decisión.
+
 ## Referencias del capítulo {.unnumbered #referencias}
 
 Este capítulo no cita fuentes nuevas. Aplica lo visto en los anteriores.
