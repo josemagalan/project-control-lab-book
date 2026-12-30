@@ -82,21 +82,27 @@ book:
   language: es
   chapters:
     - index.qmd
-    - 01-como-va.qmd
-    - 02-un-solo-plan.qmd
-    - 03-medir.qmd
-    - 04-valor-ganado.qmd
-    - 05-tiempo.qmd
-    - 06-proyectar.qmd
-    - 07-localizar.qmd
-    - 08-decidir.qmd
-    - 09-electrona.qmd
-    - 10-situaciones.qmd
-    - 11-incertidumbre.qmd
+    - part: "Teoría y práctica"
+      chapters:
+        - 01-como-va.qmd
+        - 02-un-solo-plan.qmd
+        - 03-medir.qmd
+        - 04-valor-ganado.qmd
+        - 05-tiempo.qmd
+        - 06-proyectar.qmd
+        - 07-localizar.qmd
+        - 08-decidir.qmd
+        - 09-electrona.qmd
+        - 10-situaciones.qmd
+        - 11-incertidumbre.qmd
+    - part: "El portal en clase"     # secciones sin nivel; filtros/indices.py lo sabe por este nombre
+      chapters:
+        - 12-portal.qmd
+        - 13-ejercicios.qmd
+        - 14-asignatura.qmd
   appendices:
     - a-formulas.qmd
     - b-glosario.qmd
-    - b-docentes.qmd
     - actividades.qmd
     - avisos.qmd
 

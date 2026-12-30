@@ -1,0 +1,84 @@
+# Un recorrido por el portal {#sec-portal}
+
+**Portal:** la página [Para el profesorado](https://josemagalan.github.io/project-control-lab/#v=teach&lang=es){target="_blank"}, con diez cosas que se pueden hacer en clase.
+
+::: {.callout-important .objetivos title="Para qué sirve este capítulo"}
+Para saber en diez minutos qué hay en el portal y cómo llevarlo a clase. Al terminar sabrás:
+
+- qué módulo usar para cada tema;
+- proyectar un módulo y guardar sus gráficos;
+- preparar un enlace que abra exactamente lo que quieres enseñar.
+:::
+
+La primera parte del libro usa el portal ejemplo a ejemplo. Esta segunda parte es para quien da la asignatura. No repite la teoría.
+
+## Doce módulos y uno más {#sec-portal-modulos}
+
+El portal funciona en el navegador, en español y en inglés, sin instalar nada ni crear una cuenta. Los módulos están en cinco bloques, y dentro de cada uno el menú lleva al anterior, al siguiente y al capítulo del libro.
+
+| Módulo | Pregunta | Capítulo |
+|:---|:-----|:-:|
+| 01 ¿Cómo va el proyecto? | ¿Qué dato falta? | [](#sec-como){.capitulo} |
+| 02 Línea base | ¿Con qué se compara? | [](#sec-plan){.capitulo} |
+| 03 Medir el avance | ¿Cuánto está hecho? | [](#sec-medir){.capitulo} |
+| 04 Valor ganado | ¿Cuánto nos desviamos? | [](#sec-valor){.capitulo} |
+| 05 Programación ganada | ¿Cuántas semanas son? | [](#sec-tiempo){.capitulo} |
+| 06 Duración ganada | ¿Y sin pasar por el dinero? | [](#sec-tiempo){.capitulo} |
+| 07 Comparativa en el tiempo | ¿Cuál avisa antes? | [](#sec-tiempo){.capitulo} |
+| 08 Proyectar | ¿Cómo acabará? | [](#sec-proyectar){.capitulo} |
+| 09 Localizar el problema | ¿Dónde está el problema? | [](#sec-localizar){.capitulo} |
+| 10 Decidir | ¿Qué hacemos? | [](#sec-decidir){.capitulo} |
+| 11 De los datos a los índices | ¿De dónde salen los números? | [](#sec-valor){.capitulo} |
+| 12 Práctica | ¿Sabes hacerlo solo? | [](#sec-situaciones){.capitulo} |
+| 12+1 Control con incertidumbre | ¿Es normal esta desviación? | [](#sec-incertidumbre){.capitulo} |
+
+: Los módulos del portal. {#tbl-portal-modulos}
+
+El último queda fuera del recorrido básico. Por eso los módulos son 12+1, como contaba Ángel Nieto sus títulos mundiales.
+
+![La portada del portal. Captura generada con `figuras/12-capturas.cjs`.](figuras/12-portada.png){#fig-portal-portada fig-alt="Portada del Laboratorio de control de proyectos: a la izquierda, el título y los botones para empezar y para leer el libro; a la derecha, las curvas de la reforma de una oficina en la semana 7, con 1,7 semanas de retraso y 1.595 euros de sobrecoste."}
+
+## Proyectar en el aula {#sec-portal-proyectar}
+
+El botón **Proyectar**, arriba a la derecha en cada módulo, lo pone a pantalla completa, con letra más grande y sin menú general, introducción ni pie. Todo sigue funcionando: se pueden mover la fecha de control y las barras. Se sale con Esc.
+
+![El módulo de valor ganado en modo proyector. Captura generada con `figuras/12-capturas.cjs`.](figuras/12-proyector.png){#fig-portal-proyector fig-alt="Módulo Valor ganado en modo proyector: letra grande, los selectores de proyecto y unidad, la fecha de control en la semana 7 y el comienzo del Gantt de la reforma."}
+
+Dos costumbres ayudan:
+
+- **Preguntar antes de mover.** Con la reforma en la semana 7, pregunta qué pasará con el SPI en la 12. Después mueve la fecha.
+- **Dejar que falte un dato.** El primer módulo enseña el gasto y el plan, y esconde el trabajo hecho hasta que alguien lo pide.
+
+## Los gráficos, en tus apuntes {#sec-portal-graficos}
+
+**Descargar gráficos**, junto a «Proyectar», enumera los que hay en la pantalla y guarda cada uno en dos formatos. El SVG no pierde calidad al ampliarlo y se puede retocar. El PNG sirve para cualquier documento y tiene el doble de tamaño que en pantalla. Los dos llevan su leyenda y el fondo blanco, aunque uses el portal en modo oscuro.
+
+## Todo cabe en un enlace {#sec-portal-enlace}
+
+El portal no guarda nada en un servidor. Lo que ves está en la dirección: el módulo, el proyecto, la fecha, las opciones y el idioma. Para compartirlo, cópiala. Así están hechos los enlaces de este libro.
+
+También se puede escribir a mano. Este abre la reforma en la semana 7:
+
+`https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=7`
+
+| Parámetro | Qué fija | Ejemplos |
+|:--|:----|:-----|
+| `v` | La página | `evm`, `es`, `edm`, `compare`, `forecast`, `path`, `decide`, `data`, `risk`, `practice`, `exam`, `teach` |
+| `lang` | El idioma | `es`, `en` |
+| `p` | El proyecto, en valor ganado, programación ganada, duración ganada y comparativa | `late`, la reforma |
+| `ex` | El ejemplo, en los demás módulos | `nave`, `electrona`, `fence` |
+| `at` | La fecha de control | `7` |
+| `sol` | La solución, en «De los datos a los índices» | `0`, `1` |
+| `seed`, `lvl` | El número y el nivel de un ejercicio | `31`; `easy`, `medium`, `hard` |
+
+: Los parámetros más útiles de la dirección. {#tbl-portal-parametros}
+
+Si escribes tu propio proyecto, viaja entero en la dirección, en el parámetro `c`. Quien reciba el enlace lo verá todo, también los nombres y los importes. No pongas datos reales que no quieras compartir.
+
+**Sin conexión.** El portal es una carpeta de archivos. Se puede descargar del [repositorio](https://github.com/josemagalan/project-control-lab) y abrir `index.html`. Los enlaces copiados desde esa copia solo funcionan en tu equipo.
+
+## Resumen {.unnumbered #resumen}
+
+- Doce módulos siguen el recorrido del libro y uno queda fuera.
+- «Proyectar» amplía un módulo y «Descargar gráficos» lo lleva a tus apuntes.
+- La dirección guarda lo que ves. Cópiala para compartirlo.

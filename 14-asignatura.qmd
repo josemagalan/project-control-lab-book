@@ -1,9 +1,22 @@
-# Para docentes {#sec-docentes}
+---
+aliases:
+  - b-docentes.html
+---
 
-El recorrido básico está pensado para unas ocho sesiones de una hora. Es una propuesta sin probar en clase.
+# Preparar una asignatura {#sec-asignatura}
+
+**Portal:** la página [Para el profesorado](https://josemagalan.github.io/project-control-lab/#v=teach&lang=es){target="_blank"}, que abre cada tramo de las dos clases de este capítulo.
+
+::: {.callout-important .objetivos title="Para qué sirve este capítulo"}
+Para decidir cuántas sesiones dedicar al control de proyectos y qué hacer en cada una. Hay un plan de ocho sesiones, otro de cuatro y el guion de dos clases. Son propuestas que no hemos probado en el aula.
+:::
+
+## Ocho sesiones, o cuatro {#sec-asignatura-sesiones}
+
+El recorrido básico está pensado para unas ocho sesiones de una hora.
 
 | Sesión | Capítulo | En clase | Trabajo previo o posterior |
-|:-:|---|---|---|
+|:-:|:-:|:------|:-----|
 | 1 | [](#sec-como){.capitulo} | Las tres obras: votar antes de calcular | Diagnósticos del portal |
 | 2 | [](#sec-plan){.capitulo} | Construir una línea base en parejas | Leer las secciones básicas |
 | 3 | [](#sec-medir){.capitulo} | Cada grupo mide el mismo proyecto con otra regla | Ejercicio del optimismo |
@@ -23,15 +36,42 @@ El recorrido básico está pensado para unas ocho sesiones de una hora. Es una p
 
 **Con menos tiempo.** En cuatro sesiones caben los capítulos [](#sec-como){.capitulo}, [](#sec-valor){.capitulo}, [](#sec-proyectar){.capitulo} y [](#sec-localizar){.capitulo}, con las secciones básicas. El caso queda como trabajo.
 
+## Dos clases, minuto a minuto {#sec-asignatura-clases}
+
+Si solo hay sitio para dos clases de 50 minutos, este guion va de la primera pregunta a saber dónde actuar. Cada enlace abre lo que se proyecta.
+
+| Minutos | Clase 1. Del gasto a los índices | Para preguntar |
+|:-:|:-----|:-----|
+| 0–10 | [Las tres obras](https://josemagalan.github.io/project-control-lab/#v=start&lang=es){target="_blank"}. Se vota antes de calcular | Se ha gastado menos de lo previsto. ¿Va bien la obra? |
+| 10–20 | [Medir con cinco reglas](https://josemagalan.github.io/project-control-lab/#v=measure&lang=es){target="_blank"} | ¿Cuánto está hecho de una actividad a medias? |
+| 20–40 | [La reforma en la semana 7](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=7){target="_blank"} | ¿El coste real se compara con PV o con EV? |
+| 40–50 | Para casa: [los partes y las facturas](https://josemagalan.github.io/project-control-lab/#v=data&lang=es&ex=fence){target="_blank"} | ¿Cuenta un material comprado y sin colocar? |
+
+: Primera clase. {#tbl-asignatura-clase1}
+
+| Minutos | Clase 2. Del dinero al tiempo, y a la decisión | Para preguntar |
+|:-:|:-----|:-----|
+| 0–10 | [La reforma en la semana 12](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=12){target="_blank"} | El SPI ha subido de 0,78 a 0,87. ¿Está recuperando plazo? |
+| 10–25 | [ES en la semana 7](https://josemagalan.github.io/project-control-lab/#v=es&lang=es&p=late&at=7){target="_blank"}, a mano | ¿Cuándo preveía el plan tener hecho lo de hoy? |
+| 25–38 | [Proyectar](https://josemagalan.github.io/project-control-lab/#v=forecast&lang=es){target="_blank"} con varios supuestos | ¿Qué tendría que ser cierto? |
+| 38–47 | [Localizar el problema](https://josemagalan.github.io/project-control-lab/#v=path&lang=es){target="_blank"} | ¿Qué actividad en curso mueve la entrega? |
+| 47–50 | Para casa: [un ejercicio con corrección](https://josemagalan.github.io/project-control-lab/#v=practice&lang=es&lvl=easy&b=evm.es){target="_blank"} | |
+
+: Segunda clase. {#tbl-asignatura-clase2}
+
+La pregunta que abre la segunda clase tiene trampa. No recupera plazo: el SPI(t) sigue en 0,75, y la reforma acabó tres semanas tarde (capítulo [](#sec-tiempo){.capitulo}).
+
+## Lo que cuesta entender {#sec-asignatura-errores}
+
 **Tres ideas que suelen resistirse.** Son una hipótesis nuestra, no un dato medido.
 
 - Comparar el gasto con el plan y llamarlo sobrecoste. La sesión 1 va contra ella.
 - Creer que SPI = 1 significa «a tiempo». Funciona bien enseñar el final de la reforma antes de explicar ES.
 - Tomar una previsión por un resultado. Pide siempre qué tendría que ser cierto para que se cumpliera.
 
-**Enlaces.** Cada enlace al portal fija el proyecto, la fecha y las opciones. Se pueden copiar en un campus virtual o en una hoja de ejercicios. El portal también genera casos y prácticas con corrección, y no guarda datos de quien lo usa.
+La corrección de la práctica nombra otros errores: la división al revés, la resta cambiada de orden o usar ES sin sus decimales. La página [Para el profesorado](https://josemagalan.github.io/project-control-lab/#v=teach&lang=es){target="_blank"} dice en qué módulo se ve cada uno.
 
-**El informe para el comité.** El último ejercicio del capítulo [](#sec-situaciones){.capitulo} ocupa unos quince minutos en clase. Es una adaptación de la actividad que propone Dan McCreary con su [visualización del valor ganado](https://dmccreary.github.io/information-systems/sims/evm-variance-visualization/){target="_blank"}, en inglés, que muestra tres proyectos mes a mes.
+## Tres actividades para el aula {#sec-asignatura-actividades}
 
 **Las reuniones de hito.** Una idea de DELIVER! [@wangenheim2012] que se puede llevar al portal sin tablero ni dados. Por parejas, se abre la reforma en la [semana 3](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=3){target="_blank"}. Cada pareja escribe cuándo acabará y cuánto costará, y solo entonces pasa a la [semana 6](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=6){target="_blank"}, a la [9](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=9){target="_blank"} y a la [12](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=12){target="_blank"}. Al final se compara con lo que ocurrió: 13 semanas y 32.552 €.
 
@@ -48,7 +88,9 @@ Para cerrar: ¿qué previsión se acercó antes? ¿Qué se sabía en la semana 3
 
 **El reparto de papeles del capítulo [](#sec-electrona){.capitulo}.** Dirección, control, taller y cliente. Se reparte la situación del día 10 y cada papel recibe solo su parte: el cliente no conoce el colchón, el taller no conoce la petición. Hay que llegar a un acuerdo en quince minutos y escribir el informe.
 
-## Otros recursos para enseñar control {.unnumbered #otros-recursos}
+**El informe para el comité.** El último ejercicio del capítulo [](#sec-situaciones){.capitulo} ocupa unos quince minutos en clase. Es una adaptación de la actividad que propone Dan McCreary con su [visualización del valor ganado](https://dmccreary.github.io/information-systems/sims/evm-variance-visualization/){target="_blank"}, en inglés, que muestra tres proyectos mes a mes.
+
+## Otros recursos para enseñar control {#sec-asignatura-recursos}
 
 Es el resultado de una búsqueda rápida, no una revisión. No hemos probado ninguno en clase. De @jaaska2023 y @castanon2023 solo hemos leído el resumen o la ficha.
 
@@ -64,7 +106,7 @@ De la experiencia de @vanhouckewauters2015 salen tres sugerencias. Los propios a
 - **Tabla y gráfica, las dos.** Los estudiantes de ingeniería decidieron mejor con tablas y los de escuelas de negocios, con gráficas.
 - **Anunciar que habrá imprevistos.** Quienes lo esperaban exploraron más opciones y obtuvieron mejores resultados.
 
-## Referencias {.unnumbered #referencias}
+## Referencias del capítulo {.unnumbered #referencias}
 
 ::: {.referencias-capitulo #refs}
 :::

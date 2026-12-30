@@ -1,0 +1,104 @@
+# Ejercicios, examen y Moodle {#sec-ejercicios}
+
+**Portal:** [Práctica](https://josemagalan.github.io/project-control-lab/#v=practice&lang=es){target="_blank"}, [Examen imprimible](https://josemagalan.github.io/project-control-lab/#v=exam&lang=es){target="_blank"} y [Preguntas para Moodle](https://josemagalan.github.io/project-control-lab/#v=moodle&lang=es){target="_blank"}.
+
+::: {.callout-important .objetivos title="Para qué sirve este capítulo"}
+Para dar ejercicios distintos a cada estudiante sin prepararlos a mano. Al terminar sabrás:
+
+- repartir un ejercicio por su número;
+- imprimir un examen con varios modelos, su solución y su rúbrica;
+- llevar un banco de preguntas a Moodle.
+:::
+
+Las tres páginas usan el mismo generador. Inventa un proyecto pequeño, comprueba que tiene sentido y calcula la solución con el mismo motor que los demás módulos.
+
+## Un ejercicio nuevo para cada estudiante {#sec-ejercicios-practica}
+
+Cada ejercicio de la práctica tiene un **número**, del 1 al 99.999. El mismo número, con el mismo nivel, da siempre el mismo ejercicio. Basta decir «el 31, nivel medio» para que toda la clase tenga los mismos datos.
+
+| Nivel | Actividades | Avance, en múltiplos de | Fecha de control |
+|:--|:-:|:-:|:----|
+| Fácil | 3 o 4 | 25 % | Antes del final previsto |
+| Medio | 4 a 6 | 10 % | Hasta el final previsto |
+| Difícil | 5 a 7 | 5 % | Puede pasar del final previsto |
+
+: Los tres niveles. {#tbl-ejercicios-niveles}
+
+Se elige qué calcular: valor ganado, programación ganada, duración ganada o las tres. La corrección va casilla a casilla, con un margen del 1 %, y hace dos cosas más:
+
+- **Reconoce errores típicos**, como la división al revés, la resta cambiada de orden o el SPI en lugar del SPI(t).
+- **Distingue el error arrastrado.** Si el EV está mal y el CPI se ha calculado bien con ese EV, lo dice.
+
+::: {.callout-tip .ejemplo #ejemplo-ejercicios-practica title="Ejemplo reproducible · Un error que se arrastra"}
+**Predice.** Alguien calcula mal el EV y hace bien todo lo demás. ¿Cuántas casillas más de valor ganado saldrán con otro número?
+
+[Abrir: el ejercicio 31, nivel fácil](https://josemagalan.github.io/project-control-lab/#v=practice&lang=es&seed=31&lvl=easy&b=evm&g=1){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Siete: SV, CV, CPI, SPI, EAC, ETC y TCPI usan el EV, directamente o a través del CPI. También la VAC, que sale del EAC. Son ocho, si no la has olvidado. Prueba a escribir un EV equivocado y mira qué dice la corrección en cada una.
+</details>
+:::
+
+## Un examen en papel {#sec-ejercicios-examen}
+
+El examen imprimible tiene hasta tres partes, y siempre suma 10 puntos:
+
+1. **Un problema**, con el plan, el avance y el gasto. Se completa una tabla de indicadores y se escriben las operaciones.
+2. **Preguntas de interpretación**, de cero a cinco, con una sola respuesta correcta.
+3. **Un informe** de cinco líneas para el cliente.
+
+| Partes | Problema | Interpretación | Informe |
+|:----|:-:|:-:|:-:|
+| Las tres | 5 | 3 | 2 |
+| Problema e interpretación | 7 | 3 | |
+| Problema e informe | 8 | | 2 |
+| Solo el problema | 10 | | |
+
+: Los puntos de cada parte. {#tbl-ejercicios-puntos}
+
+Para prepararlo:
+
+1. Elige la dificultad, los métodos y el número de preguntas.
+2. Elige de uno a cuatro **modelos**. Tienen la misma estructura y distintos datos.
+3. Decide si el enunciado lleva las fórmulas.
+4. Revisa la vista previa. Los datos salen de un generador: comprueba que el examen se ajusta a lo que has explicado.
+5. Pulsa **Imprimir enunciados** y, aparte, **Imprimir soluciones**. En la ventana de impresión también se puede guardar en PDF.
+
+![Las opciones del examen y el comienzo de un modelo. Captura generada con `figuras/12-capturas.cjs`.](figuras/13-examen.png){#fig-ejercicios-examen fig-alt="Página Examen imprimible: selectores de dificultad, modelos y preguntas de interpretación, número del examen, casillas de los métodos y botones para imprimir enunciados y soluciones; debajo empieza la vista previa del modelo A."}
+
+La **rúbrica** reparte los puntos del problema por igual entre las casillas y da por buena una casilla si el único error viene de un resultado anterior. En las preguntas, las respuestas erróneas no restan. En el informe se valora que no confunda el plazo con el coste, que dé una previsión con su cifra y que diga qué supone.
+
+**Guarda el número del examen y no compartas la dirección.** Con ella se vuelve a generar el mismo examen, y también sus soluciones.
+
+## Un banco para Moodle {#sec-ejercicios-moodle}
+
+La página de Moodle genera un archivo en formato Moodle XML con dos clases de preguntas: **calcular**, con una casilla por indicador, e **interpretar**, de opción múltiple. Hay tres niveles, y cada tipo y nivel queda en su propia categoría.
+
+1. Elige tipos, niveles y cuántos ejemplares quieres de cada uno, y descarga el banco.
+2. En Moodle, impórtalo en el banco de preguntas de tu curso, con el formato «Moodle XML».
+3. Añade al cuestionario una pregunta aleatoria de cada categoría. A cada estudiante le tocarán unos datos al azar: cuantos más ejemplares, menos coincidencias.
+4. Muestra la retroalimentación general solo al cerrar el cuestionario, porque lleva la solución.
+
+Antes de usarlo para calificar, haz un intento de prueba y revisa las puntuaciones. La página del portal explica los detalles, como la penalización de las respuestas erróneas.
+
+## ¿Cuál uso? {#sec-ejercicios-cual}
+
+| Para… | Usa |
+|:-----|:----|
+| Practicar en casa, con corrección inmediata | La práctica |
+| Trabajar en clase con los mismos datos | La práctica, con un número |
+| Evaluar las operaciones y la redacción | El examen en papel |
+| Evaluar a un grupo grande | El banco de Moodle |
+| Aprender a sacar PV, EV y AC de documentos | «De los datos a los índices» |
+
+: Qué usar en cada caso. {#tbl-ejercicios-cual}
+
+Ninguno de ellos sustituye a las situaciones del capítulo [](#sec-situaciones){.capitulo}. Calcular bien los índices no garantiza saber qué significan.
+
+## Resumen {.unnumbered #resumen}
+
+- Un número y un nivel bastan para repartir un ejercicio.
+- El examen se imprime con hasta cuatro modelos, solución y rúbrica.
+- El banco de Moodle reparte los datos al azar.

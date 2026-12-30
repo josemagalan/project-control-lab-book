@@ -2,9 +2,9 @@
 
 <!-- Archivo generado por filtros/indices.py en cada «quarto render» (pre-render). No lo edites a mano: los cambios se perderían. Para cambiar el contenido, cambia los capítulos; para cambiar el formato, cambia el script. -->
 
-El libro tiene 11 capítulos y 65 secciones. En la primera parte, 42 son de nivel [[Básico]{.largo}[B]{.corto}]{.nivel .basico}, 14 de nivel [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} y 9 de nivel [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas}. El **recorrido básico** son las secciones azules: se leen seguidas, capítulo a capítulo, sin las demás. Las avanzadas amplían el recorrido básico y suelen apoyarse en él; «Para saber más» cierra cada capítulo con lecturas y temas que el libro no desarrolla.
+El libro tiene 14 capítulos y 78 secciones. En la primera parte, 42 son de nivel [[Básico]{.largo}[B]{.corto}]{.nivel .basico}, 14 de nivel [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} y 9 de nivel [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas}. El **recorrido básico** son las secciones azules: se leen seguidas, capítulo a capítulo, sin las demás. Las avanzadas amplían el recorrido básico y suelen apoyarse en él; «Para saber más» cierra cada capítulo con lecturas y temas que el libro no desarrolla. La segunda parte, «El portal en clase», es para el profesorado: sus 13 secciones no llevan nivel.
 
-Las actividades —50 ejemplos reproducibles, 11 cajas «En el portal» y 64 ejercicios— están listadas en el [índice de actividades](actividades.qmd), por capítulo y por módulo del portal.
+Las actividades —51 ejemplos reproducibles, 11 cajas «En el portal» y 64 ejercicios— están listadas en el [índice de actividades](actividades.qmd), por capítulo y por módulo del portal.
 
 ## El libro de un vistazo {.unnumbered #vistazo}
 
@@ -21,7 +21,10 @@ Las actividades —50 ejemplos reproducibles, 11 cajas «En el portal» y 64 eje
 | [9. Un caso completo: Electrona](09-electrona.qmd) | 5 | 0 | 0 | 5 | 0 | 5 |
 | [10. Interpretar situaciones](10-situaciones.qmd) | 5 | 0 | 0 | 2 | 1 | 14 |
 | [11. Control con incertidumbre](11-incertidumbre.qmd) | 0 | 6 | 1 | 5 | 1 | 6 |
-| **Total** | **42** | **14** | **9** | **50** | **11** | **64** |
+| [12. Un recorrido por el portal](12-portal.qmd) | — | — | — | 0 | 0 | 0 |
+| [13. Ejercicios, examen y Moodle](13-ejercicios.qmd) | — | — | — | 1 | 0 | 0 |
+| [14. Preparar una asignatura](14-asignatura.qmd) | — | — | — | 0 | 0 | 0 |
+| **Total** | **42** | **14** | **9** | **51** | **11** | **64** |
 
 ## 1. ¿Cómo va el proyecto? {.unnumbered #cap-1}
 
@@ -120,3 +123,25 @@ Las actividades —50 ejemplos reproducibles, 11 cajas «En el portal» y 64 eje
 - [11.5 ¿Qué actividad lo explica?](11-incertidumbre.qmd#sec-incertidumbre-causas) [[A]{.corto}]{.nivel .avanzado .solo-corto}
 - [11.6 Qué hace falta y qué puede fallar](11-incertidumbre.qmd#sec-incertidumbre-limites) [[A]{.corto}]{.nivel .avanzado .solo-corto}
 - [11.7 Ampliaciones](11-incertidumbre.qmd#sec-incertidumbre-ampliaciones) [[+]{.corto}]{.nivel .saber-mas .solo-corto}
+
+## 12. Un recorrido por el portal {.unnumbered #cap-12}
+
+- [12.1 Doce módulos y uno más](12-portal.qmd#sec-portal-modulos)
+- [12.2 Proyectar en el aula](12-portal.qmd#sec-portal-proyectar)
+- [12.3 Los gráficos, en tus apuntes](12-portal.qmd#sec-portal-graficos)
+- [12.4 Todo cabe en un enlace](12-portal.qmd#sec-portal-enlace)
+
+## 13. Ejercicios, examen y Moodle {.unnumbered #cap-13}
+
+- [13.1 Un ejercicio nuevo para cada estudiante](13-ejercicios.qmd#sec-ejercicios-practica)
+- [13.2 Un examen en papel](13-ejercicios.qmd#sec-ejercicios-examen)
+- [13.3 Un banco para Moodle](13-ejercicios.qmd#sec-ejercicios-moodle)
+- [13.4 ¿Cuál uso?](13-ejercicios.qmd#sec-ejercicios-cual)
+
+## 14. Preparar una asignatura {.unnumbered #cap-14}
+
+- [14.1 Ocho sesiones, o cuatro](14-asignatura.qmd#sec-asignatura-sesiones)
+- [14.2 Dos clases, minuto a minuto](14-asignatura.qmd#sec-asignatura-clases)
+- [14.3 Lo que cuesta entender](14-asignatura.qmd#sec-asignatura-errores)
+- [14.4 Tres actividades para el aula](14-asignatura.qmd#sec-asignatura-actividades)
+- [14.5 Otros recursos para enseñar control](14-asignatura.qmd#sec-asignatura-recursos)

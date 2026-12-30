@@ -10,7 +10,7 @@ Libro para aprender a controlar un proyecto en marcha: cómo va, cuánto costar�
 
 ## Contenido
 
-Once capítulos: diagnóstico inicial, línea base, medición del avance, valor ganado, programación y duración ganadas, previsiones, localización de problemas, decisiones, un caso completo, situaciones para interpretar y control con incertidumbre. Los apéndices reúnen fórmulas, un glosario español–inglés, un índice de actividades y una guía para docentes. Los proyectos y los datos de los ejemplos son inventados.
+Una primera parte de once capítulos: diagnóstico inicial, línea base, medición del avance, valor ganado, programación y duración ganadas, previsiones, localización de problemas, decisiones, un caso completo, situaciones para interpretar y control con incertidumbre. La segunda parte, «El portal en clase», es para el profesorado: recorrido por el portal, ejercicios, examen y Moodle, y cómo preparar una asignatura. Los apéndices reúnen fórmulas, un glosario español–inglés y un índice de actividades. Los proyectos y los datos de los ejemplos son inventados.
 
 ## Cómo se genera
 

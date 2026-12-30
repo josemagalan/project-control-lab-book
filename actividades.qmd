@@ -153,6 +153,14 @@ Aquí están todas las cajas de trabajo del libro. Los **ejemplos reproducibles*
 | [Ejemplo 11.5](11-incertidumbre.qmd#ejemplo-incertidumbre-causas) | Electrona, antes de empezar | [11.5](11-incertidumbre.qmd#sec-incertidumbre-causas) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
 | [En el portal](11-incertidumbre.qmd#sec-incertidumbre-limites) | Exploración libre | [11.6](11-incertidumbre.qmd#sec-incertidumbre-limites) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
 
+### Práctica {.unnumbered #h-practice}
+
+1 ejemplo reproducible.
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 13.1](13-ejercicios.qmd#ejemplo-ejercicios-practica) | Un error que se arrastra | [13.1](13-ejercicios.qmd#sec-ejercicios-practica) |  |
+
 ## Por capítulo {.unnumbered #por-capitulo}
 
 ### 1. ¿Cómo va el proyecto? {.unnumbered #a-cap-1}
@@ -334,3 +342,9 @@ Aquí están todas las cajas de trabajo del libro. Los **ejemplos reproducibles*
 | [Ejercicio 11.5](11-incertidumbre.qmd#ejercicio-incertidumbre-causas) | La actividad que nadie mira | [11.5](11-incertidumbre.qmd#sec-incertidumbre-causas) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
 | [Ejercicio 11.6](11-incertidumbre.qmd#ejercicio-incertidumbre-limites) | Llueve para todas | [11.6](11-incertidumbre.qmd#sec-incertidumbre-limites) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
 | [En el portal](11-incertidumbre.qmd#sec-incertidumbre-limites) | Exploración libre | [11.6](11-incertidumbre.qmd#sec-incertidumbre-limites) | Control con incertidumbre | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+### 13. Ejercicios, examen y Moodle {.unnumbered #a-cap-13}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 13.1](13-ejercicios.qmd#ejemplo-ejercicios-practica) | Un error que se arrastra | [13.1](13-ejercicios.qmd#sec-ejercicios-practica) | Práctica |  |
