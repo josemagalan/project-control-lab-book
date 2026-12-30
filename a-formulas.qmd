@@ -23,6 +23,8 @@
 | Avance, en tiempo | SV(t) = ES − AT | SPI(t) = ES / AT | SV(t) < 0, SPI(t) < 1 |
 | Avance, por duración | ED(t) − AT | DPI = ED(t) / AT | DPI < 1 |
 
+La figura -@fig-tiempo-mapa, en el capítulo [](#sec-tiempo){.capitulo}, sitúa CV, SV y SV(t) en un mismo gráfico.
+
 Programación ganada, si EV está entre los valores planificados de dos periodos seguidos, *N* y *N* + 1:
 
 $$

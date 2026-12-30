@@ -24,7 +24,7 @@ El texto, las figuras propias y los ejercicios se distribuyen con la licencia [C
 
 ## Imágenes de otros autores {.unnumbered #imagenes}
 
-Las demás figuras del libro son propias.
+La figura -@fig-tiempo-mapa es una versión redibujada de la figura 1 de @santos2023, publicada con licencia CC BY 4.0; se han cambiado los colores, el idioma y las siglas. Las fotografías están en la tabla. Las demás figuras del libro son propias.
 
 | Figura | Autoría y fecha | Licencia | Original en Wikimedia Commons |
 |:---|:---|:---|:---|

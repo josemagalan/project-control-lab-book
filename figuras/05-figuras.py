@@ -44,3 +44,38 @@ for y, t, k, ind, val, c in ((48, 'Si cada actividad pesa lo que cuesta', 1, 'SP
 s += rect(20, 258, 14, 14, AZUL) + texto(40, 270, 'va al día', 13) + rect(130, 258, 14, 14, ROJO) + texto(150, 270, 'se retrasa', 13) + rect(240, 258, 14, 14, '#c9c7c0') + texto(260, 270, 'sin empezar', 13)
 s += linea(596, 102, 611, 118, SUAVE, 1) + texto(606, 132, 'las que se retrasan: el 5 % del dinero', 13, ROJO, 'end', 600)
 guarda('05-pesos', s)
+
+# El mapa del valor ganado y la programación ganada. Redibujo, con las siglas del libro, de la figura 1 de Santos y otros (2023),
+# doi:10.1016/j.cie.2023.109261, CC BY 4.0. Las curvas siguen la composición del original; no salen de datos.
+def suave(p):
+    """Camino suave (Catmull-Rom) que pasa por los puntos."""
+    s = f'M{p[0][0]:.1f} {p[0][1]:.1f}'
+    for i in range(len(p) - 1):
+        a, b, c, e = p[max(i - 1, 0)], p[i], p[i + 1], p[min(i + 2, len(p) - 1)]
+        s += f'C{b[0] + (c[0] - a[0]) / 6:.1f} {b[1] + (c[1] - a[1]) / 6:.1f} {c[0] - (e[0] - b[0]) / 6:.1f} {c[1] - (e[1] - b[1]) / 6:.1f} {c[0]:.1f} {c[1]:.1f}'
+    return s
+
+
+P = lambda q: [(64 + (x - 90) * 1.95, 350 - (202 - y) * 2.05) for x, y in q]
+pv = P([(90, 202), (130, 187), (170, 164), (205, 141), (230, 124), (258, 100), (289, 82), (322, 74.5), (366, 72)])
+ev = P([(90, 202), (130, 195), (170, 184), (200, 169), (230, 150), (260, 134), (289, 124)])
+ac = P([(90, 202), (130, 166), (170, 128), (210, 98), (250, 76), (289, 60)])
+xe, ye = pv[4]; xt, yv = pv[6]; yc = ac[-1][1]; y0 = 350; yb = P([(0, 71)])[0][1]
+DOS = 'marker-start="url(#f)" marker-end="url(#f)"'
+s = cab(760, 430)
+s += linea(64, yb, pv[-1][0], yb, '#b9b7b0', 1.3, 'stroke-dasharray="5 4"') + texto(72, yb - 7, 'BAC', 14, SUAVE, peso=600)
+s += linea(64, y0, 690, y0, TINTA, 2, 'marker-end="url(#f)"') + linea(64, y0, 64, 24, TINTA, 2, 'marker-end="url(#f)"') + texto(24, 18, 'Coste', 15, peso=600) + texto(690, y0 + 24, 'Tiempo', 15, ancla='end', peso=600)
+s += linea(xt, yc, xt, y0, SUAVE, 1.4, 'stroke-dasharray="6 4"')
+s += linea(xt, ye, xe + 7, ye, AZUL, 2.2, 'marker-end="url(#fa)"') + linea(xe, ye, xe, y0 - 2, AZUL, 2.2, 'marker-end="url(#fa)"')
+s += trazo(suave(pv), GRIS, 3.4, '') + trazo(suave(ac), ROJO, 3, 'stroke-dasharray="3 5" stroke-linecap="round"') + trazo(suave(ev), AZUL, 3, 'stroke-dasharray="3 5" stroke-linecap="round"')
+s += punto(xe, ye, GRIS, 4.5) + punto(xt, yv, GRIS, 4.5) + punto(xt, ye, AZUL, 5.5) + punto(xt, yc, ROJO, 5.5) + punto(xt, y0, TINTA, 4.5)
+s += linea(xt, ye, xt + 130, ye, '#b9b7b0', 1) + linea(xt, yc, xt + 130, yc, '#b9b7b0', 1) + linea(xt, yv, xt + 60, yv, '#b9b7b0', 1)
+s += linea(xt + 40, yv + 1, xt + 40, ye - 1, TINTA, 1.6, DOS) + texto(xt + 49, (yv + ye) / 2 + 12, 'SV', 16, peso=700)
+s += linea(xt + 110, yc + 1, xt + 110, ye - 1, TINTA, 1.6, DOS) + texto(xt + 119, (yc + ye) / 2 + 12, 'CV', 16, peso=700)
+s += texto(xt - 66, yc - 6, 'Coste real (AC)', 14.5, ROJO, 'end', 700) + parrafo(pv[-1][0] + 10, yb - 3, ('Valor', 'planificado (PV)'), 14.5, SUAVE, peso=700)
+s += parrafo(xe + 12, 282, ('Valor', 'ganado (EV)'), 14.5, AZUL, peso=700) + texto(xt + 10, y0 - 10, 'AT, hoy', 14.5, peso=700)
+for x in (64, xe, xt):
+    s += linea(x, y0 + 5, x, y0 + 46, '#b9b7b0', 1)
+s += linea(66, y0 + 36, xe - 2, y0 + 36, TINTA, 1.6, DOS) + linea(xe + 2, y0 + 36, xt - 2, y0 + 36, TINTA, 1.6, DOS)
+s += texto((64 + xe) / 2, y0 + 62, 'Programación ganada (ES)', 14.5, AZUL, 'middle', 700) + texto((xe + xt) / 2, y0 + 62, 'SV(t)', 16, ancla='middle', peso=700)
+guarda('05-mapa', s)

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="430" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<line x1="64.0" y1="81.5" x2="602.2" y2="81.5" stroke="#b9b7b0" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="72.0" y="74.5" font-size="14" fill="#5c5c63" text-anchor="start" font-weight="600">BAC</text>
+<line x1="64.0" y1="350.0" x2="690.0" y2="350.0" stroke="#1c1c1f" stroke-width="2" marker-end="url(#f)"/>
+<line x1="64.0" y1="350.0" x2="64.0" y2="24.0" stroke="#1c1c1f" stroke-width="2" marker-end="url(#f)"/>
+<text x="24.0" y="18.0" font-size="15" fill="#1c1c1f" text-anchor="start" font-weight="600">Coste</text>
+<text x="690.0" y="374.0" font-size="15" fill="#1c1c1f" text-anchor="end" font-weight="600">Tiempo</text>
+<line x1="452.1" y1="58.9" x2="452.1" y2="350.0" stroke="#5c5c63" stroke-width="1.4" stroke-dasharray="6 4"/>
+<line x1="452.1" y1="190.1" x2="344.0" y2="190.1" stroke="#2a78d6" stroke-width="2.2" marker-end="url(#fa)"/>
+<line x1="337.0" y1="190.1" x2="337.0" y2="348.0" stroke="#2a78d6" stroke-width="2.2" marker-end="url(#fa)"/>
+<path d="M64.0 350.0C77.0 344.9 116.0 332.2 142.0 319.2C168.0 306.3 195.6 287.8 220.0 272.1C244.4 256.4 268.8 238.6 288.2 225.0C307.8 211.3 319.8 204.1 337.0 190.1C354.2 176.1 372.4 155.2 391.6 140.9C410.8 126.6 431.2 112.7 452.1 104.0C472.9 95.3 491.4 92.0 516.4 88.6C541.4 85.2 587.9 84.4 602.2 83.5" fill="none" stroke="#8a8984" stroke-width="3.4" />
+<path d="M64.0 350.0C77.0 337.7 116.0 301.5 142.0 276.2C168.0 250.9 194.0 221.5 220.0 198.3C246.0 175.1 272.0 154.6 298.0 136.8C324.0 119.0 350.3 104.7 376.0 91.7C401.7 78.7 439.4 64.4 452.1 58.9" fill="none" stroke="#e34948" stroke-width="3" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M64.0 350.0C77.0 347.6 116.0 341.8 142.0 335.6C168.0 329.5 197.2 322.0 220.0 313.1C242.8 304.2 259.0 294.0 278.5 282.4C298.0 270.7 317.5 255.4 337.0 243.4C356.5 231.4 376.3 219.5 395.5 210.6C414.7 201.7 442.6 193.5 452.1 190.1" fill="none" stroke="#2a78d6" stroke-width="3" stroke-dasharray="3 5" stroke-linecap="round"/>
+<circle cx="337.0" cy="190.1" r="4.5" fill="#8a8984"/>
+<circle cx="452.1" cy="104.0" r="4.5" fill="#8a8984"/>
+<circle cx="452.1" cy="190.1" r="5.5" fill="#2a78d6"/>
+<circle cx="452.1" cy="58.9" r="5.5" fill="#e34948"/>
+<circle cx="452.1" cy="350.0" r="4.5" fill="#1c1c1f"/>
+<line x1="452.1" y1="190.1" x2="582.0" y2="190.1" stroke="#b9b7b0" stroke-width="1" />
+<line x1="452.1" y1="58.9" x2="582.0" y2="58.9" stroke="#b9b7b0" stroke-width="1" />
+<line x1="452.1" y1="104.0" x2="512.0" y2="104.0" stroke="#b9b7b0" stroke-width="1" />
+<line x1="492.1" y1="105.0" x2="492.1" y2="189.1" stroke="#1c1c1f" stroke-width="1.6" marker-start="url(#f)" marker-end="url(#f)"/>
+<text x="501.1" y="159.1" font-size="16" fill="#1c1c1f" text-anchor="start" font-weight="700">SV</text>
+<line x1="562.0" y1="59.9" x2="562.0" y2="189.1" stroke="#1c1c1f" stroke-width="1.6" marker-start="url(#f)" marker-end="url(#f)"/>
+<text x="571.0" y="136.5" font-size="16" fill="#1c1c1f" text-anchor="start" font-weight="700">CV</text>
+<text x="386.1" y="52.9" font-size="14.5" fill="#e34948" text-anchor="end" font-weight="700">Coste real (AC)</text>
+<text x="612.2" y="78.5" font-size="14.5" fill="#5c5c63" text-anchor="start" font-weight="700">Valor</text>
+<text x="612.2" y="96.5" font-size="14.5" fill="#5c5c63" text-anchor="start" font-weight="700">planificado (PV)</text>
+<text x="349.0" y="282.0" font-size="14.5" fill="#2a78d6" text-anchor="start" font-weight="700">Valor</text>
+<text x="349.0" y="300.0" font-size="14.5" fill="#2a78d6" text-anchor="start" font-weight="700">ganado (EV)</text>
+<text x="462.1" y="340.0" font-size="14.5" fill="#1c1c1f" text-anchor="start" font-weight="700">AT, hoy</text>
+<line x1="64.0" y1="355.0" x2="64.0" y2="396.0" stroke="#b9b7b0" stroke-width="1" />
+<line x1="337.0" y1="355.0" x2="337.0" y2="396.0" stroke="#b9b7b0" stroke-width="1" />
+<line x1="452.1" y1="355.0" x2="452.1" y2="396.0" stroke="#b9b7b0" stroke-width="1" />
+<line x1="66.0" y1="386.0" x2="335.0" y2="386.0" stroke="#1c1c1f" stroke-width="1.6" marker-start="url(#f)" marker-end="url(#f)"/>
+<line x1="339.0" y1="386.0" x2="450.1" y2="386.0" stroke="#1c1c1f" stroke-width="1.6" marker-start="url(#f)" marker-end="url(#f)"/>
+<text x="200.5" y="412.0" font-size="14.5" fill="#2a78d6" text-anchor="middle" font-weight="700">Programación ganada (ES)</text>
+<text x="394.5" y="412.0" font-size="16" fill="#1c1c1f" text-anchor="middle" font-weight="700">SV(t)</text>
+</svg>
