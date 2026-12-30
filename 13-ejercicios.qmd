@@ -27,7 +27,7 @@ Cada ejercicio de la práctica tiene un **número**, del 1 al 99.999. El mismo n
 Se elige qué calcular: valor ganado, programación ganada, duración ganada o las tres. La corrección va casilla a casilla, con un margen del 1 %, y hace dos cosas más:
 
 - **Reconoce errores típicos**, como la división al revés, la resta cambiada de orden o el SPI en lugar del SPI(t).
-- **Distingue el error arrastrado.** Si el EV está mal y el CPI se ha calculado bien con ese EV, lo dice.
+- **Distingue el error arrastrado.** Si el EV está mal y el CPI se ha calculado bien con ese EV, lo dice, señala el primer dato que hay que corregir y permite volver a él.
 
 Las dos preguntas de decisión, una de coste y otra de plazo, se corrigen con una regla fija que está en el enunciado. Los umbrales son una convención. Con un proyecto real, la causa de la desviación puede llevar a otra decisión, y en clase vale la pena discutir cuándo.
 
@@ -40,6 +40,8 @@ Las dos preguntas de decisión, una de coste y otra de plazo, se corrigen con un
 <summary>**Ver el resultado**</summary>
 
 Ocho: SV, CV, CPI, SPI, EAC, ETC, VAC y TCPI. Todas usan el EV, directamente o a través del CPI. La más fácil de olvidar es la VAC, que sale del EAC. Prueba a escribir un EV equivocado y mira qué dice la corrección en cada una.
+
+Con 3.000 € en lugar de 3.250 €, el diagnóstico queda bien: retrasado y con sobrecoste. La decisión de coste, no. Con el EV equivocado, el TCPI supera al CPI en 0,125 y la regla pide revisar la previsión; con el correcto, lo supera en 0,021 y basta con exigir más eficiencia. Pide a la clase que explique por qué cambia la decisión si se ha aplicado la misma regla.
 </details>
 :::
 

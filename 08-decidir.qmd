@@ -107,7 +107,7 @@ La estructura terminaría en la semana 7 en lugar de la 8, y el montaje, de una 
 ::::
 
 ::: {.callout-note .en-app title="En el portal · Decidir"}
-[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=2&s=1&xat=3&cp=electrona&h=silent){.explorar target="_blank"}
+[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=2&s=1&xat=3&cp=electrona&h=silent&ap=2){.explorar target="_blank"}
 
 - Con dos semanas de retraso en la cimentación, ¿hasta qué semana se puede recuperar todavía una?
 - En el apartado 2, compara las tres formas de tratar el cambio en Electrona. ¿Qué filas cambian y cuáles no?
@@ -145,9 +145,9 @@ Las dos últimas filas son la prueba: las tres opciones cuestan lo mismo y acaba
 
 **Predice.** Si el cambio se aprueba, ¿el CPI subirá, bajará o seguirá igual?
 
-[Abrir: el cambio en la nave](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=1&s=0&xat=4&cp=nave&h=approved){.abrir target="_blank"}
+[Abrir: el cambio en la nave](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=1&s=0&xat=4&cp=nave&h=approved&ap=2){.abrir target="_blank"}
 
-Está en el apartado 2. Prueba las tres opciones.
+Se abre en el apartado 2. Prueba las tres opciones.
 
 <details>
 <summary>**Ver el resultado**</summary>

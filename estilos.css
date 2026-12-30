@@ -310,3 +310,7 @@ figure.foto img { max-height: 420px; width: auto; }
   .quarto-float-fig > div[aria-describedby] { overflow-x: auto; }
   .quarto-float-fig > div[aria-describedby] img[src$=".svg"] { width: 620px; max-width: none !important; }
 }
+
+/* Tarjetas para recortar (reparto de papeles del capítulo 14). */
+.tarjeta { border: 1.5px dashed #8a8984; border-radius: 6px; padding: .8rem 1rem; margin: 0 0 1rem; break-inside: avoid; }
+.tarjeta > p:last-child { margin-bottom: 0; }

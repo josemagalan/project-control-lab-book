@@ -35,9 +35,9 @@ Pasa en obras muy grandes. El aeropuerto internacional de Denver debía abrir en
 
 **Predice.** El SPI(t) acabará bajando de 1. ¿En qué semana? ¿Quedará tiempo para reaccionar en la cimentación?
 
-[Abrir: el retraso oculto](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=nave&at=4&pa=plan&b=2&d=2&s=1&cat=4&e3=critical&at3=4){.abrir target="_blank"}
+[Abrir: el retraso oculto](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=nave&at=4&pa=plan&b=2&d=2&s=1&cat=4&e3=critical&at3=4&ap=3){.abrir target="_blank"}
 
-Está en el apartado 3. Mueve la fecha de control.
+Se abre en el apartado 3. Mueve la fecha de control.
 
 <details>
 <summary>**Ver el resultado**</summary>
@@ -138,9 +138,9 @@ La idea viene de la cadena crítica de @goldratt1997, que coloca el margen al fi
 
 **Predice.** Si el colchón fuera de 1 día, ¿cuándo se habría sabido que la fecha prometida no se cumplía?
 
-[Abrir: el colchón de Electrona](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=electrona&at=5&pa=plan&b=3&d=2&s=1&cat=3&e3=critical&at3=3){.abrir target="_blank"}
+[Abrir: el colchón de Electrona](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=electrona&at=5&pa=plan&b=3&d=2&s=1&cat=3&e3=critical&at3=3&ap=2){.abrir target="_blank"}
 
-Está en el apartado 2. Cambia el colchón y la fecha de control.
+Se abre en el apartado 2. Cambia el colchón y la fecha de control.
 
 <details>
 <summary>**Ver el resultado**</summary>
@@ -174,9 +174,9 @@ P siempre acaba en 1, y un valor bajo no dice si el desorden afecta a la entrega
 
 **Predice.** ¿Qué actividad aparecerá como adelantada y cuáles como pendientes?
 
-[Abrir: el factor P del retraso oculto](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=nave&at=4&pa=plan&b=2&d=2&s=1&cat=4&e3=critical&at3=4){.abrir target="_blank"}
+[Abrir: el factor P del retraso oculto](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=nave&at=4&pa=plan&b=2&d=2&s=1&cat=4&e3=critical&at3=4&ap=4){.abrir target="_blank"}
 
-Está en el apartado 4.
+Se abre en el apartado 4.
 
 <details>
 <summary>**Ver el resultado**</summary>

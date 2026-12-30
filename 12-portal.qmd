@@ -68,6 +68,7 @@ También se puede escribir a mano. Este abre la reforma en la semana 7:
 | `p` | El proyecto, en valor ganado, programación ganada, duración ganada y comparativa | `late`, la reforma |
 | `ex` | El ejemplo, en los demás módulos | `nave`, `electrona`, `fence` |
 | `at` | La fecha de control | `7` |
+| `ap` | El apartado en el que se abre un módulo | `2` |
 | `sol` | La solución, en «De los datos a los índices» | `0`, `1` |
 | `seed`, `lvl` | El número y el nivel de un ejercicio | `31`; `easy`, `medium`, `hard` |
 

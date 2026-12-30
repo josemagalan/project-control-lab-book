@@ -86,9 +86,55 @@ La corrección de la práctica nombra otros errores: la división al revés, la 
 
 Para cerrar: ¿qué previsión se acercó antes? ¿Qué se sabía en la semana 3 y qué se suponía? ¿Cuándo habría servido actuar?
 
-**El reparto de papeles del capítulo [](#sec-electrona){.capitulo}.** Dirección, control, taller y cliente. Se reparte la situación del día 10 y cada papel recibe solo su parte: el cliente no conoce el colchón, el taller no conoce la petición. Hay que llegar a un acuerdo en quince minutos y escribir el informe.
+**El reparto de papeles del capítulo [](#sec-electrona){.capitulo}.** Dirección, control, taller y cliente, en grupos de cuatro. Se reparte la situación del día 10 y cada papel recibe solo su parte. Hay que llegar a un acuerdo en quince minutos y escribir el informe. Las tarjetas y las instrucciones están en la [sección siguiente](#sec-asignatura-papeles).
 
-**El informe para el comité.** El último ejercicio del capítulo [](#sec-situaciones){.capitulo} ocupa unos quince minutos en clase. Es una adaptación de la actividad que propone Dan McCreary con su [visualización del valor ganado](https://dmccreary.github.io/information-systems/sims/evm-variance-visualization/){target="_blank"}, en inglés, que muestra tres proyectos mes a mes.
+**El informe para el comité.** El ejercicio [«Cien palabras para el comité»](10-situaciones.qmd#ejercicio-situaciones-comite), del capítulo [](#sec-situaciones){.capitulo}, ocupa unos quince minutos en clase. Es una adaptación de la actividad que propone Dan McCreary con su [visualización del valor ganado](https://dmccreary.github.io/information-systems/sims/evm-variance-visualization/){target="_blank"}, en inglés, que muestra tres proyectos mes a mes.
+
+## Quince minutos para responder al cliente {#sec-asignatura-papeles}
+
+Es la negociación del día 10 de Electrona (capítulo [](#sec-electrona){.capitulo}), preparada para recortar y repartir. Es una propuesta que no hemos probado en el aula.
+
+**Lo que saben todos.** El plan dura 17 días y cuesta 56.000 €. La entrega se prometió para el día 20. Hoy termina el día 10 y el cliente ha llamado. Hay que contestarle antes del día 13.
+
+::: {.tarjeta}
+**Dirección.** Prometiste entregar el día 20 y quieres conservar la confianza del cliente. Antes de aceptar trabajo nuevo, pide una fecha y un precio para cada opción. Separa lo que ya iba tarde de lo que añade el cambio.
+
+*Tu pregunta:* ¿qué podemos prometer hoy y qué necesita autorización?
+:::
+
+::: {.tarjeta}
+**Control del proyecto.** Lo hecho vale 34.500 € y ha costado 37.197 €. La red actualizada pone la entrega en el día 19. Si lo que falta cuesta lo presupuestado, el coste final será de 58.697 €. Con la eficiencia de hoy, rondará los 60.378 €. Ninguna de las dos cifras incluye cambios.
+
+*Tu pregunta:* ¿qué explica la diferencia entre las dos previsiones?
+:::
+
+::: {.tarjeta}
+**Taller.** El ensamblaje final dura tres días. Puedes acortarlo uno por 1.200 € en horas extra. Un ensayo de calidad son dos días y 3.000 €, y se hace entre el ensamblaje final y el envasado. Nadie te ha dicho aún que haga falta.
+
+*Tu pregunta:* ¿qué trabajo nuevo se está pidiendo y para cuándo?
+:::
+
+::: {.tarjeta}
+**Cliente.** Quieres un ensayo de calidad antes del envasado. Te importa la fecha acordada, aunque podrías dejar el ensayo para el siguiente pedido. No sabes qué margen tiene el equipo. Pide dos opciones que se puedan comparar.
+
+*Tu pregunta:* ¿cuánto cuesta mantener la fecha y cuánto aceptar un día más?
+:::
+
+| Minutos | Qué se hace |
+|:-:|:-----|
+| 0–3 | Cada persona lee solo su tarjeta y prepara una pregunta para otra |
+| 3–10 | Se negocia. Se pueden pedir datos, pero no enseñar la tarjeta |
+| 10–15 | El grupo escribe un informe de hasta cien palabras: fechas, coste añadido, una condición y la decisión que falta |
+
+: El reparto de los quince minutos. {#tbl-asignatura-papeles}
+
+**Para la puesta en común.** No hay una única respuesta correcta. Las fechas y los importes sí se pueden comprobar: sin ensayo, día 19; con ensayo, día 21 y 3.000 € más; con ensayo y ensamblaje acortado, día 20, 4.200 € más y ningún margen. Tres preguntas ayudan a comparar los informes:
+
+- ¿Distingue los dos días que ya se llevaban de los dos que añade el ensayo?
+- ¿Presenta las dos previsiones de coste como supuestos o como una horquilla segura?
+- ¿Dice quién tiene que decidir y antes de cuándo?
+
+Al terminar, cuenta qué hizo el cliente en el libro: oyó las condiciones y dejó el ensayo para el siguiente pedido.
 
 ## Otros recursos para enseñar control {#sec-asignatura-recursos}
 

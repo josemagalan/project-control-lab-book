@@ -34,14 +34,25 @@ El orden importa (figura -@fig-situaciones-preguntas). Si falla la primera respu
 ::: {.callout-tip .ejemplo #ejemplo-situaciones-orden title="Ejemplo reproducible · Un salto en el SPI"}
 **Datos.** Electrona. Entre los días 12 y 13 el SPI pasa de 0,86 a 0,93.
 
-**Predice.** ¿Se está recuperando? Antes de responder, mira cuánto trabajo preveía el plan para el día 13.
+**Predice.** ¿Se está recuperando? Para el SPI, mira qué preveía el plan ayer y qué prevé hoy. Para el SPI(t), busca cuándo esperaba el plan tener hechos 40.000 € y 43.500 €.
 
 [Abrir: Electrona, día 13](https://josemagalan.github.io/project-control-lab/#v=compare&lang=es&p=electrona&at=13){.abrir target="_blank"}
 
 <details>
 <summary>**Ver el resultado**</summary>
 
-El plan preveía 46.500 € en el día 12 y 47.000 € en el 13: casi nada nuevo. Ese día se ganaron 3.500 €, una cantidad normal. El SPI sube sobre todo porque el plan se tomó un respiro. El SPI(t) también sube, de 0,78 a 0,83, por la misma razón: cuando la curva del plan es casi plana, un poco de trabajo equivale a mucho tiempo. El DPI apenas se mueve, de 0,76 a 0,77.
+Los dos índices suben, pero cada uno mira un tramo distinto de la curva del plan.
+
+| | PV | EV | SPI | ES (días) | SPI(t) |
+|:---|--:|--:|--:|--:|--:|
+| Día 12 | 46.500 € | 40.000 € | 0,86 | 9,40 | 0,78 |
+| Día 13 | 47.000 € | 43.500 € | 0,93 | 10,80 | 0,83 |
+
+El **SPI** compara con lo previsto ayer y hoy. El plan solo añade 500 € ese día y se han ganado 3.500 €, una cantidad normal. Sube sobre todo porque el plan se tomó un respiro.
+
+El **SPI(t)** mira más atrás, donde el plan esperaba tener hecho lo que hay. Entre los días 9 y 11, la curva sube 2.500 € al día. En un día de trabajo se han ganado 1,40 días de plan, y el retraso baja de 2,60 a 2,20 días.
+
+Esa mejora existe, pero no demuestra que se vaya a entregar antes. La red actualizada sigue en el día 19, y el DPI apenas se mueve, de 0,76 a 0,77. Antes de llamar al cliente hay que mirar qué actividades han avanzado y si alguna movía la entrega.
 </details>
 :::
 
@@ -251,7 +262,7 @@ No hacer nada también es una decisión (capítulo [](#sec-decidir){.capitulo}).
 
 - Primero el dato, luego el coste y el plazo, después el lugar y por último la consecuencia.
 - Una combinación de índices tiene varias explicaciones. El trabajo consiste en descartarlas.
-- Un salto en un índice acumulado casi siempre habla del dato o del plan. Mira el último periodo por separado.
+- Un salto en un índice acumulado habla a menudo del dato o del plan, no del ritmo. Mira el último periodo por separado.
 - Si dos índices de plazo discrepan, la diferencia dice qué tipo de actividades van tarde.
 - La previsión depende de la causa, y la causa no sale de la fórmula.
 - Una desviación dentro de lo normal y con margen se vigila. Actuar también cuesta.

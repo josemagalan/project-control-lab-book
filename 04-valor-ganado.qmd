@@ -25,7 +25,7 @@ Ya tenemos todo lo que necesita el **método del valor ganado** (*earned value m
 
 : Las tres cantidades del valor ganado. {#tbl-valor-cantidades}
 
-Las dos restas del capítulo [](#sec-como){.capitulo} se llaman **variaciones**. En las dos, el valor ganado va delante, de modo que **negativo siempre es malo**:
+Las dos restas del capítulo [](#sec-como){.capitulo} se llaman **variaciones**. En las dos, el valor ganado va delante, de modo que **un resultado negativo es un aviso**: lo hecho ha costado más de lo que valía o hay menos hecho de lo previsto.
 
 $$
 CV = EV - AC = 12.000 - 15.000 = -3.000 \text{ €}
@@ -67,13 +67,13 @@ CV = +2.000 € y SV = +4.000 €: va adelantado y ha costado menos de lo pres
 
 ## Índices [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-valor-indices}
 
-Una variación de −3.000 € es enorme en una obra de 28.000 € y casi nada en una de 30 millones. Para comparar proyectos, o el mismo proyecto en dos fechas, se divide en lugar de restar. El libro redondea los índices a dos decimales; en el portal, algunas pantallas muestran tres.
+Una variación de −3.000 € es enorme en una obra de 28.000 € y casi nada en una de 30 millones. Para comparar proyectos, o el mismo proyecto en dos fechas, se divide en lugar de restar. El libro muestra los índices con dos decimales, y el portal, con dos o tres, pero los dos calculan con todos. Si haces las cuentas a mano, conserva las fracciones hasta el final: 12.000/16.500 es mejor punto de partida que 0,73.
 
 $$
 CPI = \frac{EV}{AC} = \frac{12.000}{15.000} = 0{,}80 \qquad\qquad SPI = \frac{EV}{PV} = \frac{12.000}{16.500} = 0{,}73
 $$
 
-El **índice de rendimiento del coste** (CPI) se lee así: por cada euro gastado se han hecho 80 céntimos de trabajo. El **índice de rendimiento del cronograma** (SPI): se ha hecho el 73 % del trabajo previsto para esta fecha. **Por debajo de 1 es malo** en los dos.
+El **índice de rendimiento del coste** (CPI) se lee así: por cada euro gastado se han hecho 80 céntimos de trabajo. El **índice de rendimiento del cronograma** (SPI): se ha hecho el 73 % del trabajo previsto para esta fecha. **Por debajo de 1**, el CPI avisa de que lo hecho ha costado más de lo presupuestado, y el SPI, de que hay menos hecho de lo previsto. ¿Cuál de los dos te haría revisar la fecha de entrega? Todavía ninguno: falta saber qué actividades van tarde.
 
 Tres lecturas equivocadas son frecuentes:
 
@@ -180,7 +180,7 @@ La reforma de la oficina tenía que durar 10 semanas y duró 13. ¿Qué dice el 
 
 : El SPI de la reforma mejora mientras el proyecto acumula retraso. {#tbl-valor-defecto}
 
-El proyecto termina **tres semanas tarde con un SPI perfecto**. No es un error de cálculo. Pasada la fecha prevista, el PV se queda quieto en el BAC (figura -@fig-valor-defecto). El EV sigue subiendo hasta alcanzarlo, porque al final todo el trabajo se hace. El cociente acaba siempre en 1, y la SV, en 0 €.
+El proyecto termina **tres semanas tarde con un SPI perfecto**. No es un error de cálculo. Pasada la fecha prevista, el PV se queda quieto en el BAC (figura -@fig-valor-defecto). El EV sigue subiendo hasta alcanzarlo, porque al final todo el trabajo se hace. En un proyecto que acaba tarde, el cociente termina en 1, y la SV, en 0 €.
 
 ![El valor planificado y el valor ganado de la reforma. Al final, la distancia vertical desaparece; las tres semanas, no. Figura propia, generada con `figuras/04-figuras.py`.](figuras/04-defecto.svg){#fig-valor-defecto fig-alt="Dos curvas de la reforma. El valor planificado llega a 30.000 euros en la semana 10 y se queda horizontal. El valor ganado va por debajo y lo alcanza en la semana 13, con SPI igual a 1. Entre los dos finales hay tres semanas."}
 
@@ -208,7 +208,9 @@ Un proyecto terminó. Su último informe dice SPI = 1,00 y CPI = 0,92. ¿Qué sa
 <details>
 <summary>**Ver la solución**</summary>
 
-Sobre el plazo, nada: todo proyecto terminado tiene SPI = 1. Sobre el coste, que ha costado BAC / 0,92, un 8,7 % más de lo presupuestado. El CPI no tiene el mismo defecto, porque compara con lo gastado de verdad y ese dato no se detiene.
+Sobre el plazo, casi nada. Pudo acabar a tiempo o con meses de retraso: pasada la fecha prevista, EV y PV coinciden en el BAC y el SPI vale 1. Solo se descarta que acabara bastante antes. La app del portal terminó en la semana 10 de las 11 previstas, cuando el plan sumaba 32.000 € de los 34.000: su último SPI es 1,06. Para salir de dudas hay que preguntar la fecha de entrega.
+
+Sobre el coste, que ha costado BAC / 0,92, un 8,7 % más de lo presupuestado. El CPI no tiene el mismo defecto, porque compara con lo gastado de verdad y ese dato no se detiene.
 </details>
 ::::
 
@@ -236,7 +238,7 @@ En los ejercicios, PV, EV y AC suelen venir dados. En un proyecto, no. Lo que ha
 |:---|:-:|--:|
 | A | terminada: 100 % | 600 € |
 | B | 50/80 = 62,5 % | 2.500 € |
-| C | 40/300 = 13,3 % | 800 € |
+| C | 40/300, un 13,3 % | 800 € |
 | D | sin empezar: 0 % | 0 € |
 | **Total** | | **3.900 €** |
 
@@ -258,7 +260,7 @@ En los ejercicios, PV, EV y AC suelen venir dados. En un proyecto, no. Lo que ha
 **Paso 4. Los índices.**
 
 $$
-CPI = \frac{3.900}{4.550} = 0{,}86 \qquad SPI = \frac{3.900}{6.600} = 0{,}59 \qquad EAC = \frac{12.000}{0{,}857} = 14.000 \text{ €}
+CPI = \frac{3.900}{4.550} = 0{,}86 \qquad SPI = \frac{3.900}{6.600} = 0{,}59 \qquad EAC = 12.000 \cdot \frac{4.550}{3.900} = 14.000 \text{ €}
 $$
 
 **Paso 5. Lo que significan.** La obra va muy retrasada: se ha hecho el 59 % del trabajo previsto. Además, cada euro ha rendido 86 céntimos.
@@ -348,17 +350,17 @@ Una posible redacción: «Lo hecho vale 16.350 € de los 21.000 previstos y ha
 
 ## Resumen {.unnumbered #resumen}
 
-- CV = EV − AC y CPI = EV/AC hablan del coste. SV = EV − PV y SPI = EV/PV hablan del avance. Negativo, o por debajo de 1, es malo.
+- CV = EV − AC y CPI = EV/AC hablan del coste. SV = EV − PV y SPI = EV/PV hablan del avance. Un valor negativo, o un índice por debajo de 1, avisa de sobrecoste o de trabajo sin hacer.
 - El SPI dice qué parte del trabajo previsto está hecha, no cuánto tiempo de retraso hay.
 - El TCPI dice cuánto habría que rendir para cumplir el presupuesto. Comparado con el CPI, dice si es creíble.
-- Al terminar, el SPI vale 1 aunque el proyecto acabe tarde.
+- Si el proyecto acaba tarde, su último SPI vale 1. Por eso un 1,00 no distingue una entrega puntual de otra con retraso.
 - AC es el coste del mismo trabajo que se cuenta en EV. No es lo pagado ni lo facturado.
 - Los umbrales de los semáforos son convenciones.
 - Un informe separa el hecho, la explicación y la consecuencia. La explicación exige bajar a las actividades.
 
 **El hilo del libro.** Mirando solo el gasto, una obra que va tarde puede parecer un ahorro. Mirando solo el avance, una que cumple a fuerza de gastar de más puede parecer un éxito.
 
-**Puedes seguir cuando** sepas calcular a mano los índices de un proyecto de cuatro actividades a partir de su plan, sus partes y sus facturas, y explicar por qué el SPI de un proyecto terminado no informa de nada.
+**Puedes seguir cuando** sepas calcular a mano los índices de un proyecto de cuatro actividades a partir de su plan, sus partes y sus facturas, y explicar por qué un SPI de 1,00 al terminar no dice si se cumplió la fecha.
 
 Para seguir el recorrido básico, continúa en el capítulo [](#sec-tiempo){.capitulo}, donde el plazo se mide por fin en tiempo.
 

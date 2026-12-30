@@ -63,7 +63,7 @@ Cómo se medirá el avance de cada actividad (capítulo [](#sec-medir){.capitulo
 
 Los materiales de X e Y han tardado un día más. PV = 22.000 €, EV = 17.750 € y AC = 17.787 €.
 
-**Comparar.** CPI = 1,00, SPI = 0,81 y SPI(t) = 0,83. El coste, perfecto. El plazo, casi un día por detrás.
+**Comparar.** CPI = 1,00, SPI = 0,81 y SPI(t) = 0,83. El plazo va casi un día por detrás. El CPI redondea a 1,00, pero antes de dar el coste por bueno hay que mirar dónde se ahorra y dónde se gasta de más.
 
 **Localizar.** El CPI de 1,00 es una media. Por actividades:
 
@@ -72,17 +72,17 @@ Los materiales de X e Y han tardado un día más. PV = 22.000 €, EV = 17.750�
 | A y B, terminadas | 7.500 € | 7.500 € | 0 € |
 | C, terminada | 3.000 € | 2.700 € | +300 € |
 | E · Fabricar Z, 60 % | 4.500 € | 4.275 € | +225 € |
-| D · Fabricar Y, 12,5 % | 1.750 € | 2.012 € | **−262 €** |
-| F · Fabricar X, 11,1 % | 1.000 € | 1.300 € | **−300 €** |
+| D · Fabricar Y, 1/8 | 1.750 € | 2.012 € | **−262 €** |
+| F · Fabricar X, 1/9 | 1.000 € | 1.300 € | **−300 €** |
 | **Total** | **17.750 €** | **17.787 €** | **−37 €** |
 
 : El coste por actividades, día 5. {#tbl-electrona-dia5}
 
-Lo que va bien ha terminado o casi. **Lo que va mal acaba de empezar**, y son las dos actividades más caras del proyecto. El ahorro no se repetirá, el sobrecoste sí.
+Lo que va bien ha terminado o casi. **Lo que va mal acaba de empezar**, y son las dos actividades más caras del proyecto. El ahorro de C ya no puede crecer: está terminada. Del sobrecoste no lo sabemos. Solo llevamos un día fabricando X e Y: ¿se está pagando la puesta en marcha o saldrá así de caro cada día? Es la pregunta para el taller.
 
 Con el plazo pasa algo parecido. La red dice que el proyecto acabará el día 19: un día por los materiales y otro porque Y va más despacio de lo previsto. Se han gastado 2 de los 3 días de colchón con un tercio del trabajo hecho.
 
-**Decidir.** El día 19 está dentro de lo prometido. La decisión es **vigilar, con una condición escrita**: si el final previsto pasa del día 20, se acortará el ensamblaje final. Y se pregunta por qué X e Y salen caras, porque aún se puede hacer algo.
+**Decidir.** El día 19 está dentro de lo prometido. La decisión es **vigilar, con una condición escrita**: si el final previsto pasa del día 20, se acortará el ensamblaje final. Y se pide al taller el detalle del coste de X e Y, porque aún se puede hacer algo.
 
 ::: {.callout-tip .ejemplo #ejemplo-electrona-dia5 title="Ejemplo reproducible · El CPI que no avisa"}
 **Datos.** Electrona, día 5. Si D y F siguen gastando como hasta ahora, D costará 16.096 € y F, 11.700 €.
@@ -104,7 +104,7 @@ La previsión detallada se apoya en un solo día de trabajo en D y en F. ¿Qué 
 <details>
 <summary>**Ver la solución**</summary>
 
-Que tiene razón en desconfiar: con un día, el ritmo puede ser casual. Pero la previsión de 56.100 € se apoya en los mismos datos y además los mezcla con ahorros que no van a repetirse. Lo prudente es dar el intervalo, de 56.100 a 60.100 €, y mirar D y F en el siguiente control.
+Que tiene razón en desconfiar: con un día, el ritmo puede ser casual. Pero la previsión de 56.100 € se apoya en los mismos datos y además los mezcla con ahorros que no van a repetirse. Lo prudente es dar las dos, cada una con su condición: 56.100 € si el rendimiento medio se mantiene y 60.100 € si D y F siguen como en su primer día. Y mirar D y F en el siguiente control. Son dos supuestos, no un intervalo con garantía: el proyecto costó 60.371 €, algo más que los dos.
 </details>
 ::::
 
@@ -112,7 +112,7 @@ Que tiene razón en desconfiar: con un día, el ritmo puede ser casual. Pero la 
 
 PV = 41.500 €, EV = 34.500 € y AC = 37.197 €. CPI = 0,93, SPI(t) = 0,77.
 
-**Proyectar.** El coste estará entre 58.700 € (lo que falta, según el plan) y 60.400 € (al ritmo actual). Para el plazo, los índices y la red no coinciden:
+**Proyectar.** Si lo que falta cuesta lo presupuestado, el coste final será de unos 58.700 €. Si se mantiene la eficiencia de hoy, de unos 60.400 €. Para el plazo, los índices y la red no coinciden:
 
 | Previsión de la duración | Días |
 |:---|--:|
@@ -139,7 +139,7 @@ Hay varias respuestas posibles:
 
 : Las opciones ante la petición. {#tbl-electrona-opciones}
 
-Las tres primeras son defendibles, y cuál conviene depende del cliente. Lo que no conviene es pagar el cambio con el colchón. **El colchón era para los imprevistos del proyecto, no para las peticiones.** Quien cambia el alcance debe pagar el plazo y el coste que añade.
+Las tres primeras son defendibles, y cuál conviene depende del cliente. Lo que no conviene es pagar el cambio con el colchón. **El colchón era para los imprevistos del proyecto, no para las peticiones.** El ensayo pide dos días y 3.000 €. Antes de empezarlo hay que saber quién puede autorizarlo y acordar cómo cambian el precio y la fecha.
 
 La recomendación al cliente podría ser: el ensayo cuesta 3.000 € y la entrega pasa al 21; si es imprescindible el 20, cuesta 4.200 €. La decisión es suya, y la toma sabiendo lo que implica.
 
@@ -148,14 +148,14 @@ La recomendación al cliente podría ser: el ensayo cuesta 3.000 € y la entre
 
 **Predice.** ¿Cuánto valen el nuevo presupuesto, la nueva duración del plan y el CPI?
 
-[Abrir: el ensayo de calidad](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=1&s=0&xat=4&cp=electrona&h=approved){.abrir target="_blank"}
+[Abrir: el ensayo de calidad](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=1&s=0&xat=4&cp=electrona&h=approved&ap=2){.abrir target="_blank"}
 
-Está en el apartado 2.
+Se abre en el apartado 2, con la petición del cliente.
 
 <details>
 <summary>**Ver el resultado**</summary>
 
-BAC = 59.000 € y duración, 19 días. El CPI sigue en 0,93 y el SPI(t), en 0,77. El coste final previsto pasa de 58.697 a 61.697 €. El retraso anterior y el cambio nuevo quedan separados: los dos días de retraso son nuestros; los dos del ensayo, del cambio.
+BAC = 59.000 € y duración, 19 días. El CPI sigue en 0,93 y el SPI(t), en 0,77. El coste final previsto pasa de 58.697 a 61.697 €. El retraso anterior y el cambio nuevo quedan separados: dos días ya los llevábamos y otros dos los añade el ensayo.
 </details>
 :::
 
@@ -215,9 +215,9 @@ Todo lo anterior cabe en una página. Quien dirige la empresa no necesita el SPI
 
 > **Electrona · Control del día 10**
 >
-> **Situación.** Entregaremos el día 19, dentro de lo prometido (20). Costará entre 58.700 y 60.400 €, sobre 56.000 presupuestados.
+> **Situación.** Sin el ensayo, prevemos entregar el día 19. Prometimos el 20. Si lo que falta cuesta lo presupuestado, cerraremos en unos 58.700 €; si se mantiene la eficiencia de hoy, en unos 60.400. El presupuesto era de 56.000.
 >
-> **Por qué.** Los materiales tardaron un día más. Fabricar X e Y está costando más de lo previsto, y esa causa sigue: explica 3.400 € de sobrecoste hasta hoy, compensados en parte con ahorros de unos 700 € en Z.
+> **Por qué.** Los materiales tardaron un día más. Fabricar X e Y está costando más de lo previsto, y falta confirmar el motivo: explica 3.400 € de sobrecoste hasta hoy, compensados en parte con ahorros de unos 700 € en Z.
 >
 > **Qué vigilamos.** Queda un día de colchón. Si Y no termina el día 12, la fecha peligra.
 >
@@ -245,9 +245,11 @@ El coste final y el CPI, en «Valor ganado». La fecha y el margen de cada activ
 Escribe el informe del día 5 con el mismo formato y en menos de 120 palabras. Incluye la previsión de coste detallada.
 
 <details>
-<summary>**Ver una solución posible**</summary>
+<summary>**Ver la solución**</summary>
 
-> **Situación.** Prevemos entregar el día 19, dentro de lo prometido (20). El coste estará entre 56.100 y 60.100 €, sobre 56.000.
+Hay muchas válidas. Esta es una posible:
+
+> **Situación.** Prevemos entregar el día 19, dentro de lo prometido (20). El presupuesto es de 56.000 €. Si se mantiene el rendimiento medio, cerraremos en unos 56.100; si X e Y siguen como en su primer día, en unos 60.100.
 >
 > **Por qué.** Los materiales de X e Y tardaron un día más. Fabricar X e Y va más lento y más caro de lo previsto, pero solo llevamos un día. El total aún no lo refleja, porque hubo ahorros en Z.
 >
@@ -261,13 +263,13 @@ Escribe el informe del día 5 con el mismo formato y en menos de 120 palabras. I
 
 La figura -@fig-electrona-controles pone los tres controles uno al lado del otro. La entrega prevista no cambió, pero en cada uno se decidió algo distinto.
 
-![Los tres controles de Electrona: qué se preveía y qué se decidió. Figura propia, generada con `figuras/09-figuras.py`.](figuras/09-controles.svg){#fig-electrona-controles fig-alt="Tres fichas sobre una línea de tiempo. Día 5: todavía parece barato; entrega el 19, coste de 56.100 a 60.100 euros; decisión, vigilar con una condición escrita. Día 10: el cliente pide un ensayo; entrega el 19, o el 21 con ensayo, coste de 58.700 a 60.400; decisión, ofrecer opciones con precio y fecha. Día 14: solo queda ensamblar; entrega el 19, coste de 60.400; decisión, confirmar la entrega y comunicar el coste."}
+![Los tres controles de Electrona: qué se preveía y qué se decidió. Figura propia, generada con `figuras/09-figuras.py`.](figuras/09-controles.svg){#fig-electrona-controles fig-alt="Tres fichas sobre una línea de tiempo. Día 5: todavía parece barato; entrega el 19, coste de 56.100 o 60.100 euros, según el supuesto; decisión, vigilar con una condición escrita. Día 10: el cliente pide un ensayo; entrega el 19, o el 21 con ensayo, coste de 58.700 o 60.400; decisión, ofrecer opciones con precio y fecha. Día 14: solo queda ensamblar; entrega el 19, coste de 60.400; decisión, confirmar la entrega y comunicar el coste."}
 
 Lo que se puede llevar a otro proyecto:
 
 - El control empieza antes que el proyecto: sin una línea base única y unas reglas de medición acordadas no hay con qué comparar.
 - Los índices dicen que algo pasa. La red y el detalle por actividades dicen dónde. La causa hay que preguntarla.
-- Una previsión es un supuesto sobre lo que falta. Se da con su intervalo y su condición.
+- Una previsión es un supuesto sobre lo que falta. Cada escenario se da con su condición, y no es una probabilidad.
 - Un índice agregado puede tapar un problema (la nave con la cimentación tarde) o exagerarlo (Electrona, día 10).
 - Alcance, plazo y coste cambian juntos. Quien decide sobre uno debe ver el efecto en los otros.
 - La línea base se cambia cuando cambia el proyecto, no cuando molesta.

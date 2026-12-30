@@ -38,7 +38,7 @@ guarda('09-real', s)
 # Los tres controles: qué se sabía y qué se decidió.
 s = cab(760, 316)
 s += linea(30, 36, 738, 36, SUAVE, 2, 'marker-end="url(#f)"')
-for i, (t, tt, f, c, col, dec) in enumerate((('Día 5', 'Todavía parece barato', '19', '56.100 a 60.100 €', 2, ('Vigilar, con una', 'condición escrita')), ('Día 10', 'El cliente pide un ensayo', '19, o 21 con ensayo', '58.700 a 60.400 €', 2, ('Ofrecer opciones', 'con precio y fecha')), ('Día 14', 'Solo queda ensamblar', '19', '60.400 €', 2, ('Confirmar la entrega', 'y comunicar el coste')))):
+for i, (t, tt, f, c, col, dec) in enumerate((('Día 5', 'Todavía parece barato', '19', '56.100 o 60.100 €', 2, ('Vigilar, con una', 'condición escrita')), ('Día 10', 'El cliente pide un ensayo', '19, o 21 con ensayo', '58.700 o 60.400 €', 2, ('Ofrecer opciones', 'con precio y fecha')), ('Día 14', 'Solo queda ensamblar', '19', '60.400 €', 2, ('Confirmar la entrega', 'y comunicar el coste')))):
     x = 20 + i * 246; m = x + 114
     s += punto(m, 36, AZUL, 8) + caja(x, 58, 228, 246, '#fff', '#c9c7c0')
     s += texto(m, 84, t, 17, AZUL, 'middle', 700) + texto(m, 105, tt, 13.5, SUAVE, 'middle')

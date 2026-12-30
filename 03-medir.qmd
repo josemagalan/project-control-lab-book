@@ -27,9 +27,9 @@ En el control integrado esto es grave, porque **el valor ganado es el presupuest
 
 **Predice.** Si quien informa añade 20 puntos a cada una, ¿el proyecto parecerá caro o barato?
 
-[Abrir: el informe optimista](https://josemagalan.github.io/project-control-lab/#v=measure&lang=es&ex=late&at=5&r=pct&op=20&le=20){.abrir target="_blank"}
+[Abrir: el informe optimista](https://josemagalan.github.io/project-control-lab/#v=measure&lang=es&ex=late&at=5&r=pct&op=20&le=20&ap=3){.abrir target="_blank"}
 
-Mira el apartado 3.
+Se abre en el apartado 3.
 
 <details>
 <summary>**Ver el resultado**</summary>
@@ -143,9 +143,9 @@ Los tres errores habituales son:
 
 **Predice.** ¿Qué diagnóstico dará el portal? ¿Y cuando llegue la factura de 3.000 €?
 
-[Abrir: la obra 3 sin la factura](https://josemagalan.github.io/project-control-lab/#v=start&lang=es&o=3&ev=12000&ac=12000&n=1){.abrir target="_blank"}
+[Abrir: la obra 3 sin la factura](https://josemagalan.github.io/project-control-lab/#v=start&lang=es&o=3&ev=12000&ac=12000&n=1&ap=3){.abrir target="_blank"}
 
-En el apartado 3, sube después el gasto real a 15.000 €.
+Se abre en el apartado 3. Sube después el gasto real a 15.000 €.
 
 <details>
 <summary>**Ver el resultado**</summary>
@@ -177,9 +177,9 @@ Por definición, su valor ganado es siempre igual al planificado. **Nunca va tar
 
 **Predice.** El proyecto llevaba hecho el 63 % de lo previsto para esa fecha. ¿Subirá o bajará ese porcentaje?
 
-[Abrir: la reforma con esfuerzo continuo](https://josemagalan.github.io/project-control-lab/#v=measure&lang=es&ex=late&at=5&r=pct&op=0&le=40){.abrir target="_blank"}
+[Abrir: la reforma con esfuerzo continuo](https://josemagalan.github.io/project-control-lab/#v=measure&lang=es&ex=late&at=5&r=pct&op=0&le=40&ap=4){.abrir target="_blank"}
 
-Mira el apartado 4.
+Se abre en el apartado 4.
 
 <details>
 <summary>**Ver el resultado**</summary>

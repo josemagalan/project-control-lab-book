@@ -129,7 +129,7 @@ Una cuarta obra, con el mismo plan, ha terminado la cimentación, lleva hecha la
 2. Coste: 19.000 − 18.000 = +1.000 €. Avance: 18.000 − 16.500 = +1.500 €. Suman 2.500 €.
 3. Solo en parte. De los 2.500 €, 1.500 son trabajo adelantado, que había que pagar de todos modos. El problema de coste son 1.000 €.
 
-[Comprobarlo en el apartado 3 del portal](https://josemagalan.github.io/project-control-lab/#v=start&lang=es&o=1&ev=18000&ac=19000&n=1){target="_blank"}.
+[Comprobarlo en el apartado 3 del portal](https://josemagalan.github.io/project-control-lab/#v=start&lang=es&o=1&ev=18000&ac=19000&n=1&ap=3){target="_blank"}.
 </details>
 ::::
 

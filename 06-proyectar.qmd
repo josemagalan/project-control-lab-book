@@ -8,7 +8,7 @@ Al terminar el recorrido básico de este capítulo podrás:
 - calcular el coste final previsto (EAC) con tres supuestos distintos;
 - prever la duración final con la programación ganada;
 - elegir el supuesto a partir de la causa de la desviación, y justificarlo;
-- presentar una previsión como un intervalo con sus condiciones;
+- presentar una previsión como dos escenarios, cada uno con su condición;
 - valorar cuánto se equivocó una previsión y en qué sentido.
 :::
 
@@ -28,13 +28,17 @@ El **factor** es el rendimiento que suponemos para el trabajo pendiente. Los má
 |:---|:-:|--:|
 | la causa ya pasó y lo que falta costará lo presupuestado | 1 | 15.000 + 16.000 = **31.000 €** |
 | la causa sigue y lo que falta rendirá como hasta ahora | CPI | 15.000 + 16.000 / 0,80 = **35.000 €** |
-| además, recuperar el plazo costará dinero | CPI · SPI | 15.000 + 16.000 / 0,58 = **42.500 €** |
+| además, recuperar el retraso costará dinero | CPI · SPI | 15.000 + 16.000 / (32/55) = **42.500 €** |
 
 : Tres previsiones con los mismos datos. {#tbl-proyectar-coste}
 
 ![El mismo gasto y tres historias sobre lo que falta. Las líneas de trazos no indican cuándo se gastará. Figura propia, generada con `figuras/06-figuras.py`.](figuras/06-historias.svg){#fig-proyectar-historias fig-alt="El gasto de la nave sube hasta 15.000 euros en la semana 4, que es un hecho. Desde ahí salen tres líneas de trazos, que son suposiciones: 31.000 euros si la causa ya pasó, 35.000 si lo que falta rinde como hasta ahora y 42.500 si además correr cuesta dinero. El presupuesto es 28.000."}
 
 Entre la primera y la última hay 11.500 €, más del 40 % del presupuesto (figura -@fig-proyectar-historias). **Los datos son los mismos: lo que cambia es la historia que contamos sobre lo que falta.** Quien elige la fórmula sin explicar la historia está eligiendo el resultado.
+
+El último factor es (12.000/15.000) · (12.000/16.500) = 32/55, alrededor de 0,58. Con 0,58 saldrían 42.586 €: el redondeo se deja para el final.
+
+Las historias de la tabla valen para la nave, que va cara y tarde. Las mismas fórmulas dan otra cosa cuando los índices pasan de 1. En la app del portal, en la semana 4, el tercer factor rebaja la previsión hasta 27.383 €, con un presupuesto de 34.000 €. Antes de contar con un ahorro así, ¿qué prueba pedirías?
 
 Con el segundo factor, la fórmula se simplifica: EAC = BAC / CPI = 28.000 / 0,80 = 35.000 €. De cualquier EAC salen otras dos cifras útiles: lo que falta por gastar (ETC = EAC − AC) y la desviación prevista al final (VAC = BAC − EAC).
 
@@ -124,16 +128,16 @@ La figura -@fig-proyectar-abanico muestra las dos previsiones de la nave semana 
 
 Presentar una previsión así tiene tres ventajas. Dice de qué depende. Indica qué hay que vigilar. Y permite decidir ahora: si la entrega en la semana 12 es inaceptable, no hay que esperar a que se cumpla.
 
-No es una probabilidad. El intervalo sale de dos supuestos, no de un cálculo de riesgo, y la realidad puede caer fuera.
+No es una probabilidad. Son dos escenarios que salen de dos supuestos, no de un cálculo de riesgo, y la realidad puede caer fuera de los dos.
 
 ::: {.callout-tip .ejemplo #ejemplo-proyectar-abanico title="Ejemplo reproducible · Fuera del abanico"}
 **Datos.** La nave industrial del capítulo [](#sec-tiempo){.capitulo}, en la semana 6, prevista con la programación ganada. El plan era de 9 semanas.
 
 **Predice.** ¿Estará la duración real, 12 semanas, dentro del abanico?
 
-[Abrir: la nave industrial con programación ganada](https://josemagalan.github.io/project-control-lab/#v=forecast&lang=es&ex=decoupled&at=6&f=index&me=es&err=abs){.abrir target="_blank"}
+[Abrir: la nave industrial con programación ganada](https://josemagalan.github.io/project-control-lab/#v=forecast&lang=es&ex=decoupled&at=6&f=index&me=es&err=abs&ap=3){.abrir target="_blank"}
 
-Cambia después a duración ganada en el apartado 3.
+Se abre en el apartado 3. Cambia después a duración ganada.
 
 <details>
 <summary>**Ver el resultado**</summary>
@@ -148,7 +152,7 @@ Un informe dice: «El proyecto costará 35.000 €». Reescríbelo para la nave
 <details>
 <summary>**Ver la solución**</summary>
 
-Una posibilidad: «El coste final estará entre 31.000 y 35.000 €, frente a los 28.000 presupuestados. Será el valor bajo si la estructura y el montaje cuestan lo previsto, y el alto si salen tan caros como el taller. La primera factura de la estructura, la semana que viene, dirá hacia dónde vamos.»
+Una posibilidad: «Si la estructura y el montaje cuestan lo previsto, el coste final será de unos 31.000 €; si salen tan caros como lo hecho hasta hoy, de unos 35.000. El presupuesto era de 28.000. La primera factura de la estructura, la semana que viene, dirá hacia dónde vamos.»
 </details>
 ::::
 
@@ -211,7 +215,7 @@ Con cuidado. El CPI baja en cada medición, así que suponer que se quedará en 
 - El coste final es lo gastado más una suposición sobre lo que falta. Con la duración ocurre lo mismo.
 - El factor representa la causa: 1 si ya pasó, el índice actual si sigue.
 - Elegir el factor suele importar más que elegir el método.
-- Una previsión útil es un intervalo con sus condiciones y con la fecha en que se sabrá más.
+- Una previsión útil da los escenarios, la condición de cada uno y la fecha en que se sabrá más. No es una probabilidad.
 - La programación ganada prevé mejor que el SPI en las simulaciones publicadas. Todos los métodos fallan más en redes muy paralelas.
 - La estabilidad del CPI a partir del 20 % no es una regla general.
 

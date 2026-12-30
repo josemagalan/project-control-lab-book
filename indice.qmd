@@ -2,7 +2,7 @@
 
 <!-- Archivo generado por filtros/indices.py en cada «quarto render» (pre-render). No lo edites a mano: los cambios se perderían. Para cambiar el contenido, cambia los capítulos; para cambiar el formato, cambia el script. -->
 
-El libro tiene 14 capítulos y 78 secciones. En la primera parte, 42 son de nivel [[Básico]{.largo}[B]{.corto}]{.nivel .basico}, 14 de nivel [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} y 9 de nivel [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas}. El **recorrido básico** son las secciones azules: se leen seguidas, capítulo a capítulo, sin las demás. Las avanzadas amplían el recorrido básico y suelen apoyarse en él; «Para saber más» cierra cada capítulo con lecturas y temas que el libro no desarrolla. La segunda parte, «El portal en clase», es para el profesorado: sus 13 secciones no llevan nivel.
+El libro tiene 14 capítulos y 79 secciones. En la primera parte, 42 son de nivel [[Básico]{.largo}[B]{.corto}]{.nivel .basico}, 14 de nivel [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} y 9 de nivel [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas}. El **recorrido básico** son las secciones azules: se leen seguidas, capítulo a capítulo, sin las demás. Las avanzadas amplían el recorrido básico y suelen apoyarse en él; «Para saber más» cierra cada capítulo con lecturas y temas que el libro no desarrolla. La segunda parte, «El portal en clase», es para el profesorado: sus 14 secciones no llevan nivel.
 
 Las actividades —51 ejemplos reproducibles, 11 cajas «En el portal» y 65 ejercicios— están listadas en el [índice de actividades](actividades.qmd), por capítulo y por módulo del portal.
 
@@ -144,4 +144,5 @@ Las actividades —51 ejemplos reproducibles, 11 cajas «En el portal» y 65 eje
 - [14.2 Dos clases, minuto a minuto](14-asignatura.qmd#sec-asignatura-clases)
 - [14.3 Lo que cuesta entender](14-asignatura.qmd#sec-asignatura-errores)
 - [14.4 Tres actividades para el aula](14-asignatura.qmd#sec-asignatura-actividades)
-- [14.5 Otros recursos para enseñar control](14-asignatura.qmd#sec-asignatura-recursos)
+- [14.5 Quince minutos para responder al cliente](14-asignatura.qmd#sec-asignatura-papeles)
+- [14.6 Otros recursos para enseñar control](14-asignatura.qmd#sec-asignatura-recursos)

@@ -117,9 +117,9 @@ Hay dos simplificaciones que conviene tener presentes. La primera: hemos reparti
 
 **Predice.** El proyecto dura lo mismo. ¿Cuánto valdrá el PV de la semana 4: más, menos o igual que 16.500 €?
 
-[Abrir: la nave, lo más tarde posible](https://josemagalan.github.io/project-control-lab/#v=plan&lang=es&ex=nave&m=late&rc=10&rg=5){.abrir target="_blank"}
+[Abrir: la nave, lo más tarde posible](https://josemagalan.github.io/project-control-lab/#v=plan&lang=es&ex=nave&m=late&rc=10&rg=5&ap=3){.abrir target="_blank"}
 
-Pasa el cursor por la gráfica del apartado 3.
+Se abre en el apartado 3. Pasa el cursor por la gráfica.
 
 <details>
 <summary>**Ver el resultado**</summary>
