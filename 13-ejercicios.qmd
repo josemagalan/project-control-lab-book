@@ -74,7 +74,7 @@ Para prepararlo:
 
 En la **rúbrica**, todas las casillas del problema valen lo mismo. Si el único fallo de una casilla viene de una cuenta anterior, se da por buena: el mismo error se penaliza una sola vez. En las preguntas, las respuestas erróneas no restan. En el informe se valora que no confunda el plazo con el coste, que dé una previsión con su cifra y que diga qué supone.
 
-**Guarda el número del examen y no compartas la dirección.** Quien tenga el enlace tiene también las soluciones.
+**Guarda el número del examen y no compartas la dirección.** Con el número y las mismas opciones puedes volver a generarlo, por ejemplo para la revisión. Quien tenga el enlace tiene también las soluciones.
 
 ## Un banco para Moodle {#sec-ejercicios-moodle}
 

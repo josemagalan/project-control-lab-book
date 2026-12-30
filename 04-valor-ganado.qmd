@@ -19,7 +19,7 @@ Al terminar el recorrido básico de este capítulo podrás:
 
 ## Tres cantidades y dos restas [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-valor-variaciones}
 
-Ya tenemos todo lo que necesita el **método del valor ganado** (*earned value management*, EVM). Al final de la semana 4, la obra 3 del capítulo [](#sec-como){.capitulo} está así. A partir de aquí la llamaremos «la nave».
+Ya tenemos todo lo que necesita la **gestión del valor ganado** (*earned value management*, EVM), que muchos textos llaman método del valor ganado. Al final de la semana 4, la obra 3 del capítulo [](#sec-como){.capitulo} está así. A partir de aquí la llamaremos «la nave».
 
 | Cantidad | Pregunta | De dónde sale | La nave, semana 4 |
 |:---|:---|:---|--:|
@@ -287,6 +287,8 @@ En los ejercicios, PV, EV y AC suelen venir dados. En un proyecto, no. Lo que ha
 $$
 CPI = \frac{3.900}{4.550} = 0{,}86 \qquad SPI = \frac{3.900}{6.600} = 0{,}59 \qquad EAC = 12.000 \cdot \frac{4.550}{3.900} = 14.000 \text{ €}
 $$
+
+EAC es el coste final estimado, aquí si lo que falta se hace con la misma eficiencia. Lo explica el capítulo [](#sec-proyectar){.capitulo}.
 
 **Paso 5. Lo que significan.** La obra va muy retrasada: se ha hecho el 59 % del trabajo previsto. Además, cada euro ha rendido 86 céntimos.
 

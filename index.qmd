@@ -2,7 +2,7 @@
 
 **Versión {{< meta libro-version >}}, borrador del {{< meta libro-revision >}}.** Los autores lo están revisando ([cómo citarlo](avisos.qmd#como-citar)). Los proyectos, los nombres y los datos de los ejemplos son inventados.
 
-Este libro enseña a controlar un proyecto en marcha: a saber cómo va, cuánto costará, cuándo terminará y qué se puede hacer. Continúa donde termina [*Proyectos a la vista*](https://josemagalan.github.io/project-network-lab-book/), pero puede leerse sin haber leído aquel. Está pensado para estudiantes de grado.
+Este libro enseña a controlar un proyecto en marcha: a saber cómo va, cuánto costará, cuándo terminará y qué se puede hacer. Continúa donde termina [*Proyectos a la vista*](https://josemagalan.github.io/project-network-lab-book/), pero se entiende por sí solo. Está pensado para estudiantes de grado.
 
 **Empieza por el [capítulo «¿Cómo va el proyecto?»](01-como-va.qmd).** Las actividades se hacen con papel, calculadora y el portal de control integrado de proyectos, que se abre en el navegador sin instalar nada.
 

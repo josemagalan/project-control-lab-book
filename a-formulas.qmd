@@ -11,7 +11,7 @@
 | PD | Duración planificada | La duración del plan | SAC |
 | AT | Tiempo transcurrido | La fecha de control, contada desde el comienzo | |
 | ES | Programación ganada | Cuándo preveía el plan tener hecho lo que hoy está hecho | |
-| TPD, TED | Duración planificada y ganada | Suma de las duraciones previstas y ganadas de las actividades | |
+| TPD, TED | Duración planificada y ganada, acumuladas | Suma de las duraciones previstas y ganadas de las actividades | |
 | ED(t) | Duración ganada del proyecto | Cuándo preveía el plan la duración ganada de hoy | |
 
 ## Comparar {.unnumbered #comparar}

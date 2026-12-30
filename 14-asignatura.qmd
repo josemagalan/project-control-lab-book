@@ -8,7 +8,7 @@ aliases:
 **Portal:** la página [Para el profesorado](https://josemagalan.github.io/project-control-lab/#v=teach&lang=es){target="_blank"}, que abre cada tramo de las dos clases de este capítulo.
 
 ::: {.callout-important .objetivos title="Para qué sirve este capítulo"}
-Para decidir cuántas sesiones dedicar al control de proyectos y qué hacer en cada una. Hay un plan de ocho sesiones, otro de cuatro y el guion de dos clases. Parten de la experiencia de dar esta materia, pero las sesiones, tal como están aquí, todavía no las hemos llevado al aula.
+Para decidir cuántas sesiones dedicar al control de proyectos y qué hacer en cada una. Hay un plan de ocho sesiones, otro de cuatro y el guion de dos clases. Nacen de nuestra experiencia enseñando la materia, pero, tal como están aquí, todavía no los hemos probado en el aula.
 :::
 
 ## Ocho sesiones, o cuatro {#sec-asignatura-sesiones}
@@ -51,7 +51,7 @@ Si solo hay sitio para dos clases de 50 minutos, este guion va de la primera pre
 
 | Minutos | Clase 2. Del dinero al tiempo, y a la decisión | Para preguntar |
 |:-:|:-----|:-----|
-| 0–10 | [La reforma en la semana 12](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=12){target="_blank"} | El SPI ha subido de 0,78 a 0,87. ¿Está recuperando plazo? |
+| 0–10 | [La reforma en la semana 12](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=12){target="_blank"} | Desde la semana 7, el SPI ha subido de 0,78 a 0,87. ¿Está recuperando plazo? |
 | 10–25 | [ES en la semana 7](https://josemagalan.github.io/project-control-lab/#v=es&lang=es&p=late&at=7){target="_blank"}, a mano | ¿Cuándo preveía el plan tener hecho lo de hoy? |
 | 25–38 | [Proyectar](https://josemagalan.github.io/project-control-lab/#v=forecast&lang=es){target="_blank"} con varios supuestos | ¿Qué tendría que ser cierto? |
 | 38–47 | [Localizar el problema](https://josemagalan.github.io/project-control-lab/#v=path&lang=es){target="_blank"} | ¿Qué actividad en curso mueve la entrega? |
@@ -59,7 +59,7 @@ Si solo hay sitio para dos clases de 50 minutos, este guion va de la primera pre
 
 : Segunda clase. {#tbl-asignatura-clase2}
 
-La pregunta que abre la segunda clase tiene trampa. No recupera plazo: el SPI(t) sigue en 0,75, y la reforma acabó tres semanas tarde (capítulo [](#sec-tiempo){.capitulo}).
+La pregunta que abre la segunda clase tiene trampa. No recupera plazo: el SPI(t) ha pasado de 0,76 a 0,75, y la reforma acabó tres semanas tarde (capítulo [](#sec-tiempo){.capitulo}).
 
 ## Lo que cuesta entender {#sec-asignatura-errores}
 
@@ -67,7 +67,7 @@ La pregunta que abre la segunda clase tiene trampa. No recupera plazo: el SPI(t)
 
 **Tres ideas que suelen resistirse después.** Como la anterior, las vemos al dar la materia, en clase y en línea. No salen de un estudio que las haya medido.
 
-- Comparar el gasto con el plan y llamarlo sobrecoste. La sesión 1 está pensada para que esa comparación falle a la vista de toda la clase.
+- Comparar el gasto con el plan y llamar ahorro o sobrecoste a la diferencia. La sesión 1 está pensada para que esa comparación falle a la vista de toda la clase.
 - Creer que SPI = 1 significa «a tiempo». Funciona bien enseñar el final de la reforma antes de explicar ES.
 - Tomar una previsión por un resultado. Cuando te den una fecha, pregunta: «¿Qué tendría que pasar para que llegáramos ese día?».
 

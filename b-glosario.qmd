@@ -1,6 +1,6 @@
 # Glosario español–inglés {#sec-glosario}
 
-Los programas y casi toda la bibliografía están en inglés. Esta tabla da el término inglés de cada concepto, su sigla y el capítulo donde se explica. Las fórmulas están en [Fórmulas y siglas](a-formulas.qmd).
+Los programas y casi toda la bibliografía están en inglés, y por eso el libro usa las siglas inglesas. Esta tabla da el término inglés de cada concepto, su sigla y el capítulo donde se explica. Las fórmulas están en [Fórmulas y siglas](a-formulas.qmd).
 
 ::: {.glosario}
 {{< include apendices/_glosario.md >}}

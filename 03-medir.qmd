@@ -64,7 +64,7 @@ Antes de empezar, deja acordado **qué tendrá que enseñarte el equipo el próx
 
 ![Cuánto valor gana un mismo paquete, hecho al 40 %, según la regla. Con el porcentaje estimado, ganaría lo que se estimara. Figura propia, generada con `figuras/03-figuras.py`.](figuras/03-reglas.svg){#fig-medir-reglas fig-alt="Cinco gráficos pequeños con el valor ganado frente al trabajo hecho. Con 0/100 no se gana nada hasta terminar. Con 25/75 y 50/50 se gana una parte al empezar y el resto al terminar. Con hitos cada 25 % la línea sube en escalones. Con medición física es una recta. Un paquete hecho al 40 % gana el 0, 25, 50, 25 y 40 %."}
 
-Las tres primeras no preguntan «¿cuánto llevas?», sino «¿has empezado?, ¿has terminado?, ¿has pasado este hito?». Son preguntas con una respuesta que otra persona puede verificar.
+Las tres primeras no preguntan «¿cuánto llevas?», sino «¿has empezado?, ¿has terminado?, ¿has pasado este hito?». A la primera se contesta con una impresión. A las otras, enseñando algo.
 
 Ninguna regla es neutral, como muestra la figura -@fig-medir-reglas. El ejemplo siguiente aplica varias al mismo trabajo. Para aislar su efecto, el portal deja fijo el valor planificado. En un proyecto real, la regla se aplica igual al plan y al avance.
 

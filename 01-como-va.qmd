@@ -36,7 +36,7 @@ Para decidir hay que ir a la obra. Este es el plan, con cuatro actividades:
 
 : El plan de la nave. Suponemos que el presupuesto de cada actividad se reparte por igual entre sus semanas. Los datos son inventados. {#tbl-como-plan}
 
-De ahí salen los 16.500 €. Al final de la semana 4 tendrían que estar terminada la cimentación (3.000 €), hecha una de las cuatro semanas de estructura (1.500 €) y hechas cuatro de las cinco semanas de fabricación (12.000 €).
+De ahí salen los 16.500 €. Al final de la semana 4 debería estar hecha toda la cimentación (3.000 €), una de las cuatro semanas de estructura (1.500 €) y cuatro de las cinco de fabricación (12.000 €).
 
 ::: {.callout-tip .ejemplo #ejemplo-como-informe title="Ejemplo reproducible · El informe de gastos"}
 **Datos.** El informe de la nave al final de la semana 4.
@@ -97,7 +97,7 @@ $$
 
 En la obra 3 los dos problemas se compensan en el informe: el sobrecoste sube el gasto y el trabajo sin hacer lo baja. La cifra que parecía tranquila escondía la peor de las tres obras.
 
-**Los tres datos tienen nombre.** Lo previsto es el **valor planificado** (*planned value*, PV). El trabajo hecho, a precio de presupuesto, es el **valor ganado** (*earned value*, EV). Lo gastado es el **coste real** (*actual cost*, AC). Con ellos se construye el método del valor ganado, el del capítulo [](#sec-valor){.capitulo}. «Ganado» no quiere decir beneficio: quiere decir que ese trabajo ya está hecho y que su parte del presupuesto está ganada.
+**Los tres datos tienen nombre.** Lo previsto es el **valor planificado** (*planned value*, PV). El trabajo hecho, a precio de presupuesto, es el **valor ganado** (*earned value*, EV). Lo gastado es el **coste real** (*actual cost*, AC). Con ellos se construye el método del valor ganado, el del capítulo [](#sec-valor){.capitulo}. «Ganado» no quiere decir beneficio: quiere decir que ese trabajo ya está hecho y cuenta por lo que valía en el presupuesto.
 
 ::: {.callout-tip .ejemplo #ejemplo-como-dato title="Ejemplo reproducible · La obra 3"}
 **Datos.** La obra 3 al final de la semana 4.
@@ -264,7 +264,7 @@ Cada paso responde a una pregunta:
 
 : El ciclo de control aplicado a la obra 2. {#tbl-como-ciclo}
 
-Fíjate en las dos flechas que salen de «Decidir»: una cambia lo que hacemos y la otra, el plan. Si cada desviación se arregla cambiando el plan, el proyecto siempre irá según el plan y el control no servirá para nada. La guía de costes de la oficina de control del Congreso de Estados Unidos (GAO) llama *rubber baseline*, línea base de goma, a la que se mueve para ocultar las variaciones de coste, y pide registrar todos los cambios [@gao2020]. El capítulo [](#sec-decidir){.capitulo} trata de cuándo está justificado cambiarla.
+Fíjate en las dos flechas que salen de «Decidir»: una cambia lo que hacemos y la otra, el plan. Si cada desviación se arregla cambiando el plan, nunca habrá desviaciones y el control no servirá para nada. La guía de costes de la oficina de control del Congreso de Estados Unidos (GAO) llama *rubber baseline*, línea base de goma, a la que se mueve para ocultar las variaciones de coste, y pide registrar todos los cambios [@gao2020]. El capítulo [](#sec-decidir){.capitulo} trata de cuándo está justificado cambiarla.
 
 :::: {.callout-note .ejercicio #ejercicio-como-ciclo title="Ejercicio · ¿Qué paso falta?"}
 ¿Qué paso del ciclo se han saltado en cada caso?

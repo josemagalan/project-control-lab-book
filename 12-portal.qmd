@@ -68,15 +68,16 @@ También se puede escribir a mano. Este abre la reforma en la semana 7:
 | `p` | El proyecto, en valor ganado, programación ganada, duración ganada y comparativa | `late`, la reforma |
 | `ex` | El ejemplo, en los demás módulos | `nave`, `electrona`, `fence` |
 | `at` | La fecha de control | `7` |
+| `cp`, `xat` | El proyecto del cambio de alcance y la fecha del laboratorio, en «Decidir», que no usa `ex` ni `at` | `nave`, `electrona`; `4` |
 | `ap` | El apartado en el que se abre un módulo | `2` |
 | `sol` | La solución, en «De los datos a los índices» | `0`, `1` |
 | `seed`, `lvl` | El número y el nivel de un ejercicio | `31`; `easy`, `medium`, `hard` |
 
 : Los parámetros más útiles de la dirección. {#tbl-portal-parametros}
 
-Si escribes tu propio proyecto, viaja entero en la dirección, en el parámetro `c`. Quien reciba el enlace lo verá todo, también los nombres y los importes. Antes de enviarlo, pregúntate si enseñarías en clase esos nombres y esos importes. Si no, cámbialos.
+Si escribes tu propio proyecto, viaja entero en la dirección, en el parámetro `c`. Quien reciba el enlace lo verá todo. Antes de enviarlo, pregúntate si enseñarías en clase esos nombres y esos importes. Si no, cámbialos.
 
-**Sin conexión.** El portal es una carpeta de archivos. Se puede descargar del [repositorio](https://github.com/josemagalan/project-control-lab) y abrir `index.html`. Los enlaces copiados desde esa copia solo funcionan en tu equipo.
+**Sin conexión.** El portal es una carpeta de archivos. Se puede descargar del [repositorio](https://github.com/josemagalan/project-control-lab) y abrir `index.html`. Los enlaces copiados desde ahí solo funcionan en tu equipo: para repartirlos, cópialos de la versión web.
 
 ## Resumen {.unnumbered #resumen}
 

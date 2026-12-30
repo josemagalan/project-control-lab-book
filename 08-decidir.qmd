@@ -130,9 +130,9 @@ Hay tres maneras de tratarlo:
 | Coste final previsto | 31.000 € | 34.000 € | 34.000 € | 34.000 € |
 | Final previsto | 10 | 11 | 11 | 11 |
 
-: La misma petición, tratada de tres formas. {#tbl-decidir-cambio}
+: La misma petición de cambio, tratada de tres formas. {#tbl-decidir-cambio}
 
-- **Hacerlo sin decirlo.** Es lo más cómodo hoy. Pero los 3.000 € de la puerta aparecerán en el gasto y en el plan no habrá ninguna puerta. En los informes parecerá que el equipo trabaja mal. Muchos cambios pequeños tratados así hunden un proyecto. Se conoce como *scope creep*, la corrupción gradual del alcance.
+- **Hacerlo sin decirlo.** Es lo más cómodo hoy. Pero los 3.000 € de la puerta aparecerán en el gasto y en el plan no habrá ninguna puerta. En los informes parecerá que el equipo trabaja mal. Muchos cambios pequeños tratados así hunden un proyecto. Es el aumento de alcance sin control, o *scope creep*.
 - **Aprobar el cambio.** El plan incluye el trabajo nuevo **desde hoy**. El presupuesto sube 3.000 € y la duración, una semana. El CPI y el SPI(t) no se mueven, porque lo ya hecho se sigue comparando con lo que se había prometido.
 - **Copiar la realidad en el plan.** Aprovechando el cambio, se pone como presupuesto lo que se cree que va a costar todo. Los índices valen 1. El proyecto costará y durará lo mismo. Es la **línea base de goma** del capítulo [](#sec-como){.capitulo}.
 

@@ -285,7 +285,7 @@ No hacer nada también es una decisión (capítulo [](#sec-decidir){.capitulo}).
 
 **El hilo del libro.** Muchas de estas situaciones engañan a quien mira una sola dimensión: un gasto bajo puede ser un retraso y un índice bueno, un dato que falta. Las cinco preguntas obligan a mirarlas todas.
 
-**Puedes seguir cuando**, ante un índice malo, lo primero que hagas sea una pregunta y no un diagnóstico.
+**Puedes seguir cuando**, ante un índice malo, o sospechosamente bueno, lo primero que hagas sea una pregunta y no un diagnóstico.
 
 ## Referencias del capítulo {.unnumbered #referencias}
 

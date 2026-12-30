@@ -78,7 +78,7 @@ Los materiales de X e Y han tardado un día más. PV = 22.000 €, EV = 17.750�
 
 : El coste por actividades, día 5. {#tbl-electrona-dia5}
 
-Lo que va bien ha terminado o casi. **Lo que va mal acaba de empezar**, y son las dos actividades más caras del proyecto. El ahorro de C ya no puede crecer: está terminada. Del sobrecoste no lo sabemos. Solo llevamos un día fabricando X e Y: ¿se está pagando la puesta en marcha o saldrá así de caro cada día? Es la pregunta para el taller.
+Lo que va bien ha terminado o casi. **Lo que va mal acaba de empezar**, y son las dos actividades más caras del proyecto. El ahorro de C ya no puede crecer, porque está terminada. El sobrecoste de X e Y, sí. Solo llevamos un día fabricándolos: ¿se está pagando la puesta en marcha o saldrá así de caro cada día? Es la pregunta para el taller.
 
 Con el plazo pasa algo parecido. La red dice que el proyecto acabará el día 19: un día por los materiales y otro porque Y va más despacio de lo previsto. Se han gastado 2 de los 3 días de colchón con un tercio del trabajo hecho.
 
@@ -225,7 +225,7 @@ Todo lo anterior cabe en una página. Quien dirige la empresa no necesita el SPI
 >
 > **Anexo.** CPI 0,93 · SPI(t) 0,77 · avance 62 % · detalle por actividades.
 
-Los índices están, pero en el anexo. El informe empieza por el final, separa causas de síntomas y termina con una decisión y una fecha.
+Los índices están, pero en el anexo. El informe empieza por cuándo se entrega y cuánto costará, separa causas de síntomas y termina con una decisión y una fecha.
 
 ::: {.callout-tip .ejemplo #ejemplo-electrona-informe title="Ejemplo reproducible · De dónde sale cada cifra"}
 **Datos.** El informe anterior.

@@ -148,8 +148,8 @@ La **gestión de la duración ganada** (*earned duration management*, EDM) de @k
 El procedimiento es el mismo, con semanas de actividad en lugar de euros:
 
 1. **Duración planificada acumulada** (TPD): las semanas de actividad que debían estar hechas, sumando todas las actividades.
-2. **Duración ganada** (TED): la duración de cada actividad por su porcentaje completado, y se suman.
-3. **ED(t)**: el momento en el que el plan preveía esa duración ganada. Se busca en la curva, igual que ES.
+2. **Duración ganada acumulada** (TED): la duración de cada actividad por su porcentaje completado, y se suman.
+3. **Duración ganada del proyecto** (ED(t)): el momento en el que el plan preveía esa duración acumulada. Se busca en la curva, igual que ES.
 4. **DPI** = ED(t) / AT, el índice de rendimiento de la duración.
 
 Para la nave industrial en la semana 6, el plan preveía 19 semanas de actividad. ¿Cómo caben 19 en seis? Hay varios trabajos en marcha a la vez, y se suman las semanas de todos ellos. Se han ganado:
