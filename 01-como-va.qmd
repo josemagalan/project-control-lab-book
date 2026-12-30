@@ -5,27 +5,16 @@
 ::: {.callout-warning .objetivos title="Objetivos del capítulo"}
 Al terminar el recorrido básico de este capítulo podrás:
 
-- explicar por qué comparar lo gastado con lo previsto no dice cómo va un proyecto;
-- separar esa diferencia en dos: lo que se debe al coste y lo que se debe al avance;
-- explicar en qué se diferencia controlar un proyecto de controlar una operación repetitiva;
+- explicar por qué un informe de gasto y otro de calendario, aunque los dos sean correctos, no bastan para saber cómo va un proyecto;
 - justificar con un ejemplo por qué alcance, plazo y coste se controlan juntos;
+- separar la diferencia entre el gasto y el plan en dos partes: la que se debe al coste y la que se debe al avance;
+- explicar en qué se diferencia controlar un proyecto de controlar una operación repetitiva;
 - ordenar los pasos del ciclo de control.
 :::
 
-## Un informe tranquilizador [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-como-informe}
+## Dos informes tranquilizadores [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-como-informe}
 
-Diriges la construcción de una nave pequeña. El plan dura 9 semanas y cuesta 28.000 €. Termina la semana 4 y administración te envía este informe:
-
-| Concepto | Hasta la semana 4 |
-|:---|--:|
-| Gasto previsto | 16.500 € |
-| Gasto real | 15.000 € |
-
-¿Cómo va la obra?
-
-«Vamos bien. Nos hemos ahorrado 1.500 €.» Antes de dar la buena noticia, ¿ha llegado el hormigón? Si no ha llegado, tampoco se ha pagado.
-
-Para decidir hay que ir a la obra. Este es el plan, con cuatro actividades:
+Diriges la construcción de una nave pequeña. Este es el plan, con cuatro actividades:
 
 | Actividad | Semanas | Presupuesto | Espera a |
 |:---|:-:|--:|:-:|
@@ -36,7 +25,14 @@ Para decidir hay que ir a la obra. Este es el plan, con cuatro actividades:
 
 : El plan de la nave. Suponemos que el presupuesto de cada actividad se reparte por igual entre sus semanas. Los datos son inventados. {#tbl-como-plan}
 
-De ahí salen los 16.500 €. Al final de la semana 4 debería estar hecha toda la cimentación (3.000 €), una de las cuatro semanas de estructura (1.500 €) y cuatro de las cinco de fabricación (12.000 €).
+El plan dura 9 semanas y cuesta 28.000 €. Termina la semana 4 y administración te envía este informe:
+
+| Concepto | Hasta la semana 4 |
+|:---|--:|
+| Gasto previsto | 16.500 € |
+| Gasto real | 15.000 € |
+
+«Vamos bien. Nos hemos ahorrado 1.500 €.» Antes de dar la buena noticia, ¿basta con este informe?
 
 ::: {.callout-tip .ejemplo #ejemplo-como-informe title="Ejemplo reproducible · El informe de gastos"}
 **Datos.** El informe de la nave al final de la semana 4.
@@ -50,28 +46,104 @@ Responde en el apartado 1 del módulo.
 <details>
 <summary>**Ver el resultado**</summary>
 
-No puedes afirmar ninguna de las dos cosas. El informe dice cuánto dinero ha salido, pero no qué se ha hecho con él.
+No puedes afirmar ninguna de las dos cosas. Si el hormigón no ha llegado, tampoco se ha pagado. El informe dice cuánto dinero ha salido, pero no qué se ha hecho con él.
 </details>
 :::
 
+Así que pides otro informe a quien lleva el calendario. Te contesta el mismo día: la cimentación ha terminado una semana tarde y la estructura no ha podido empezar. Si lo demás dura lo previsto, la nave se entregará en la semana 10, no en la 9.
+
+Ahora sí parece que lo tienes todo. Uno ha mirado el dinero, otro ha mirado el tiempo, y los dos han hecho bien su trabajo. La conclusión sale sola: **vamos una semana tarde, pero estamos ahorrando.**
+
+En la parcela de al lado se construye otra nave igual, con el mismo plan. Sus dos informes dicen exactamente lo mismo que los tuyos: 15.000 € gastados y entrega en la semana 10. ¿Van igual las dos obras? Las visitas y encuentras esto:
+
+| Actividad | Tu obra | La de al lado |
+|:---|--:|--:|
+| A · Cimentación | 100 % | 100 % |
+| B · Estructura | 0 % | 0 % |
+| C · Fabricación en taller | 60 % | 80 % |
+| D · Montaje y acabados | 0 % | 0 % |
+
+: Trabajo hecho en las dos obras al final de la semana 4. {#tbl-como-visita}
+
+No van igual. Con el mismo dinero, la de al lado tiene hecha una semana más de fabricación. Si ella está pagando lo que se había presupuestado, tú estás pagando de más, y lo que parecía un ahorro es un sobrecoste (figura -@fig-como-informes).
+
+![Los mismos informes, distinto trabajo hecho. Figura propia, generada con `figuras/01-figuras.py`.](figuras/01-dos-informes.svg){#fig-como-informes fig-alt="Dos columnas, tu obra y la de al lado. Arriba, los dos informes son idénticos: gasto, 1.500 euros menos de lo previsto; calendario, entrega en la semana 10, una tarde. Abajo, lo que hay en el taller es distinto: tres semanas de fabricación hechas de cinco en tu obra y cuatro de cinco en la de al lado."}
+
+¿Quién se ha equivocado? Nadie. Administración no sabe cuánto trabajo se ha hecho con ese dinero. Quien lleva el calendario no sabe cuánto ha costado. Y que el taller vaya más lento no cambia la entrega, porque el montaje tiene que esperar de todos modos a la estructura. Cada informe responde bien a su pregunta, y la que importa se queda sin hacer: **¿cuánto trabajo hemos comprado con lo que llevamos gastado?**
+
+## Por qué tiene que ser integrado [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-como-integrado}
+
+Antes de estudiar este tema, lo más habitual es controlar el tiempo por un lado y el coste por otro. También lo hacen muchas organizaciones, con el gasto en un departamento y el calendario en otro. ¿Qué se pierde?
+
+Lo primero que se pierde es **el diagnóstico**. Con los dos informes delante, tu obra y la de al lado eran la misma. Juntar los papeles encima de la mesa no arregla el problema, porque a los dos les falta el mismo dato. Hay otras dos razones.
+
+**Las decisiones cruzan las dimensiones.** El alcance, el cronograma y las finanzas están tan ligados que un cambio en uno suele afectar a los otros [@pmi2025, guía, p. 57]. Vuelve a la nave de al lado y supón que hay que recuperar la semana perdida. Estas son algunas salidas:
+
+| Decisión | Alcance | Plazo | Coste |
+|:---|:---|:---|:---|
+| Aceptar el retraso | Igual | Semana 10 | Sin coste de aceleración, pero el retraso puede tener el suyo |
+| Acortar la estructura una semana | Igual | Semana 9 | +2.000 € |
+| Acortar la fabricación una semana | Igual | Semana 10 | +800 € |
+| Entregar sin parte de los acabados y ahorrar una semana | Menor | Semana 9 | Menor, si el cliente lo acepta |
+
+: Cuatro respuestas a un mismo retraso. Los costes de acortar son supuestos. {#tbl-como-decisiones}
+
+![Las tres primeras respuestas, sobre el calendario. Acortar la fabricación solo alarga la espera hasta el montaje. Figura propia, generada con `figuras/01-figuras.py`.](figuras/01-decisiones.svg){#fig-como-decisiones fig-alt="Tres calendarios de la nave de al lado, con la cimentación terminada en la semana 4. Si se acepta el retraso, se entrega en la semana 10. Si se acorta la estructura una semana, por 2.000 euros, en la 9. Si se acorta la fabricación, por 800 euros, en la 10, porque el montaje sigue esperando a la estructura."}
+
+Ninguna recupera la semana gratis. Quien solo mira el calendario elegirá la segunda sin ver los 2.000 €. Quien solo mira el gasto elegirá la primera, o recortará el alcance sin preguntar qué pierde el cliente. Y la tercera, la más barata de las que aceleran, no sirve (figura -@fig-como-decisiones): la fabricación tenía holgura, así que terminarla antes no adelanta el montaje, que espera a la estructura. Para verlo hacen falta a la vez el coste, el plazo y la red de precedencias.
+
+**Las partes y el total cuentan historias distintas.** Las dos naves han gastado lo mismo y se entregan el mismo día. La diferencia está dentro, en una actividad que ni siquiera retrasa la obra. Quien solo mira los totales no la encuentra.
+
+El control es **integrado**, por tanto, en tres sentidos: mide alcance, plazo y coste sobre el mismo trabajo, relaciona cada actividad con el conjunto y valora cada decisión por su efecto en todas las dimensiones.
+
+::: {.callout-tip .ejemplo #ejemplo-como-integrado title="Ejemplo reproducible · Dónde poner el dinero"}
+**Datos.** La misma nave, con una semana de retraso en la cimentación y sin adelanto en la fabricación. Estamos al final de la semana 4.
+
+**Predice.** ¿Qué actividad acortarías para entregar en la semana 9? ¿Cuál es la más barata que lo consigue?
+
+[Abrir: el laboratorio de decisiones](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=1&s=0&xat=4&cp=nave&h=approved){.abrir target="_blank"}
+
+El laboratorio está en el módulo «Decidir», en el apartado 1. Elige en **¿Qué actividad acelerarías?** y pulsa **Aplicar**. El SPI(t) que aparece allí se explica en el capítulo [](#sec-tiempo){.capitulo}; de momento, fíjate en la duración final y en el coste.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Lo consiguen la estructura, por 2.000 €, y el montaje, por 2.500 €. La estructura es la más barata. El montaje tiene una ventaja: la decisión puede esperar a ver cómo avanza la estructura, que quizá termine antes de lo previsto. El portal no deja acortar la fabricación en esa semana porque ya casi ha terminado; la fila de los 800 € de la tabla supone que se decidió antes.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-como-integrado title="Ejercicio · Dos obras, una fecha"}
+Comprueba el informe del calendario. En las dos naves, la cimentación terminó en la semana 4 y la estructura no ha empezado. A tu taller le quedan dos semanas de fabricación y al de al lado, una. Si a partir de ahora todo dura lo planificado, ¿cuándo se entrega cada nave? ¿Hasta qué semana podría alargarse tu fabricación sin que el calendario lo notara?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Las dos, en la semana 10. La estructura ocupa las semanas 5 a 8 y el montaje, la 9 y la 10. Tu fabricación acaba en la semana 6 y la de al lado, en la 5: las dos, antes que la estructura.
+
+Tu fabricación podría alargarse hasta la semana 8 sin mover la entrega. Durante esas semanas el taller puede estar trabajando mal y caro, y el informe del calendario seguirá diciendo «semana 10».
+</details>
+::::
+
 ## El dato que falta [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-como-dato}
 
-Imagina tres obras con el mismo plan y el mismo informe de gastos. Las visitas y encuentras esto:
+Hace falta saber cuánto trabajo se ha hecho y poder compararlo con el dinero. Volvamos a las dos naves y añadamos una tercera, con el mismo plan y el mismo informe de gastos, que va al día. Para no confundirlas, las numeramos: la tercera será la obra 1; la de al lado, la obra 2, y la tuya, la obra 3.
 
 | Actividad | Debería estar | Obra 1 | Obra 2 | Obra 3 |
 |:---|--:|--:|--:|--:|
-| A · Cimentación | 100 % | 100 % | 100 % | 100 % |
-| B · Estructura | 25 % | 25 % | 0 % | 0 % |
-| C · Fabricación en taller | 80 % | 80 % | 80 % | 60 % |
-| D · Montaje y acabados | 0 % | 0 % | 0 % | 0 % |
+| A · Cimentación | 100 % | 100 % | 100 % | 100 % |
+| B · Estructura | 25 % | 25 % | 0 % | 0 % |
+| C · Fabricación en taller | 80 % | 80 % | 80 % | 60 % |
+| D · Montaje y acabados | 0 % | 0 % | 0 % | 0 % |
 
 : Trabajo hecho en cada obra al final de la semana 4. {#tbl-como-obras}
 
-Para comparar este trabajo con el gasto hay que ponerlo en la misma unidad. La solución es valorarlo **a precio de presupuesto**: si una actividad presupuestada en 15.000 € está al 60 %, el trabajo hecho vale 9.000 €, haya costado lo que haya costado. En la obra 3:
+Los porcentajes no se pueden restar de los euros. Hay que poner el trabajo en la misma unidad que el gasto, y la solución es valorarlo **a precio de presupuesto**: si una actividad presupuestada en 15.000 € está al 60 %, el trabajo hecho vale 9.000 €, haya costado lo que haya costado. En la obra 3:
 
 $$
 3.000 \cdot 100\,\% + 15.000 \cdot 60\,\% = 12.000 \text{ €}
 $$
+
+El plan se valora igual. Al final de la semana 4 debería estar hecha toda la cimentación (3.000 €), una de las cuatro semanas de estructura (1.500 €) y cuatro de las cinco de fabricación (12.000 €). De ahí salen los 16.500 € del informe.
 
 La figura -@fig-como-obras muestra las tres obras. El gasto y el plan son iguales en todas; el trabajo hecho, no.
 
@@ -79,9 +151,9 @@ La figura -@fig-como-obras muestra las tres obras. El gasto y el plan son iguale
 
 - **La obra 1 ahorra.** Ha hecho todo lo previsto y ha costado 1.500 € menos.
 - **La obra 2 va tarde.** Lo hecho ha costado justo lo presupuestado. Los 1.500 € que faltan por gastar son la semana de estructura que falta por hacer: la cimentación tardó cuatro semanas en vez de tres.
-- **La obra 3 va tarde y sale cara.** Faltan 4.500 € de trabajo, y por un trabajo de 12.000 € se han pagado 15.000.
+- **La obra 3 va tarde y sale cara.** Faltan 4.500 € de trabajo, y por un trabajo de 12.000 € se han pagado 15.000. No estabas ahorrando 1.500 €: estabas pagando 3.000 de más.
 
-La diferencia que veía administración, 15.000 − 16.500 = −1.500 €, mezcla dos cosas distintas. El trabajo hecho permite separarlas:
+La diferencia que veía administración, 15.000 − 16.500 = −1.500 €, mezclaba dos cosas distintas. El trabajo hecho permite separarlas:
 
 $$
 \underbrace{\text{gasto} - \text{plan}}_{\text{lo que ve el informe}} = \underbrace{(\text{gasto} - \text{hecho})}_{\text{coste}} + \underbrace{(\text{hecho} - \text{plan})}_{\text{avance}}
@@ -97,7 +169,22 @@ $$
 
 En la obra 3 los dos problemas se compensan en el informe: el sobrecoste sube el gasto y el trabajo sin hacer lo baja. La cifra que parecía tranquila escondía la peor de las tres obras.
 
-**Los tres datos tienen nombre.** Lo previsto es el **valor planificado** (*planned value*, PV). El trabajo hecho, a precio de presupuesto, es el **valor ganado** (*earned value*, EV). Lo gastado es el **coste real** (*actual cost*, AC). Con ellos se construye el método del valor ganado, el del capítulo [](#sec-valor){.capitulo}. «Ganado» no quiere decir beneficio: quiere decir que ese trabajo ya está hecho y cuenta por lo que valía en el presupuesto.
+Fíjate también en lo que este cálculo no dice. A la obra 3 le falta el triple de trabajo que a la 2, medido en dinero, y las dos se entregan el mismo día. El dinero dice cuánto trabajo falta, pero no cuánto tiempo ni si mueve la entrega. Los capítulos [](#sec-tiempo){.capitulo} y [](#sec-localizar){.capitulo} tratan de esos dos límites.
+
+**El mismo cálculo, por partes.** El total puede ir bien y tener dentro un problema grave. Rozenes [-@rozenes2004, cap. 3] lo ilustra con un subconjunto formado por dos compras y un trabajo de integración (en miles de dólares):
+
+| Trabajo | Previsto | Hecho | Gastado |
+|:---|--:|--:|--:|
+| Compra 1 | 100 | 100 | 100 |
+| Compra 2 | 200 | 200 | 200 |
+| Integración | 3 | 1 | 5 |
+| **Total** | **303** | **301** | **305** |
+
+: Un total casi perfecto con un problema dentro, según Rozenes [-@rozenes2004, cap. 3]. {#tbl-como-rozenes}
+
+En el total, lo hecho y lo gastado se desvían del plan menos de un 1 %. Pero la integración ha hecho un tercio de lo previsto y ha costado cinco veces lo que vale. Como pesa poco dinero, no se nota, y sin integración las dos compras no sirven de nada.
+
+**El dato que faltaba tiene nombre.** El trabajo hecho, a precio de presupuesto, se llama **valor ganado**. «Ganado» no quiere decir beneficio: quiere decir que ese trabajo ya está hecho y cuenta por lo que valía en el presupuesto. De momento basta con el nombre. Antes de sacarle partido hay que tener un buen plan (capítulo [](#sec-plan){.capitulo}) y saber medir lo hecho (capítulo [](#sec-medir){.capitulo}). El capítulo [](#sec-valor){.capitulo} construye con él los índices.
 
 ::: {.callout-tip .ejemplo #ejemplo-como-dato title="Ejemplo reproducible · La obra 3"}
 **Datos.** La obra 3 al final de la semana 4.
@@ -116,7 +203,7 @@ La tabla de avance basta para ver que falta trabajo: 4.500 € a precio de pres
 :::
 
 :::: {.callout-note .ejercicio #ejercicio-como-dato title="Ejercicio · Una cuarta obra"}
-Una cuarta obra, con el mismo plan, ha terminado la cimentación, lleva hecha la mitad de la estructura y el 80 % de la fabricación. Ha gastado 19.000 €. En el informe aparece con 2.500 € de gasto por encima de lo previsto.
+Una cuarta obra, con el mismo plan, ha terminado la cimentación, lleva hecha la mitad de la estructura y el 80 % de la fabricación. Ha gastado 19.000 €. En el informe aparece con 2.500 € de gasto por encima de lo previsto.
 
 1. ¿Cuánto vale el trabajo hecho?
 2. Separa los 2.500 € en coste y avance.
@@ -125,7 +212,7 @@ Una cuarta obra, con el mismo plan, ha terminado la cimentación, lleva hecha la
 <details>
 <summary>**Ver la solución**</summary>
 
-1. 3.000 + 6.000 · 50 % + 15.000 · 80 % = 18.000 €.
+1. 3.000 + 6.000 · 50 % + 15.000 · 80 % = 18.000 €.
 2. Coste: 19.000 − 18.000 = +1.000 €. Avance: 18.000 − 16.500 = +1.500 €. Suman 2.500 €.
 3. Solo en parte. De los 2.500 €, 1.500 son trabajo adelantado, que había que pagar de todos modos. El problema de coste son 1.000 €.
 
@@ -168,7 +255,7 @@ La figura -@fig-como-fabrica resume la diferencia que más pesa: en la fábrica 
 De ahí salen tres dificultades que recorren el libro:
 
 - **La referencia es una previsión.** Si el proyecto se aparta del plan, puede fallar la ejecución o puede que el plan fuera malo. Los números no distinguen un caso del otro.
-- **El avance no se ve solo.** Cien yogures son cien yogures. «La estructura está al 25 %» es un juicio, y la forma de medirlo cambia el diagnóstico (capítulo [](#sec-medir){.capitulo}).
+- **El avance no se ve solo.** Cien yogures son cien yogures. «La estructura está al 25 %» es un juicio, y la forma de medirlo cambia el diagnóstico (capítulo [](#sec-medir){.capitulo}).
 - **El margen se agota.** Cuanto más avanza el proyecto, menos trabajo queda en el que recuperar. Una alarma exacta que llega al final no sirve. Por eso interesa tanto proyectar como medir (capítulo [](#sec-proyectar){.capitulo}).
 
 :::: {.callout-note .ejercicio #ejercicio-como-fabrica title="Ejercicio · ¿Proyecto u operación?"}
@@ -178,70 +265,6 @@ Una empresa instala ascensores. Cada edificio es distinto, pero monta doscientos
 <summary>**Ver la solución**</summary>
 
 No hay una respuesta única. Como en una fábrica, puede comparar cada instalación con muchas anteriores: sabe cuánto suele tardar un montaje y cuánto varía. Como en un proyecto, cada edificio tiene su fecha, su cliente y sus condiciones, y un retraso en la obra civil detiene el montaje. Lo razonable es usar la historia para hacer mejores planes y controlar cada instalación contra el suyo.
-</details>
-::::
-
-## Por qué tiene que ser integrado [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-como-integrado}
-
-Antes de estudiar este tema, lo más habitual es controlar el tiempo por un lado y el coste por otro. También lo hacen muchas organizaciones, con el gasto en un departamento y el calendario en otro. ¿Qué se pierde?
-
-Lo primero que se pierde ya lo hemos visto: **el diagnóstico**. Ni el gasto ni el calendario, cada uno por su lado, explican los −1.500 €. Hay otras dos razones.
-
-**Las decisiones cruzan las dimensiones.** El alcance, el cronograma y las finanzas están tan ligados que un cambio en uno suele afectar a los otros [@pmi2025, guía, p. 57]. Vuelve a la obra 2. La cimentación acabó una semana tarde y la estructura no puede empezar antes. Si todo lo demás va según el plan, la nave se entrega en la semana 10, no en la 9. Estas son algunas salidas:
-
-| Decisión | Alcance | Plazo | Coste |
-|:---|:---|:---|:---|
-| Aceptar el retraso | Igual | Semana 10 | Sin coste de aceleración, pero el retraso puede tener el suyo |
-| Acortar la estructura una semana | Igual | Semana 9 | +2.000 € |
-| Acortar la fabricación una semana | Igual | Semana 10 | +800 € |
-| Entregar sin parte de los acabados y ahorrar una semana | Menor | Semana 9 | Menor, si el cliente lo acepta |
-
-: Cuatro respuestas a un mismo retraso. Los costes de acortar son supuestos. {#tbl-como-decisiones}
-
-![Las tres primeras respuestas, sobre el calendario. Acortar la fabricación solo alarga la espera hasta el montaje. Figura propia, generada con `figuras/01-figuras.py`.](figuras/01-decisiones.svg){#fig-como-decisiones fig-alt="Tres calendarios de la obra 2, con la cimentación terminada en la semana 4. Si se acepta el retraso, se entrega en la semana 10. Si se acorta la estructura una semana, por 2.000 euros, en la 9. Si se acorta la fabricación, por 800 euros, en la 10, porque el montaje sigue esperando a la estructura."}
-
-Ninguna recupera la semana gratis. Quien solo mira el calendario elegirá la segunda sin ver los 2.000 €. Quien solo mira el gasto elegirá la primera, o recortará el alcance sin preguntar qué pierde el cliente. Y la tercera, la más barata de las que aceleran, no sirve (figura -@fig-como-decisiones): la fabricación tenía holgura, así que terminarla antes no adelanta el montaje, que espera a la estructura. Para verlo hacen falta a la vez el coste, el plazo y la red de precedencias.
-
-**El detalle y el total cuentan historias distintas.** Un proyecto puede ir bien en conjunto y tener dentro un problema grave. Rozenes [-@rozenes2004, cap. 3] lo ilustra con un subconjunto formado por dos compras y un trabajo de integración (en miles de dólares):
-
-| Trabajo | Previsto | Hecho | Gastado |
-|:---|--:|--:|--:|
-| Compra 1 | 100 | 100 | 100 |
-| Compra 2 | 200 | 200 | 200 |
-| Integración | 3 | 1 | 5 |
-| **Total** | **303** | **301** | **305** |
-
-: Un total casi perfecto con un problema dentro, según Rozenes [-@rozenes2004, cap. 3]. {#tbl-como-rozenes}
-
-En el total, lo hecho y lo gastado se desvían del plan menos de un 1 %. Pero la integración ha hecho un tercio de lo previsto y ha costado cinco veces lo que vale. Como pesa poco dinero, no se nota, y sin integración las dos compras no sirven de nada.
-
-El control es **integrado**, por tanto, en tres sentidos: mide alcance, plazo y coste sobre el mismo trabajo, relaciona cada actividad con el conjunto y valora cada decisión por su efecto en todas las dimensiones.
-
-::: {.callout-tip .ejemplo #ejemplo-como-integrado title="Ejemplo reproducible · Dónde poner el dinero"}
-**Datos.** La misma nave, con una semana de retraso en la cimentación y sin adelanto en la fabricación. Estamos al final de la semana 4.
-
-**Predice.** ¿Qué actividad acortarías para entregar en la semana 9? ¿Cuál es la más barata que lo consigue?
-
-[Abrir: el laboratorio de decisiones](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=1&s=0&xat=4&cp=nave&h=approved){.abrir target="_blank"}
-
-El laboratorio está en el módulo «Decidir», en el apartado 1. Elige en **¿Qué actividad acelerarías?** y pulsa **Aplicar**. El SPI(t) que aparece allí se explica en el capítulo [](#sec-tiempo){.capitulo}; de momento, fíjate en la duración final y en el coste.
-
-<details>
-<summary>**Ver el resultado**</summary>
-
-Lo consiguen la estructura, por 2.000 €, y el montaje, por 2.500 €. La estructura es la más barata. El montaje tiene una ventaja: la decisión puede esperar a ver cómo avanza la estructura, que quizá termine antes de lo previsto. El portal no deja acortar la fabricación en esa semana porque ya casi ha terminado; la fila de los 800 € de la tabla supone que se decidió antes.
-</details>
-:::
-
-:::: {.callout-note .ejercicio #ejercicio-como-integrado title="Ejercicio · Dos obras, una fecha"}
-A la obra 2 le faltan 1.500 € de trabajo y a la obra 3, 4.500 €. En las dos, la cimentación terminó en la semana 4 y la estructura no ha empezado. En la obra 3, además, a la fabricación le quedan dos semanas de trabajo. Si a partir de ahora todo dura lo planificado, ¿cuándo termina cada una?
-
-<details>
-<summary>**Ver la solución**</summary>
-
-Las dos, en la semana 10. La estructura ocupa las semanas 5 a 8 y el montaje, la 9 y la 10. En la obra 3 la fabricación acaba en la semana 6, antes de que termine la estructura, así que no retrasa el montaje.
-
-A la obra 3 le falta el triple de trabajo, medido en dinero, y llega el mismo día. El dinero dice que falta trabajo, pero no cuánto tiempo ni si es crítico. Los capítulos [](#sec-tiempo){.capitulo} y [](#sec-localizar){.capitulo} tratan de esos dos límites.
 </details>
 ::::
 
@@ -269,7 +292,7 @@ Fíjate en las dos flechas que salen de «Decidir»: una cambia lo que hacemos y
 :::: {.callout-note .ejercicio #ejercicio-como-ciclo title="Ejercicio · ¿Qué paso falta?"}
 ¿Qué paso del ciclo se han saltado en cada caso?
 
-1. «Llevamos un 10 % de sobrecoste. Lo anotamos y seguimos.»
+1. «Llevamos un 10 % de sobrecoste. Lo anotamos y seguimos.»
 2. «Vamos retrasados: que todo el mundo haga horas extra.»
 3. «El plan decía junio y vamos para agosto. Hemos cambiado junio por agosto y ya vamos bien.»
 
@@ -284,16 +307,16 @@ Fíjate en las dos flechas que salen de «Decidir»: una cambia lo que hacemos y
 
 ## Resumen {.unnumbered #resumen}
 
-- Comparar el gasto con el plan no dice cómo va un proyecto. La misma diferencia puede ser un ahorro, un retraso o un retraso con sobrecoste.
+- Dos obras pueden tener el mismo informe de gasto y el mismo informe de calendario, y no ir igual. Controlar el tiempo y el coste por separado no permite distinguirlas.
+- El control es integrado porque mide alcance, plazo y coste sobre el mismo trabajo, relaciona las partes con el total y valora las decisiones en todas las dimensiones.
 - El dato que falta es el trabajo hecho, valorado a precio de presupuesto: el valor ganado.
 - Gasto − plan = (gasto − hecho) + (hecho − plan). El primer término habla del coste; el segundo, del avance.
 - Un proyecto se compara con una previsión, su avance hay que juzgarlo y el margen para corregir se agota.
-- El control es integrado porque mide alcance, plazo y coste sobre el mismo trabajo, relaciona las partes con el total y valora las decisiones en todas las dimensiones.
 - Controlar es un ciclo. Sin decisión no hay control, y cambiar la línea base no es la forma de corregir una desviación.
 
-**El hilo del libro.** Quien mira solo el gasto ve la misma cifra en tres obras distintas. Hace falta el trabajo hecho para distinguirlas.
+**El hilo del libro.** Un informe de gasto y otro de calendario, los dos correctos, pueden llevar a una conclusión falsa. Hace falta saber cuánto trabajo se ha hecho con ese dinero.
 
-**Puedes seguir cuando** sepas inventar dos proyectos con el mismo gasto y el mismo plan, uno que va bien y otro que va mal, y explicar la diferencia.
+**Puedes seguir cuando** sepas inventar dos proyectos con el mismo gasto y la misma fecha de entrega, uno que paga lo presupuestado y otro que paga de más, y decir qué dato los distingue.
 
 Para seguir el recorrido básico, continúa en el capítulo [](#sec-plan){.capitulo}, que construye la línea base con la que se compara todo lo demás.
 

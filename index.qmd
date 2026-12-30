@@ -16,7 +16,7 @@ Las secciones están marcadas como Básico, Avanzado o Para saber más. El recor
 
 | Capítulo | Pregunta |
 |:---|:---|
-| [](#sec-como){.capitulo}. ¿Cómo va el proyecto? | ¿Por qué no basta con comparar el gasto con el plan? |
+| [](#sec-como){.capitulo}. ¿Cómo va el proyecto? | ¿Por qué no basta con un informe de gasto y otro de calendario? |
 | [](#sec-plan){.capitulo}. Un solo plan | ¿Con qué se compara? |
 | [](#sec-medir){.capitulo}. Medir lo hecho | ¿Cuánto trabajo está hecho de verdad? |
 | [](#sec-valor){.capitulo}. Valor ganado | ¿Cuánto nos apartamos del plan? |

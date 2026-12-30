@@ -13,9 +13,9 @@ Aquí están todas las cajas de trabajo del libro. Los **ejemplos reproducibles*
 | Actividad | Título | Sección | Nivel |
 |---|---|:-:|:-:|
 | [Ejemplo 1.1](01-como-va.qmd#ejemplo-como-informe) | El informe de gastos | [1.1](01-como-va.qmd#sec-como-informe) | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejemplo 1.2](01-como-va.qmd#ejemplo-como-dato) | La obra 3 | [1.2](01-como-va.qmd#sec-como-dato) | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 1.2](01-como-va.qmd#ejercicio-como-dato) | Una cuarta obra | [1.2](01-como-va.qmd#sec-como-dato) | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [En el portal](01-como-va.qmd#sec-como-dato) | «Un número, dos causas» | [1.2](01-como-va.qmd#sec-como-dato) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 1.3](01-como-va.qmd#ejemplo-como-dato) | La obra 3 | [1.3](01-como-va.qmd#sec-como-dato) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 1.3](01-como-va.qmd#ejercicio-como-dato) | Una cuarta obra | [1.3](01-como-va.qmd#sec-como-dato) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](01-como-va.qmd#sec-como-dato) | «Un número, dos causas» | [1.3](01-como-va.qmd#sec-como-dato) | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejemplo 3.3](03-medir.qmd#ejemplo-medir-gasto) | La factura que no ha llegado | [3.3](03-medir.qmd#sec-medir-gasto) | [[B]{.corto}]{.nivel .basico .solo-corto} |
 
 ### Línea base {.unnumbered #h-plan}
@@ -133,7 +133,7 @@ Aquí están todas las cajas de trabajo del libro. Los **ejemplos reproducibles*
 
 | Actividad | Título | Sección | Nivel |
 |---|---|:-:|:-:|
-| [Ejemplo 1.4](01-como-va.qmd#ejemplo-como-integrado) | Dónde poner el dinero | [1.4](01-como-va.qmd#sec-como-integrado) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 1.2](01-como-va.qmd#ejemplo-como-integrado) | Dónde poner el dinero | [1.2](01-como-va.qmd#sec-como-integrado) | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejemplo 8.2](08-decidir.qmd#ejemplo-decidir-acortar) | El laboratorio | [8.2](08-decidir.qmd#sec-decidir-acortar) | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [En el portal](08-decidir.qmd#sec-decidir-acortar) | Exploración libre | [8.2](08-decidir.qmd#sec-decidir-acortar) | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejemplo 8.3](08-decidir.qmd#ejemplo-decidir-cambio) | Una puerta de carga | [8.3](08-decidir.qmd#sec-decidir-cambio) | [[B]{.corto}]{.nivel .basico .solo-corto} |
@@ -168,12 +168,12 @@ Aquí están todas las cajas de trabajo del libro. Los **ejemplos reproducibles*
 | Actividad | Título | Sección | Módulo | Nivel |
 |---|---|:-:|---|:-:|
 | [Ejemplo 1.1](01-como-va.qmd#ejemplo-como-informe) | El informe de gastos | [1.1](01-como-va.qmd#sec-como-informe) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejemplo 1.2](01-como-va.qmd#ejemplo-como-dato) | La obra 3 | [1.2](01-como-va.qmd#sec-como-dato) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 1.2](01-como-va.qmd#ejercicio-como-dato) | Una cuarta obra | [1.2](01-como-va.qmd#sec-como-dato) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [En el portal](01-como-va.qmd#sec-como-dato) | «Un número, dos causas» | [1.2](01-como-va.qmd#sec-como-dato) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 1.3](01-como-va.qmd#ejercicio-como-fabrica) | ¿Proyecto u operación? | [1.3](01-como-va.qmd#sec-como-fabrica) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejemplo 1.4](01-como-va.qmd#ejemplo-como-integrado) | Dónde poner el dinero | [1.4](01-como-va.qmd#sec-como-integrado) | Decidir | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 1.4](01-como-va.qmd#ejercicio-como-integrado) | Dos obras, una fecha | [1.4](01-como-va.qmd#sec-como-integrado) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 1.2](01-como-va.qmd#ejemplo-como-integrado) | Dónde poner el dinero | [1.2](01-como-va.qmd#sec-como-integrado) | Decidir | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 1.2](01-como-va.qmd#ejercicio-como-integrado) | Dos obras, una fecha | [1.2](01-como-va.qmd#sec-como-integrado) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 1.3](01-como-va.qmd#ejemplo-como-dato) | La obra 3 | [1.3](01-como-va.qmd#sec-como-dato) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 1.3](01-como-va.qmd#ejercicio-como-dato) | Una cuarta obra | [1.3](01-como-va.qmd#sec-como-dato) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](01-como-va.qmd#sec-como-dato) | «Un número, dos causas» | [1.3](01-como-va.qmd#sec-como-dato) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 1.4](01-como-va.qmd#ejercicio-como-fabrica) | ¿Proyecto u operación? | [1.4](01-como-va.qmd#sec-como-fabrica) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejercicio 1.5](01-como-va.qmd#ejercicio-como-ciclo) | ¿Qué paso falta? | [1.5](01-como-va.qmd#sec-como-ciclo) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 
 ### 2. Un solo plan {.unnumbered #a-cap-2}

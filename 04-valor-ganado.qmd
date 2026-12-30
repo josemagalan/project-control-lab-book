@@ -23,9 +23,9 @@ Ya tenemos todo lo que necesita la **gestión del valor ganado** (*earned value 
 
 | Cantidad | Pregunta | De dónde sale | La nave, semana 4 |
 |:---|:---|:---|--:|
-| **PV**, valor planificado | ¿Cuánto trabajo debía estar hecho? | Línea base | 16.500 € |
-| **EV**, valor ganado | ¿Cuánto trabajo está hecho? | Avance · presupuesto | 12.000 € |
-| **AC**, coste real | ¿Cuánto ha costado? | Contabilidad | 15.000 € |
+| **PV**, valor planificado (*planned value*) | ¿Cuánto trabajo debía estar hecho? | Línea base | 16.500 € |
+| **EV**, valor ganado (*earned value*) | ¿Cuánto trabajo está hecho? | Avance · presupuesto | 12.000 € |
+| **AC**, coste real (*actual cost*) | ¿Cuánto ha costado? | Contabilidad | 15.000 € |
 
 : Las tres cantidades del valor ganado. {#tbl-valor-cantidades}
 

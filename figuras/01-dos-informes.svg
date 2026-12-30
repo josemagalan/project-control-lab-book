@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="350" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<text x="130.0" y="22.0" font-size="17" fill="#1c1c1f" text-anchor="start" font-weight="700">Tu obra</text>
+<rect x="130.0" y="36.0" width="290.0" height="62.0" fill="#f3f2ee" rx="8"/>
+<text x="146.0" y="73.0" font-size="14" fill="#5c5c63" text-anchor="start" font-weight="400">Gasto</text>
+<text x="404.0" y="63.0" font-size="16" fill="#1c1c1f" text-anchor="end" font-weight="700">1.500 € menos</text>
+<text x="404.0" y="83.0" font-size="13" fill="#5c5c63" text-anchor="end" font-weight="400">de lo previsto</text>
+<rect x="130.0" y="110.0" width="290.0" height="62.0" fill="#f3f2ee" rx="8"/>
+<text x="146.0" y="147.0" font-size="14" fill="#5c5c63" text-anchor="start" font-weight="400">Calendario</text>
+<text x="404.0" y="137.0" font-size="16" fill="#1c1c1f" text-anchor="end" font-weight="700">Semana 10</text>
+<text x="404.0" y="157.0" font-size="13" fill="#5c5c63" text-anchor="end" font-weight="400">una semana tarde</text>
+<rect x="130.0" y="232.0" width="54.0" height="38.0" fill="#e34948" rx="4" stroke="#e34948" stroke-width="1.5"/>
+<rect x="188.0" y="232.0" width="54.0" height="38.0" fill="#e34948" rx="4" stroke="#e34948" stroke-width="1.5"/>
+<rect x="246.0" y="232.0" width="54.0" height="38.0" fill="#e34948" rx="4" stroke="#e34948" stroke-width="1.5"/>
+<rect x="304.0" y="232.0" width="54.0" height="38.0" fill="#fff" rx="4" stroke="#8a8984" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="362.0" y="232.0" width="54.0" height="38.0" fill="#fff" rx="4" stroke="#8a8984" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="130.0" y="294.0" font-size="14" fill="#e34948" text-anchor="start" font-weight="700">3 de las 5 semanas de fabricación</text>
+<text x="450.0" y="22.0" font-size="17" fill="#1c1c1f" text-anchor="start" font-weight="700">La de al lado</text>
+<rect x="450.0" y="36.0" width="290.0" height="62.0" fill="#f3f2ee" rx="8"/>
+<text x="466.0" y="73.0" font-size="14" fill="#5c5c63" text-anchor="start" font-weight="400">Gasto</text>
+<text x="724.0" y="63.0" font-size="16" fill="#1c1c1f" text-anchor="end" font-weight="700">1.500 € menos</text>
+<text x="724.0" y="83.0" font-size="13" fill="#5c5c63" text-anchor="end" font-weight="400">de lo previsto</text>
+<rect x="450.0" y="110.0" width="290.0" height="62.0" fill="#f3f2ee" rx="8"/>
+<text x="466.0" y="147.0" font-size="14" fill="#5c5c63" text-anchor="start" font-weight="400">Calendario</text>
+<text x="724.0" y="137.0" font-size="16" fill="#1c1c1f" text-anchor="end" font-weight="700">Semana 10</text>
+<text x="724.0" y="157.0" font-size="13" fill="#5c5c63" text-anchor="end" font-weight="400">una semana tarde</text>
+<rect x="450.0" y="232.0" width="54.0" height="38.0" fill="#2a78d6" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="508.0" y="232.0" width="54.0" height="38.0" fill="#2a78d6" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="566.0" y="232.0" width="54.0" height="38.0" fill="#2a78d6" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="624.0" y="232.0" width="54.0" height="38.0" fill="#2a78d6" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="682.0" y="232.0" width="54.0" height="38.0" fill="#fff" rx="4" stroke="#8a8984" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="450.0" y="294.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="700">4 de las 5 semanas de fabricación</text>
+<text x="16.0" y="96.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="700">Los informes</text>
+<text x="16.0" y="115.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">son iguales</text>
+<text x="16.0" y="247.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="700">El taller,</text>
+<text x="16.0" y="266.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">no</text>
+<line x1="16.0" y1="198.0" x2="744.0" y2="198.0" stroke="#e6e4de" stroke-width="1.5" />
+<text x="380.0" y="334.0" font-size="14" fill="#5c5c63" text-anchor="middle" font-weight="600">Las dos han gastado 15.000 €</text>
+</svg>

@@ -106,7 +106,7 @@ Con la tabla completa, la línea base es una suma. Se reparte el presupuesto de 
 
 : La línea base de la nave, en euros, si cada actividad empieza lo antes posible. {#tbl-plan-curva}
 
-Ahí están los 16.500 € de la semana 4. El último valor, 28.000 €, es el **presupuesto hasta la conclusión** (*budget at completion*, BAC), y la semana en la que se alcanza, la 9, es la **duración planificada** (PD).
+El acumulado de cada semana es el **valor planificado** (*planned value*, PV): el presupuesto del trabajo que debía estar hecho. Ahí están los 16.500 € de la semana 4. El último valor, 28.000 €, es el **presupuesto hasta la conclusión** (*budget at completion*, BAC), y la semana en la que se alcanza, la 9, es la **duración planificada** (PD).
 
 La línea que une los acumulados se llama **curva S** porque en muchos proyectos el ritmo es lento al principio, rápido en el centro y lento al final. ¿Y dónde está la S de la nave? Cuesta encontrarla: la fabricación es cara y empieza el primer día, así que la curva arranca con mucha pendiente. Lo que importa de la curva es su pendiente, que dice cuánto trabajo toca cada semana.
 

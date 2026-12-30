@@ -109,3 +109,22 @@ def decisiones():
 
 fabrica()
 decisiones()
+
+
+def dos_informes():
+    """Los mismos dos informes en dos obras; en el taller, distinto trabajo hecho."""
+    s = cab(760, 350)
+    for x, n, hechas, col in ((130, 'Tu obra', 3, ROJO), (450, 'La de al lado', 4, AZUL)):
+        s += tx(x, 22, n, 17, peso=700)
+        for y, a, b, c in ((36, 'Gasto', '1.500 € menos', 'de lo previsto'), (110, 'Calendario', 'Semana 10', 'una semana tarde')):
+            s += rect(x, y, 290, 62, '#f3f2ee', 'rx="8"') + tx(x + 16, y + 37, a, 14, SUAVE) + tx(x + 274, y + 27, b, 16, ancla='end', peso=700) + tx(x + 274, y + 47, c, 13, SUAVE, 'end')
+        for i in range(5):
+            s += rect(x + i * 58, 232, 54, 38, col if i < hechas else '#fff', f'rx="4" stroke="{col if i < hechas else GRIS}" stroke-width="1.5"' + ('' if i < hechas else ' stroke-dasharray="4 3"'))
+        s += tx(x, 294, f'{hechas} de las 5 semanas de fabricación', 14, col, peso=700)
+    s += tx(16, 96, 'Los informes', 14, peso=700) + tx(16, 115, 'son iguales', 13, SUAVE)
+    s += tx(16, 247, 'El taller,', 14, peso=700) + tx(16, 266, 'no', 13, SUAVE)
+    s += linea(16, 198, 744, 198, REJA, 1.5) + tx(380, 334, 'Las dos han gastado 15.000 €', 14, SUAVE, 'middle', 600)
+    guarda('01-dos-informes', s)
+
+
+dos_informes()
