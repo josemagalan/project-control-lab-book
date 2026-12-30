@@ -61,7 +61,7 @@ El remedio es viejo y fiable: **actualizar el cronograma**. En la fecha de contr
 Para la obra de siempre, la nave en la semana 4:
 
 | Actividad | Hecho | Fin en el plan | Fin previsto | Retraso | Margen ahora | Lectura |
-|:---|--:|:-:|:-:|:-:|:-:|---|
+|:---|--:|:-:|:-:|:-:|:-:|:---|
 | A · Cimentación | 100 % | 3 | 4 | +1 | — | Terminó tarde |
 | B · Estructura | 0 % | 7 | 8 | +1 | 0 | **Mueve la entrega** |
 | C · Fabricación | 60 % | 5 | 6 | +1 | 2 | Gasta holgura |

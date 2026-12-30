@@ -73,7 +73,7 @@ La corrección de la práctica nombra otros errores: la división al revés, la 
 
 ## Tres actividades para el aula {#sec-asignatura-actividades}
 
-**Las reuniones de hito.** Una idea de DELIVER! [@wangenheim2012] que se puede llevar al portal sin tablero ni dados. Por parejas, se abre la reforma en la [semana 3](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=3){target="_blank"}. Cada pareja escribe cuándo acabará y cuánto costará, y solo entonces pasa a la [semana 6](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=6){target="_blank"}, a la [9](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=9){target="_blank"} y a la [12](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=12){target="_blank"}. Al final se compara con lo que ocurrió: 13 semanas y 32.552 €.
+**Las reuniones de hito.** Una idea de DELIVER! [@wangenheim2012] que se puede llevar al portal sin tablero ni dados. Por parejas, se abre la reforma en la [semana 3](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=3){target="_blank"}. Cada pareja escribe cuándo acabará y cuánto costará, y solo entonces pasa a la [semana 6](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=6){target="_blank"}, a la [semana 9](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=9){target="_blank"} y a la [semana 12](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=12){target="_blank"}. Al final se compara con lo que ocurrió: 13 semanas y 32.552 €.
 
 | Semana | Final si el resto va según el plan | Final si sigue al ritmo actual | Coste según el plan | Coste con el CPI |
 |:---|--:|--:|--:|--:|

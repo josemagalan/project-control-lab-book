@@ -18,7 +18,7 @@ Al terminar el recorrido básico de este capítulo podrás:
 Ya tenemos todo lo que necesita el **método del valor ganado** (*earned value management*, EVM). Al final de la semana 4, la obra 3 del capítulo [](#sec-como){.capitulo} está así. A partir de aquí la llamaremos «la nave».
 
 | Cantidad | Pregunta | De dónde sale | La nave, semana 4 |
-|:---|---|---|--:|
+|:---|:---|:---|--:|
 | **PV**, valor planificado | ¿Cuánto trabajo debía estar hecho? | Línea base | 16.500 € |
 | **EV**, valor ganado | ¿Cuánto trabajo está hecho? | Avance · presupuesto | 12.000 € |
 | **AC**, coste real | ¿Cuánto ha costado? | Contabilidad | 15.000 € |
@@ -239,7 +239,7 @@ En los ejercicios, PV, EV y AC suelen venir dados. En un proyecto, no. Lo que ha
 **Paso 3. De los apuntes al AC.** Aquí está la trampa. AC es el coste **del mismo trabajo que se ha contado en EV**, como se vio en el capítulo [](#sec-medir){.capitulo}. No es lo pagado ni lo facturado.
 
 | Apunte | Importe | Cuenta | Por qué |
-|:---|--:|--:|---|
+|:---|--:|--:|:---|
 | Gestoría y topógrafo | 650 € | 650 € | Trabajo hecho |
 | 80 postes, a 20 € | 1.600 € | 1.000 € | Solo se han colocado 50 |
 | Colocar 50 postes | 2.000 € | 2.000 € | Trabajo hecho |

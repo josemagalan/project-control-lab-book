@@ -48,12 +48,12 @@ El plan preveía 46.500 € en el día 12 y 47.000 € en el 13: casi nada nuevo
 La tabla -@tbl-situaciones-mapa cruza el coste y el plazo. La última columna es la importante: son hipótesis para comprobar, no conclusiones.
 
 | Coste | Plazo | Qué se sabe | Explicaciones posibles |
-|:---|:---|---|---|
-| CPI > 1 | SPI(t) > 1 | Más trabajo del previsto, a menor coste | Buen rendimiento; presupuesto y plazos holgados; avance inflado; faltan costes |
-| CPI > 1 | SPI(t) < 1 | Menos trabajo del previsto, a menor coste | Hay menos gente de la prevista; esperas que no cuestan dinero; faltan costes |
-| CPI < 1 | SPI(t) > 1 | Más trabajo del previsto, a mayor coste | Horas extra; más equipo del previsto; se adelantó lo caro |
-| CPI < 1 | SPI(t) < 1 | Menos trabajo del previsto, a mayor coste | Más difícil de lo pensado; repeticiones; presupuesto y plazos cortos |
-| CPI ≈ 1 | SPI(t) ≈ 1 | En conjunto, como el plan | Va bien; un problema tapa a otro; avance calculado a partir del gasto |
+|:---|:---|:---|:---|
+| CPI > 1 | SPI(t) > 1 | Más trabajo del previsto, a menor coste | Buen rendimiento; presupuesto y plazos holgados; avance inflado; faltan costes |
+| CPI > 1 | SPI(t) < 1 | Menos trabajo del previsto, a menor coste | Hay menos gente de la prevista; esperas que no cuestan dinero; faltan costes |
+| CPI < 1 | SPI(t) > 1 | Más trabajo del previsto, a mayor coste | Horas extra; más equipo del previsto; se adelantó lo caro |
+| CPI < 1 | SPI(t) < 1 | Menos trabajo del previsto, a mayor coste | Más difícil de lo pensado; repeticiones; presupuesto y plazos cortos |
+| CPI ≈ 1 | SPI(t) ≈ 1 | En conjunto, como el plan | Va bien; un problema tapa a otro; avance calculado a partir del gasto |
 
 : Qué dicen y qué no dicen los dos índices juntos. {#tbl-situaciones-mapa}
 

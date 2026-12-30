@@ -1,4 +1,4 @@
-"""Portada vectorial de «Control a la vista» y adaptación horizontal.
+"""Portada vectorial de «Control integrado de proyectos a la vista» y adaptación horizontal.
 
 Uso: python3 figuras/portada.py
 Solo biblioteca estándar. Los SVG se escriben junto a este archivo.
@@ -21,11 +21,11 @@ PAPER = "#f7f5f2"
 LINE = "#e0d7d2"
 REJA = "#eee8e4"
 
-# Título y subtítulo provisionales: se cambian aquí.
-TITULO = ("Control", "a la vista.")
+# Título y subtítulo: se cambian aquí.
+TITULO = ("Control integrado", "de proyectos a la vista.")
 SUBTITULO = ("Valor ganado, programación", "ganada y duración ganada")
 LEMA = "Mide. Interpreta. Decide."
-TITLE = "Control a la vista. Valor ganado, programación ganada y duración ganada en un laboratorio interactivo"
+TITLE = "Control integrado de proyectos a la vista. Valor ganado, programación ganada y duración ganada en un laboratorio interactivo"
 AUTHORS = ["José Manuel Galán", "Silvia Díaz-de la Fuente", "Virginia Ahedo", "María Pereda", "José Ignacio Santos"]
 
 # «Reforma de una oficina»: (actividad, inicio, duración, presupuesto, avance en la semana 7).
@@ -218,8 +218,8 @@ def portrait():
         rect(0, 0, 16, 1800, TERRA),
         label(90, 99, "ALCANCE · PLAZO · COSTE", TERRA, 19),
         line(90, 134, 1110, 134, LINE, 2),
-        text(83, 263, TITULO[0], 132, INK, 700, 'letter-spacing="-6"'),
-        text(83, 393, TITULO[1], 132, INK, 700, 'letter-spacing="-6"'),
+        text(84, 262, TITULO[0], 124, INK, 700, 'letter-spacing="-5"'),
+        text(86, 374, TITULO[1], 88, INK, 700, 'letter-spacing="-3"'),
         text(90, 474, SUBTITULO[0], 56, TERRA, 600, 'letter-spacing="-1.5"'),
         text(90, 536, SUBTITULO[1], 56, TERRA, 600, 'letter-spacing="-1.5"'),
         text(90, 594, "en un laboratorio interactivo", 41, INK, 400, 'letter-spacing="-0.5"'),
@@ -240,8 +240,8 @@ def landscape():
         rect(0, 0, 1800, 1000, PAPER),
         rect(0, 0, 16, 1000, TERRA),
         label(80, 96, "ALCANCE · PLAZO · COSTE", TERRA, 17),
-        text(74, 232, TITULO[0], 100, INK, 700, 'letter-spacing="-4.5"'),
-        text(74, 334, TITULO[1], 100, INK, 700, 'letter-spacing="-4.5"'),
+        text(76, 230, TITULO[0], 76, INK, 700, 'letter-spacing="-3"'),
+        text(77, 306, TITULO[1], 54, INK, 700, 'letter-spacing="-1.8"'),
         text(80, 414, SUBTITULO[0], 44, TERRA, 600, 'letter-spacing="-1.2"'),
         text(80, 464, SUBTITULO[1], 44, TERRA, 600, 'letter-spacing="-1.2"'),
         text(80, 520, "en un laboratorio interactivo", 36, INK),

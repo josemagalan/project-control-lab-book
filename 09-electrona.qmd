@@ -16,7 +16,7 @@ Al terminar este capítulo podrás:
 Electrona fabrica un equipo a partir de tres componentes, X, Y y Z. Primero ensambla Y con Z, y después añade X. El caso, los nombres y los números son inventados.
 
 | Actividad | Duración (días) | Coste | Después de |
-|:---|--:|--:|---|
+|:---|--:|--:|:---|
 | A · Materiales de X e Y | 3 | 6.000 € | — |
 | B · Puesta a punto | 1 | 1.500 € | — |
 | C · Materiales de Z | 2 | 3.000 € | — |
@@ -129,7 +129,7 @@ El ensayo va entre el ensamblaje final y el envasado, en pleno camino crítico. 
 Hay varias respuestas posibles:
 
 | Opción | Final | Coste añadido | Qué supone |
-|:---|:-:|--:|---|
+|:---|:-:|--:|:---|
 | Rechazarlo | 19 | 0 € | El cliente se queda sin ensayo |
 | Aceptar y entregar el 21 | 21 | 3.000 € | El cliente acepta un día más |
 | Aceptar y acortar un día el ensamblaje final | 20 | 4.200 € | 1.200 € de horas extra, sin nada de colchón |

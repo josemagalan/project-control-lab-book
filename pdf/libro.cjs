@@ -1,5 +1,5 @@
 'use strict';
-// Generador de la edición PDF completa de «Control a la vista» (adaptado del de «Evolución a la vista»).
+// Generador de la edición PDF completa de «Control integrado de proyectos a la vista» (adaptado del de «Evolución a la vista»).
 // Ruta: fuentes Quarto → HTML del libro (preparar.py) → adaptación temporal por archivo (adaptar.cjs)
 //       → documento único con portada, créditos, índice y capítulos → PDF de Chromium (dos pasadas
 //       para numerar el índice) → folios, cabeceras, marcadores y metadatos (posproceso.py).

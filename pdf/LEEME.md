@@ -1,4 +1,4 @@
-# Edición en PDF de «Control a la vista»
+# Edición en PDF de «Control integrado de proyectos a la vista»
 
 Estos guiones generan el PDF del libro a partir de las mismas fuentes que la web. No modifican ningún `.qmd`: Quarto produce el HTML del libro y las adaptaciones de impresión se hacen después, en una copia temporal del DOM.
 
@@ -37,13 +37,13 @@ La tipografía del PDF, Noto Sans, va incluida en `fuentes/` (SIL Open Font Lice
 Desde una copia limpia del commit que se quiere imprimir (por ejemplo, un `git clone` de la etiqueta):
 
 ```bash
-python pdf/generar.py ../trabajo-pdf ../control-a-la-vista.pdf --contactos
+python pdf/generar.py ../trabajo-pdf ../control-integrado-de-proyectos-a-la-vista.pdf --contactos
 ```
 
 En Windows, con un Quarto que no esté en el PATH:
 
 ```powershell
-python pdf\generar.py ..\trabajo-pdf ..\control-a-la-vista.pdf --quarto C:\ruta\quarto.exe --chrome "C:\Program Files\Google\Chrome\Application\chrome.exe"
+python pdf\generar.py ..\trabajo-pdf ..\control-integrado-de-proyectos-a-la-vista.pdf --quarto C:\ruta\quarto.exe --chrome "C:\Program Files\Google\Chrome\Application\chrome.exe"
 ```
 
 El guion crea en `TRABAJO/bin` un `python3` que apunta al Python con el que se ejecuta, porque los filtros de Quarto llaman a ese nombre.

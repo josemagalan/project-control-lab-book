@@ -51,7 +51,7 @@ Se informa de 30, 60 y 90 % y, en la cuarta semana, del 80 % real. El valor gana
 La solución no es pedir sinceridad, sino acordar antes **qué se podrá comprobar**. Las reglas más usadas son estas:
 
 | Regla | Cuánto se gana | Cuándo conviene |
-|:---|---|---|
+|:---|:---|:---|
 | **0/100** | Nada hasta terminar | Paquetes que empiezan y acaban en el mismo periodo, como recibir un material |
 | **50/50** (o 25/75) | Una parte al empezar y el resto al terminar | Paquetes de uno o dos periodos |
 | **Hitos ponderados** | Una parte en cada hito comprobable | Paquetes largos con resultados intermedios |

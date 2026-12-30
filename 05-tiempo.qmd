@@ -252,7 +252,7 @@ TED = 1,4 + 1,6 + 2,8 + 0 + 2 = 7,8. ED(t) = 3 + (7,8 − 5) / 3 = 3,93 y DPI = 
 ## ¿Cuál miro? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-tiempo-eleccion}
 
 | Si… | Mira | Porque |
-|:---|---|---|
+|:---|:---|:---|
 | Quieres saber cuánto trabajo falta respecto al plan | SV, SPI | Es la pregunta que responden |
 | Quieres el retraso en semanas y las actividades cuestan de forma parecida | ES, SPI(t) | Usa los datos del valor ganado y no falla al final |
 | Unas pocas actividades caras dominan el presupuesto | DPI, junto con SPI(t) | El peso no depende del precio |

@@ -1,4 +1,4 @@
-"""Genera la edición PDF de «Control a la vista» desde una copia limpia del repositorio.
+"""Genera la edición PDF de «Control integrado de proyectos a la vista» desde una copia limpia del repositorio.
 
 Uso (desde cualquier carpeta):
     python pdf/generar.py TRABAJO SALIDA.pdf [--quarto RUTA] [--chrome RUTA] [--sin-render] [--contactos] [--registrar-qr] [--edicion en]

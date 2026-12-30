@@ -6,7 +6,7 @@
     "en-app": 0.33,
     "ejercicio": 0.33,
     "solucion": 0.33,
-    "ejemplo": 0.25,
+    "ejemplo": 0.4,
     "otra": 0.33
   },
   "cajas_enteras": {
@@ -15,5 +15,5 @@
   },
   "figuras": {},
   "css": [],
-  "borrador": "Borrador en revisión. El título es provisional y todavía no tiene DOI."
+  "borrador": "Borrador en revisión. Todavía no tiene DOI."
 }

@@ -16,8 +16,8 @@
 
 ## Comparar {.unnumbered #comparar}
 
-| | Variación | Índice | Peor de lo previsto |
-|:---|---|---|---|
+| Qué se mide | Variación | Índice | Peor de lo previsto |
+|:---|:---|:---|:---|
 | Coste | CV = EV − AC | CPI = EV / AC | CV < 0, CPI < 1 |
 | Avance, en dinero | SV = EV − PV | SPI = EV / PV | SV < 0, SPI < 1 |
 | Avance, en tiempo | SV(t) = ES − AT | SPI(t) = ES / AT | SV(t) < 0, SPI(t) < 1 |
@@ -33,7 +33,7 @@ ED(t) se calcula igual, con TED y TPD en lugar de EV y PV.
 
 ## Proyectar {.unnumbered #proyectar}
 
-| | Fórmula | Supone que lo que falta… |
+| Qué se busca | Fórmula | Supone que lo que falta… |
 |:---------|:-------------------|:-----------------|
 | Coste final | EAC = AC + (BAC − EV) | cuesta lo presupuestado |
 | | EAC = BAC / CPI | rinde como hasta ahora |

@@ -13,14 +13,15 @@ project:
     - favicon.svg
     - comentarios.js
     - imprimir.js
+    - accesibilidad.js
 
 # Borrador en revisión: todavía sin DOI ni contador de visitas.
 book:
-  title: "Control a la vista"      # provisional
+  title: "Control integrado de proyectos a la vista"
   subtitle: "Valor ganado, programación ganada y duración ganada en un laboratorio interactivo"
   favicon: favicon.svg
   cover-image: figuras/portada.svg      # figuras/portada.py; misma composición que la de los otros dos libros, en terracota
-  cover-image-alt: "Portada de Control a la vista. Valor ganado, programación ganada y duración ganada en un laboratorio interactivo: un panel con el avance de seis actividades en la semana 7, las curvas del plan, del valor ganado y del coste, tres fechas de final y la red con la actividad que mueve la entrega."
+  cover-image-alt: "Portada de Control integrado de proyectos a la vista. Valor ganado, programación ganada y duración ganada en un laboratorio interactivo: un panel con el avance de seis actividades en la semana 7, las curvas del plan, del valor ganado y del coste, tres fechas de final y la red con la actividad que mueve la entrega."
   site-url: https://josemagalan.github.io/project-control-lab-book/
   repo-url: https://github.com/josemagalan/project-control-lab-book
   page-footer:
@@ -108,7 +109,7 @@ book:
     - avisos.qmd
 
 lang: es
-libro-version: "borrador"
+libro-version: "0.9"
 libro-revision: "30 de diciembre de 2026"
 libro-textos:
   filiacion: "Filiación"
@@ -141,6 +142,7 @@ format:
       text: |
         <script src="comentarios.js"></script>
         <script src="imprimir.js"></script>
+        <script src="accesibilidad.js"></script>
     html-math-method:
       method: katex
       url: "vendor/katex/"

@@ -1,5 +1,5 @@
 {
-  "_nota": "Textos y ajustes de idioma de la edición PDF de «Control a la vista» (generador de «Proyectos a la vista»). Los textos que describen la interfaz web están en textos-impresion.json.",
+  "_nota": "Textos y ajustes de idioma de la edición PDF de «Control integrado de proyectos a la vista» (generador de «Proyectos a la vista»). Los textos que describen la interfaz web están en textos-impresion.json.",
   "idioma": "es",
   "locale": "es-ES",
   "lang_pdf": "es-ES",
@@ -21,7 +21,7 @@
   "creditos": {
     "base_con_cambios": "base {short}, con cambios locales",
     "aviso_borrador": "Generada el {fecha} a partir de las fuentes del libro (commit {short}). El portal y la versión web no forman parte del archivo.",
-    "version": "<strong>{version}</strong> del {revision}. Edición en PDF generada el {fecha} a partir de las mismas fuentes que la web ({commit}).",
+    "version": "<strong>Versión {version}</strong>, revisada el {revision}. Edición en PDF generada el {fecha} a partir de las mismas fuentes que la web ({commit}).",
     "doi": "DOI de esta edición: {doi}.",
     "doi_concepto": "DOI de todas las versiones (lleva a la más reciente): {doi_concepto}.",
     "portal": "Archivo del portal: {portal}.",
@@ -68,7 +68,7 @@
     "marcador_portada": "Portada",
     "marcador_creditos": "Créditos",
     "marcador_indice": "Índice",
-    "asunto": "Edición PDF ({version}, base {short}{cambios}). Texto CC BY 4.0.",
+    "asunto": "Edición PDF de la versión {version} (base {short}{cambios}). Texto CC BY 4.0.",
     "con_cambios": " con cambios locales",
     "palabras_clave": "dirección de proyectos, control de proyectos, valor ganado, programación ganada, duración ganada, laboratorio interactivo, educación"
   }

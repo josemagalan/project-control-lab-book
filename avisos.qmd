@@ -2,9 +2,9 @@
 
 ## Cómo citar este libro {.unnumbered #como-citar}
 
-Este libro es un **borrador en revisión**: el título es provisional y todavía no tiene DOI. Si necesitas citarlo ya, indica que es un borrador y la fecha:
+Este libro es un **borrador en revisión**, todavía sin DOI. Si necesitas citarlo ya, indica la versión y la fecha:
 
-> Galán, J. M., Díaz-de la Fuente, S., Ahedo, V., Pereda, M., y Santos, J. I. (2026). *Control a la vista. Valor ganado, programación ganada y duración ganada en un laboratorio interactivo* [Borrador del {{< meta libro-revision >}}]. <https://josemagalan.github.io/project-control-lab-book/>
+> Galán, J. M., Díaz-de la Fuente, S., Ahedo, V., Pereda, M., y Santos, J. I. (2026). *Control integrado de proyectos a la vista. Valor ganado, programación ganada y duración ganada en un laboratorio interactivo* [Versión {{< meta libro-version >}}, borrador del {{< meta libro-revision >}}]. <https://josemagalan.github.io/project-control-lab-book/>
 
 Cuando se publique la versión 1.0, esta página dirá cómo citarla.
 

@@ -26,7 +26,7 @@ Con esas reglas se ejecuta el proyecto miles de veces en el ordenador. Es una **
 
 El plan de la nave dura 9 semanas y cuesta 28.000 €. En la simulación (figura -@fig-incertidumbre-duracion):
 
-| | Plan | Media | Cumple el plan | 8 de cada 10 no pasan de |
+| Magnitud | Plan | Media | Cumple el plan | 8 de cada 10 no pasan de |
 |:---|--:|--:|--:|--:|
 | Duración | 9 semanas | 9,8 semanas | 12 % | 10,3 semanas |
 | Coste | 28.000 € | 30.300 € | 12 % | 32.100 € |
@@ -75,7 +75,7 @@ De cada simulación se anota cuándo y con qué coste se llegó al 5 %, al 10 %,
 
 En la semana 4, la nave tenía hecho el 43 % del trabajo:
 
-| | La nave | 80 % central | Simulaciones por debajo |
+| Magnitud | La nave | 80 % central | Simulaciones por debajo |
 |:---|--:|--:|--:|
 | Semanas para llegar al 43 % | 4,0 | de 2,9 a 3,6 | 99,9 % |
 | Coste para llegar al 43 % | 15.000 € | de 11.600 a 14.500 € | 96 % |
@@ -245,7 +245,7 @@ Difícilmente: al ser barata, casi no mueve ni el SPI(t) ni el CPI. Es crítica 
 ## Qué hace falta y qué puede fallar [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-incertidumbre-limites}
 
 | Hace falta | Si no se tiene |
-|:---|---|
+|:---|:---|
 | Una red con precedencias correctas | La simulación encadena mal los retrasos |
 | Una idea razonable de cuánto varía cada actividad | Las bandas salen demasiado anchas o demasiado estrechas |
 | Decir qué actividades varían juntas | Se subestima el riesgo: si llueve, llueve para todas |

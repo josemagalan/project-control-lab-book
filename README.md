@@ -1,8 +1,8 @@
-# Control a la vista
+# Control integrado de proyectos a la vista
 
 *Valor ganado, programación ganada y duración ganada en un laboratorio interactivo*
 
-> **Borrador en revisión.** El título es provisional y todavía no hay versión numerada ni DOI.
+> **Borrador en revisión.** Versión 0.9, sin DOI. La 1.0 llegará tras la revisión de los autores.
 
 Libro para aprender a controlar un proyecto en marcha: cómo va, cuánto costará, cuándo terminará y qué se puede hacer. Las actividades se hacen con el portal [Control integrado de proyectos](https://josemagalan.github.io/project-control-lab/) ([repositorio](https://github.com/josemagalan/project-control-lab)). Está pensado para el grado, y sus secciones avanzadas sirven también para el máster. Continúa donde termina [*Proyectos a la vista*](https://josemagalan.github.io/project-network-lab-book/), pero puede leerse por separado.
 

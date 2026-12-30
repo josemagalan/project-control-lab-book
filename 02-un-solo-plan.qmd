@@ -162,8 +162,8 @@ El taller propone empezar la fabricación una semana más tarde que en el primer
 
 Los 28.000 € pagan el trabajo si todo va como se espera. Casi nunca va así. Hay dos reservas, y la diferencia entre ellas es quién las controla y para qué son:
 
-| | Reserva para contingencias | Reserva de gestión |
-|:---|---|---|
+| Aspecto | Reserva para contingencias | Reserva de gestión |
+|:---|:---|:---|
 | Para qué | Riesgos identificados: puede llover, puede fallar el proveedor | Trabajo dentro del alcance que nadie previó |
 | Quién la usa | Quien dirige el proyecto | La dirección, con autorización expresa |
 | ¿Está en la línea base? | Sí, según la guía del PMI | No |

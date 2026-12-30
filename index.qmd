@@ -1,6 +1,6 @@
 # Cómo leer este libro {.unnumbered}
 
-**Borrador completo del 30 de diciembre de 2026.** El título es provisional ([cómo citarlo](avisos.qmd#como-citar)). Los proyectos, los nombres y los datos de los ejemplos son inventados.
+**Versión {{< meta libro-version >}}, borrador del {{< meta libro-revision >}}.** Los autores lo están revisando ([cómo citarlo](avisos.qmd#como-citar)). Los proyectos, los nombres y los datos de los ejemplos son inventados.
 
 Este libro enseña a controlar un proyecto en marcha: a saber cómo va, cuánto costará, cuándo terminará y qué se puede hacer. Continúa donde termina [*Proyectos a la vista*](https://josemagalan.github.io/project-network-lab-book/), pero puede leerse sin haber leído aquel. Está pensado para estudiantes de grado.
 
@@ -15,7 +15,7 @@ Las secciones están marcadas como Básico, Avanzado o Para saber más. El recor
 ## Qué hay en cada capítulo {.unnumbered}
 
 | Capítulo | Pregunta |
-|:---|---|
+|:---|:---|
 | [](#sec-como){.capitulo}. ¿Cómo va el proyecto? | ¿Por qué no basta con comparar el gasto con el plan? |
 | [](#sec-plan){.capitulo}. Un solo plan | ¿Con qué se compara? |
 | [](#sec-medir){.capitulo}. Medir lo hecho | ¿Cuánto trabajo está hecho de verdad? |

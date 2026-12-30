@@ -16,7 +16,7 @@ Al terminar el recorrido básico de este capítulo podrás:
 
 Diriges la construcción de una nave pequeña. El plan dura 9 semanas y cuesta 28.000 €. Termina la semana 4 y administración te envía este informe:
 
-| | Hasta la semana 4 |
+| Concepto | Hasta la semana 4 |
 |:---|--:|
 | Gasto previsto | 16.500 € |
 | Gasto real | 15.000 € |
@@ -87,7 +87,7 @@ $$
 \underbrace{\text{gasto} - \text{plan}}_{\text{lo que ve el informe}} = \underbrace{(\text{gasto} - \text{hecho})}_{\text{coste}} + \underbrace{(\text{hecho} - \text{plan})}_{\text{avance}}
 $$
 
-| | Gasto − plan | Coste: gasto − hecho | Avance: hecho − plan |
+| Obra | Gasto − plan | Coste: gasto − hecho | Avance: hecho − plan |
 |:---|--:|--:|--:|
 | Obra 1 | −1.500 € | −1.500 € | 0 € |
 | Obra 2 | −1.500 € | 0 € | −1.500 € |
@@ -147,7 +147,7 @@ Una línea que envasa yogures también se controla: se mide, se compara y se cor
 
 Un proyecto es una iniciativa temporal, en un contexto único, que se emprende para crear valor [@pmi2025, estándar, p. 5]. Las dos palabras, *único* y *temporal*, cambian el control.
 
-| | Operación repetitiva | Proyecto |
+| Aspecto | Operación repetitiva | Proyecto |
 |:---|:---|:---|
 | Con qué se compara | Con miles de unidades iguales | Con un plan hecho antes de empezar |
 | Qué significa el gasto de hoy | Se divide entre las unidades hechas | Hay que averiguar cuánto trabajo compró |
@@ -194,7 +194,7 @@ Ninguna recupera la semana gratis. Quien solo mira el calendario elegirá la seg
 
 **El detalle y el total cuentan historias distintas.** Un proyecto puede ir bien en conjunto y tener dentro un problema grave. Rozenes [-@rozenes2004, cap. 3] lo ilustra con un subconjunto formado por dos compras y un trabajo de integración (en miles de dólares):
 
-| | Previsto | Hecho | Gastado |
+| Trabajo | Previsto | Hecho | Gastado |
 |:---|--:|--:|--:|
 | Compra 1 | 100 | 100 | 100 |
 | Compra 2 | 200 | 200 | 200 |

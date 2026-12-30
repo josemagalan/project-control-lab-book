@@ -298,3 +298,6 @@ a.ampliar-figura { display: inline-block; margin: 0 0 1rem; font-size: 0.9rem; }
   .glosario table { font-size: 0.82rem; }
   .glosario th, .glosario td { padding: 0.35rem 0.2rem; }
 }
+
+/* Accesibilidad: en los pies de tablas y figuras, los enlaces se distinguen también por el subrayado */
+figcaption a[href], caption a[href] { text-decoration: underline !important; }
