@@ -34,6 +34,10 @@ José Manuel Galán (autor de correspondencia), Silvia Díaz-de la Fuente, Virgi
 
 En la preparación de este material se han usado asistentes de IA.
 
+## Agradecimientos
+
+Este trabajo ha contado con el apoyo parcial del acceso a modelos de OpenAI y de Claude, concedido a través del programa ChatGPT for Academic Researchers y del plan Claude Team para científicos de Anthropic, respectivamente.
+
 ## Licencia
 
 - Texto, figuras propias y ejercicios: [CC BY 4.0](LICENSE-CONTENT.md).

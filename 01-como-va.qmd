@@ -183,7 +183,7 @@ No hay una respuesta única. Como en una fábrica, puede comparar cada instalaci
 
 ## Por qué tiene que ser integrado [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-como-integrado}
 
-Muchas organizaciones controlan el gasto en un departamento y el calendario en otro. ¿Qué se pierde?
+Antes de estudiar este tema, lo más habitual es controlar el tiempo por un lado y el coste por otro. También lo hacen muchas organizaciones, con el gasto en un departamento y el calendario en otro. ¿Qué se pierde?
 
 Lo primero que se pierde ya lo hemos visto: **el diagnóstico**. Ni el gasto ni el calendario, cada uno por su lado, explican los −1.500 €. Hay otras dos razones.
 

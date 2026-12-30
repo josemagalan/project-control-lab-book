@@ -18,6 +18,10 @@ La edición en inglés está en preparación. El portal ya funciona en los dos i
 
 En la preparación de este libro y del portal se han usado asistentes de inteligencia artificial. Es un borrador que los autores están revisando.
 
+## Agradecimientos {.unnumbered #agradecimientos}
+
+Este trabajo ha contado con el apoyo parcial del acceso a modelos de OpenAI y de Claude, concedido a través del programa ChatGPT for Academic Researchers y del plan Claude Team para científicos de Anthropic, respectivamente.
+
 ## Licencia {.unnumbered #licencia}
 
 El texto, las figuras propias y los ejercicios se distribuyen con la licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es){target="_blank"}: puedes copiarlos, adaptarlos y redistribuirlos, también con fines comerciales, siempre que cites la autoría. El código del repositorio tiene licencia MIT. La biblioteca KaTeX, el estilo de citas y el portal conservan su propia licencia. Las fotografías de otros autores conservan la suya: están en la tabla siguiente. El detalle está en el [repositorio del libro](https://github.com/josemagalan/project-control-lab-book/blob/main/LICENSE-CONTENT.md){target="_blank"}.

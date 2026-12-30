@@ -63,7 +63,9 @@ La pregunta que abre la segunda clase tiene trampa. No recupera plazo: el SPI(t)
 
 ## Lo que cuesta entender {#sec-asignatura-errores}
 
-**Tres ideas que suelen resistirse.** Las vemos al dar la materia, en clase y en línea. No salen de un estudio que las haya medido.
+**El error con el que se llega.** Antes de dar el tema, lo más habitual es controlar el tiempo y el coste por separado, como si fueran dos problemas distintos. Es el motivo de este libro y el punto de partida de la sesión 1: tres obras con el mismo gasto y el mismo plan que van de forma muy distinta.
+
+**Tres ideas que suelen resistirse después.** Como la anterior, las vemos al dar la materia, en clase y en línea. No salen de un estudio que las haya medido.
 
 - Comparar el gasto con el plan y llamarlo sobrecoste. La sesión 1 está pensada para que esa comparación falle a la vista de toda la clase.
 - Creer que SPI = 1 significa «a tiempo». Funciona bien enseñar el final de la reforma antes de explicar ES.
