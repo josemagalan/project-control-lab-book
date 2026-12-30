@@ -1,0 +1,20 @@
+{
+  "_nota": "Sustituciones exclusivas de la edición PDF. Cada «buscar» debe aparecer exactamente una vez en el HTML del archivo indicado; si la fuente cambia, el generador se detiene en lugar de imprimir un texto desajustado. No modifican los .qmd.",
+  "index.html": [
+    {
+      "buscar": "abren el portal en un estado fijado. Intenta responder antes de abrirlos.",
+      "poner": "abren el portal en un estado fijado. Intenta responder antes de leer el resultado, que aquí aparece justo después."
+    },
+    {
+      "buscar": "se resuelven a mano y llevan la solución plegada.",
+      "poner": "se resuelven a mano. Las soluciones están al final de cada capítulo."
+    }
+  ],
+  "avisos.html": [
+    {
+      "buscar": "Al final de cada página está el enlace <strong>Enviar un comentario sobre esta página</strong>. Abre un formulario de GitHub con la página y la versión del libro ya rellenas.",
+      "poner": "En la versión web, al final de cada página está el enlace <strong>Enviar un comentario sobre esta página</strong>. Abre un formulario de GitHub con la página y la versión del libro ya rellenas. Si escribes a partir de este PDF, indica el número de la sección o de la actividad."
+    }
+  ],
+  "pdf_leer_final": "<section id=\"leer--edicion-pdf\" class=\"level2 unnumbered pdf-edicion\"><h2 class=\"unnumbered\">Esta edición en PDF</h2><p>Este PDF tiene el mismo texto y la misma numeración que la versión web, que es gratuita y está en <a href=\"{site}\">{site_text}</a>.</p><p>El portal no funciona dentro del PDF. Los enlaces <strong>Abrir</strong> llevan a la web, en el estado de cada ejemplo, y necesitan conexión.</p>{qr}</section>"
+}

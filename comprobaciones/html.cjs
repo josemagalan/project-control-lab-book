@@ -38,5 +38,12 @@ for (const name of pages) {
     if (!/\balt="/.test(img) || (/\balt=""/.test(img) && !/orcid/i.test(img) && !/\ssrc="data:/.test(img))) errors.push(`${name}: imagen sin texto alternativo: ${img.slice(0, 90)}`);
   }
 }
+// Redirecciones de los códigos QR del PDF: una por clave de qr/claves.json, y ninguna más.
+const { claves } = JSON.parse(fs.readFileSync(path.join(repo, 'qr', 'claves.json'), 'utf8')).es;
+const dirQr = path.join(site, 'a');
+const publicadas = fs.existsSync(dirQr) ? fs.readdirSync(dirQr).sort() : [];
+if (JSON.stringify(publicadas) !== JSON.stringify(Object.keys(claves).sort())) errors.push('a/: las redirecciones QR no son las de qr/claves.json');
+else for (const k of publicadas) if (!fs.readFileSync(path.join(dirQr, k, 'index.html'), 'utf8').includes(`location.replace(${JSON.stringify(claves[k])})`)) errors.push(`a/${k}: destino distinto del registrado`);
+console.log(`${publicadas.length} redirecciones QR`);
 console.log(`${pages.length} páginas, ${links} enlaces y recursos internos, ${errors.length} errores`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }

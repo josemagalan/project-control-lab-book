@@ -7,6 +7,7 @@ project:
   post-render:
     - python3 filtros/e-ante-i.py
     - python3 filtros/busqueda.py
+    - python3 filtros/qr.py         # una redirección por clave QR del PDF en a/<clave>/ (qr/claves.json)
   resources:
     - vendor/
     - favicon.svg

@@ -23,6 +23,7 @@ node comprobaciones/html.cjs    # enlaces, anclas y textos alternativos
 
 - Cada capítulo es un archivo `.qmd`. `filtros/indices.py` numera ejemplos y ejercicios y genera `indice.qmd` y `actividades.qmd`; no se editan a mano.
 - Las figuras propias están en `figuras/`, junto al guion que genera cada una. `figuras/datos.cjs` toma los datos de una copia local del portal.
+- `pdf/generar.py` produce la edición en PDF, con las soluciones al final de cada capítulo y un código QR por enlace al portal ([instrucciones](pdf/LEEME.md)).
 - Al subir cambios a `main`, GitHub Actions genera el libro, lo comprueba y lo publica en GitHub Pages.
 
 ## Autores
@@ -37,4 +38,4 @@ En la preparación de este material se han usado asistentes de IA.
 
 - Texto, figuras propias y ejercicios: [CC BY 4.0](LICENSE-CONTENT.md).
 - Código: [MIT](LICENSE).
-- KaTeX y el estilo APA de CSL conservan sus licencias (`vendor/`).
+- KaTeX y el estilo APA de CSL conservan sus licencias (`vendor/`). La tipografía del PDF, Noto Sans, tiene licencia SIL OFL 1.1 (`pdf/fuentes/`).
