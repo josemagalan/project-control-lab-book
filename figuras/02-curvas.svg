@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="380" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<line x1="80.0" y1="320.0" x2="720.0" y2="320.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="324.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0</text>
+<line x1="80.0" y1="250.0" x2="720.0" y2="250.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="254.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">7.000</text>
+<line x1="80.0" y1="180.0" x2="720.0" y2="180.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="184.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">14.000</text>
+<line x1="80.0" y1="110.0" x2="720.0" y2="110.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="114.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">21.000</text>
+<line x1="80.0" y1="40.0" x2="720.0" y2="40.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="44.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">28.000</text>
+<text x="80.0" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">0</text>
+<text x="151.1" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">1</text>
+<text x="222.2" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">2</text>
+<text x="293.3" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">3</text>
+<text x="364.4" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">4</text>
+<text x="435.6" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">5</text>
+<text x="506.7" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">6</text>
+<text x="577.8" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">7</text>
+<text x="648.9" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">8</text>
+<text x="720.0" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">9</text>
+<line x1="80.0" y1="320.0" x2="720.0" y2="320.0" stroke="#5c5c63" stroke-width="1" />
+<text x="400.0" y="358.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Semana</text>
+<text x="34.0" y="26.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">Euros acumulados</text>
+<line x1="364.4" y1="320.0" x2="364.4" y2="40.0" stroke="#e6e4de" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polyline points="80.0,320.0 151.1,280.0 222.2,240.0 293.3,200.0 364.4,155.0 435.6,110.0 506.7,95.0 577.8,80.0 648.9,60.0 720.0,40.0" fill="none" stroke="#8a8984" stroke-width="2.5" stroke-linejoin="round" />
+<polyline points="80.0,320.0 151.1,310.0 222.2,300.0 293.3,260.0 364.4,215.0 435.6,170.0 506.7,125.0 577.8,80.0 648.9,60.0 720.0,40.0" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round" />
+<text x="357.3" y="134.0" font-size="14" fill="#5c5c63" text-anchor="end" font-weight="600">Lo antes posible</text>
+<text x="478.2" y="178.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">Lo más tarde posible</text>
+<circle cx="364.4" cy="200.0" r="6" fill="#e34948"/>
+<line x1="268.4" y1="200.0" x2="359.5" y2="200.0" stroke="#e34948" stroke-width="1" />
+<text x="264.9" y="204.0" font-size="13" fill="#e34948" text-anchor="end" font-weight="600">Obra 3: 12.000 €</text>
+<circle cx="364.4" cy="155.0" r="3.5" fill="#1c1c1f"/>
+<text x="373.4" y="170.0" font-size="13" fill="#1c1c1f" text-anchor="start" font-weight="400">16.500 €</text>
+<circle cx="364.4" cy="215.0" r="3.5" fill="#1c1c1f"/>
+<text x="373.4" y="229.0" font-size="13" fill="#1c1c1f" text-anchor="start" font-weight="400">10.500 €</text>
+</svg>

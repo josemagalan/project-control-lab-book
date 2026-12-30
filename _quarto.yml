@@ -1,0 +1,128 @@
+project:
+  type: book
+  output-dir: _book
+  pre-render:
+    - python3 filtros/indices.py    # numera ejemplos y ejercicios (_numeracion.json)
+  post-render:
+    - python3 filtros/e-ante-i.py
+    - python3 filtros/busqueda.py
+  resources:
+    - vendor/
+    - favicon.svg
+
+# Borrador en revisión: todavía sin DOI ni contador de visitas.
+book:
+  title: "Control a la vista"      # provisional
+  subtitle: "Valor ganado, programación ganada y duración ganada en un laboratorio interactivo"
+  favicon: favicon.svg
+  author:   # el equipo del portal (README de project-network-lab); con su página web y sin correos, como en el libro de algoritmos genéticos
+    - name: José Manuel Galán
+      orcid: 0000-0003-3360-7602
+      corresponding: true
+      url: https://sites.google.com/site/josemagalan/
+      affiliations:
+        - name: Universidad de Burgos
+          department: Departamento de Ingeniería de Organización, Escuela Politécnica Superior
+          address: Edificio A1, Avda. Cantabria s/n
+          postal-code: "09006"
+          city: Burgos
+          country: España
+    - name: Silvia Díaz-de la Fuente
+      orcid: 0000-0002-5961-3368
+      url: https://produccioncientifica.usal.es/investigadores/2300823/detalle
+      affiliations:
+        - name: Universidad de Salamanca
+          department: Departamento de Cartografía e Ingeniería del Terreno, Escuela Politécnica Superior de Ávila
+          address: Hornos Caleros 50
+          postal-code: "05003"
+          city: Ávila
+          country: España
+    - name: Virginia Ahedo
+      orcid: 0000-0002-9812-388X
+      url: https://investigacion.ubu.es/investigadores/34947/detalle
+      affiliations:
+        - name: Universidad de Burgos
+          department: Departamento de Ingeniería de Organización, Escuela Politécnica Superior
+          address: Edificio A1, Avda. Cantabria s/n
+          postal-code: "09006"
+          city: Burgos
+          country: España
+    - name: María Pereda
+      orcid: 0000-0002-6151-1176
+      url: https://portalcientifico.upm.es/es/ipublic/researcher/331932
+      affiliations:
+        - name: Universidad Politécnica de Madrid
+          department: Grupo de investigación Ingeniería de Organización y Logística (IOL), Escuela Técnica Superior de Ingenieros Industriales
+          address: C/ José Gutiérrez Abascal 2
+          postal-code: "28006"
+          city: Madrid
+          country: España
+        - name: Grupo Interdisciplinar de Sistemas Complejos
+          city: Madrid
+          country: España
+    - name: José Ignacio Santos
+      orcid: 0000-0002-6653-043X
+      url: https://investigacion.ubu.es/investigadores/35543/detalle
+      affiliations:
+        - name: Universidad de Burgos
+          department: Departamento de Ingeniería de Organización, Escuela Politécnica Superior
+          address: Edificio A1, Avda. Cantabria s/n
+          postal-code: "09006"
+          city: Burgos
+          country: España
+  language: es
+  chapters:
+    - index.qmd
+    - 01-como-va.qmd
+    - 02-un-solo-plan.qmd
+    - 03-medir.qmd
+    - 04-valor-ganado.qmd
+    - 05-tiempo.qmd
+    - 06-proyectar.qmd
+    - 07-localizar.qmd
+    - 08-decidir.qmd
+    - 09-electrona.qmd
+    - 10-situaciones.qmd
+    - 11-incertidumbre.qmd
+  appendices:
+    - a-formulas.qmd
+    - actividades.qmd
+    - b-docentes.qmd
+
+lang: es
+libro-version: "borrador"
+libro-revision: "30 de diciembre de 2026"
+libro-textos:
+  filiacion: "Filiación"
+  correspondencia: "Autor de correspondencia"
+
+language:
+  search-submit-button-title: "Buscar en el libro"
+  search-label: "Buscar en el libro"
+  search-text-placeholder: "Buscar en el libro"
+bibliography: referencias.bib
+csl: vendor/csl/apa.csl
+link-citations: true
+
+filters:
+  - filtros/numeracion.lua
+  - filtros/version.lua
+  - filtros/sin-en.lua
+
+crossref:
+  fig-title: Figura
+  title-delim: "."
+
+format:
+  html:
+    theme: default
+    css: estilos.css
+    template-partials:
+      - plantillas/title-metadata.html
+    html-math-method:
+      method: katex
+      url: "vendor/katex/"
+    toc: true
+    toc-title: "En esta página"
+    number-sections: true
+    number-depth: 2

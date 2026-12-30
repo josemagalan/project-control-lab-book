@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="410" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<rect x="577.8" y="40" width="142.2" height="77.5" fill="#e6f4ec"/>
+<rect x="80" y="117.5" width="497.8" height="232.5" fill="#fdecec"/>
+<line x1="80.0" y1="350.0" x2="720.0" y2="350.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="354.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0,70</text>
+<line x1="80.0" y1="272.5" x2="720.0" y2="272.5" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="276.5" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0,80</text>
+<line x1="80.0" y1="195.0" x2="720.0" y2="195.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="199.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0,90</text>
+<line x1="80.0" y1="117.5" x2="720.0" y2="117.5" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="121.5" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">1,00</text>
+<line x1="80.0" y1="40.0" x2="720.0" y2="40.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="44.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">1,10</text>
+<text x="151.1" y="368.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">0,70</text>
+<text x="293.3" y="368.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">0,80</text>
+<text x="435.6" y="368.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">0,90</text>
+<text x="577.8" y="368.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">1,00</text>
+<text x="720.0" y="368.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">1,10</text>
+<line x1="80.0" y1="350.0" x2="720.0" y2="350.0" stroke="#5c5c63" stroke-width="1" />
+<text x="400.0" y="388.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">SPI: avance frente al plan</text>
+<text x="34.0" y="26.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">CPI</text>
+<line x1="577.8" y1="350.0" x2="577.8" y2="40.0" stroke="#5c5c63" stroke-width="1" />
+<line x1="80.0" y1="117.5" x2="720.0" y2="117.5" stroke="#5c5c63" stroke-width="1" />
+<text x="90.0" y="137.5" font-size="14" fill="#e34948" text-anchor="start" font-weight="600">Tarde y caro</text>
+<text x="90.0" y="60.0" font-size="14" fill="#5c5c63" text-anchor="start" font-weight="400">Tarde y barato</text>
+<text x="712.0" y="60.0" font-size="13" fill="#1f8a5b" text-anchor="end" font-weight="600">Adelantado y barato</text>
+<text x="712.0" y="338.0" font-size="14" fill="#5c5c63" text-anchor="end" font-weight="400">Adelantado y caro</text>
+<polyline points="222.2,272.5 222.2,272.5 222.2,272.5 189.9,272.5 252.7,252.6 445.0,240.3 435.6,237.6 402.7,235.1 374.6,232.9 476.2,227.5 577.8,222.7" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" />
+<circle cx="222.2" cy="272.5" r="4" fill="#2a78d6"/>
+<circle cx="222.2" cy="272.5" r="4" fill="#2a78d6"/>
+<circle cx="222.2" cy="272.5" r="4" fill="#2a78d6"/>
+<circle cx="189.9" cy="272.5" r="4" fill="#2a78d6"/>
+<circle cx="252.7" cy="252.6" r="4" fill="#2a78d6"/>
+<circle cx="445.0" cy="240.3" r="4" fill="#2a78d6"/>
+<circle cx="435.6" cy="237.6" r="4" fill="#2a78d6"/>
+<circle cx="402.7" cy="235.1" r="4" fill="#2a78d6"/>
+<circle cx="374.6" cy="232.9" r="4" fill="#2a78d6"/>
+<circle cx="476.2" cy="227.5" r="4" fill="#2a78d6"/>
+<circle cx="577.8" cy="222.7" r="4" fill="#2a78d6"/>
+<text x="228.2" y="292.5" font-size="13" fill="#1c1c1f" text-anchor="start" font-weight="600">semana 1</text>
+<text x="183.9" y="294.5" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="600">semana 4</text>
+<text x="453.0" y="258.3" font-size="13" fill="#1c1c1f" text-anchor="start" font-weight="600">semana 6</text>
+<text x="366.6" y="220.9" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="600">semana 9</text>
+<text x="587.8" y="227.7" font-size="13" fill="#1c1c1f" text-anchor="start" font-weight="600">semana 11</text>
+</svg>

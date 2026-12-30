@@ -1,0 +1,16 @@
+# Salidas de Quarto (las genera GitHub Actions)
+/_book/
+/.quarto/
+*_files/
+*.html
+!vendor/**/*.html
+!/plantillas/*.html
+**/*.quarto_ipynb
+
+# Numeración que calcula filtros/indices.py en cada render
+/_numeracion.json
+
+# Documentos del proceso: se quedan en el equipo del autor
+/memoria/
+
+__pycache__/

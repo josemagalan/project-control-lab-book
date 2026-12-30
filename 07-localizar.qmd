@@ -1,0 +1,258 @@
+# Lo que los índices no ven {#sec-localizar}
+
+**Portal:** módulo [Localizar el problema](https://josemagalan.github.io/project-control-lab/#v=path&lang=es){target="_blank"}
+
+::: {.callout-warning .objetivos title="Objetivos del capítulo"}
+Al terminar el recorrido básico de este capítulo podrás:
+
+- explicar por qué un índice mayor que 1 puede corresponder a un proyecto que terminará tarde;
+- volver a calcular la red en la fecha de control y decir qué actividad mueve la entrega;
+- distinguir un retraso urgente de uno que solo gasta holgura;
+- vigilar un colchón comparando su consumo con el avance;
+- decir por qué un umbral fijo no distingue una desviación normal de una alarma.
+:::
+
+## El índice bueno y el proyecto tarde [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-localizar-ceguera}
+
+Una variante de la nave pequeña: la cimentación tarda **dos semanas más** de lo previsto y el taller, muy eficiente, termina la fabricación **una semana antes**. En la semana 4 los índices dicen:
+
+$$
+SPI = 1{,}05 \qquad SPI(t) = 1{,}05
+$$
+
+El proyecto parece adelantado. Terminará en la semana **11**, no en la 9.
+
+La explicación está en la red (figura -@fig-localizar-red). La cimentación, la estructura y el montaje forman el **camino crítico**: cada semana perdida en él es una semana de retraso. La fabricación tiene holgura. Terminarla antes no adelanta nada, porque el montaje espera a la estructura. Pero gana valor, y mucho, porque es la actividad más cara. Ese valor tapa el que falta en la cimentación.
+
+![Los índices suman todo el trabajo; la entrega solo depende del camino crítico. Figura propia, generada con `figuras/07-figuras.py`.](figuras/07-red.svg){#fig-localizar-red fig-alt="Red de cuatro actividades. Cimentación, dos semanas tarde, precede a Estructura y esta a Montaje; las tres están marcadas como críticas. Fabricación, una semana antes de lo previsto, precede a Montaje y tiene holgura. Debajo, dos frases: SPI(t) en la semana 4, 1,05; final previsto, semana 11 en lugar de la 9."}
+
+Es la **ceguera al camino crítico**, y afecta a todos los índices de los capítulos anteriores. Ninguno sabe qué actividad espera a cuál. La duración ganada tampoco: cambia el peso de cada actividad, no su posición en la red.
+
+::: {.callout-tip .ejemplo #ejemplo-localizar-ceguera title="Ejemplo reproducible · ¿Cuándo salta la alarma?"}
+**Datos.** El escenario anterior: 2 semanas de retraso en la cimentación y 1 de adelanto en la fabricación.
+
+**Predice.** El SPI(t) acabará bajando de 1. ¿En qué semana? ¿Quedará tiempo para reaccionar en la cimentación?
+
+[Abrir: el retraso oculto](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=nave&at=4&pa=plan&b=2&d=2&s=1&cat=4&e3=critical&at3=4){.abrir target="_blank"}
+
+Está en el apartado 3. Mueve la fecha de control.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Entre las semanas 4 y 5 pasa de 1,05 a 0,87. Ocurre justo cuando la fabricación termina y deja de ganar valor. La cimentación acaba también en la semana 5, así que ya no se puede actuar sobre ella. Quien hubiera mirado la red lo habría sabido en la semana 3, cuando la cimentación debía estar terminada y no lo estaba.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-localizar-ceguera title="Ejercicio · Fabrica un índice engañoso"}
+Inventa un proyecto de tres actividades con SPI > 1 en la semana 2 que vaya a terminar tarde. Pista: una actividad barata y crítica, y otra cara y con holgura.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Por ejemplo: permiso (2 semanas, 100 €) → obra (4 semanas, 4.000 €), y en paralelo compra de equipos (4 semanas, 8.000 €), que se necesita al final. En la semana 2 el plan prevé 100 + 4.000 = 4.100 €. Si el permiso va al 50 % y la compra, al 75 %, EV = 50 + 6.000 = 6.050 € y SPI = 1,48. La obra no puede empezar, así que el proyecto terminará tarde.
+</details>
+::::
+
+## Volver a calcular la red [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-localizar-red}
+
+El remedio es viejo y fiable: **actualizar el cronograma**. En la fecha de control se ponen las fechas reales de lo hecho, se estima lo que falta de cada actividad en curso y se calcula de nuevo la red.
+
+Para la obra de siempre, la nave en la semana 4:
+
+| Actividad | Hecho | Fin en el plan | Fin previsto | Retraso | Margen ahora | Lectura |
+|:---|--:|:-:|:-:|:-:|:-:|---|
+| A · Cimentación | 100 % | 3 | 4 | +1 | — | Terminó tarde |
+| B · Estructura | 0 % | 7 | 8 | +1 | 0 | **Mueve la entrega** |
+| C · Fabricación | 60 % | 5 | 6 | +1 | 2 | Gasta holgura |
+| D · Montaje | 0 % | 9 | 10 | +1 | 0 | **Mueve la entrega** |
+
+: La red de la nave recalculada en la semana 4, si lo que falta dura lo previsto. {#tbl-localizar-red}
+
+Las cuatro van una semana tarde, y **no son igual de importantes**. La fabricación puede retrasarse dos semanas más sin que nadie lo note. La estructura, ni un día. Un índice daría a la fabricación más peso que a la estructura; la red hace lo contrario.
+
+La columna decisiva es el **margen**: cuánto puede retrasarse aún la actividad sin mover el final previsto *ahora*. Dos consecuencias:
+
+- Una actividad **retrasada con margen** no es urgente. Se vigila.
+- Una actividad **al día sin margen** sí merece atención, aunque su informe esté en verde.
+
+El camino crítico no es fijo. Si una rama con holgura se retrasa lo suficiente, se vuelve crítica. Por eso hay que recalcular, y no limitarse a mirar las actividades que eran críticas en el plan.
+
+::: {.callout-tip .ejemplo #ejemplo-localizar-red title="Ejemplo reproducible · Dos retrasos en Electrona"}
+**Datos.** Electrona, al final del día 10. Van tarde dos ramas: la del componente Y (crítica) y la del componente X (con holgura en el plan). Lo que falta de cada una seguirá a su propio ritmo.
+
+**Predice.** X va cuatro días tarde e Y, dos. ¿Cuál mueve la entrega?
+
+[Abrir: Electrona, día 10](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=electrona&at=10&pa=own&b=3&d=2&s=1&cat=3&e3=critical&at3=3){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Y. El final previsto es el día 19, dos más que en el plan, y el camino crítico de lo que falta es D → H → I → J → K. X termina cuatro días tarde, pero tenía tres de holgura y la entrega ya se ha movido dos, así que aún le queda un día de margen. Si también lo pierde, será tan crítica como Y.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-localizar-red title="Ejercicio · Prioriza"}
+Cuatro actividades en curso: P, 3 días tarde, margen 5; Q, al día, margen 0; R, 1 día tarde, margen 1; S, 2 días antes de lo previsto, margen 8. Tienes tiempo para revisar dos. ¿Cuáles y por qué?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Q y R. Q no puede fallar, y R está a un día de volverse crítica. P es la que más se ha retrasado, pero la que menos prisa corre de las tres que podrían preocupar. S puede ceder gente a las demás.
+</details>
+::::
+
+::: {.callout-note .en-app title="En el portal · Localizar el problema"}
+[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=nave&at=5&pa=plan&b=2&d=2&s=1&cat=3&e3=critical&at3=5){.explorar target="_blank"}
+
+- Avanza la nave de la semana 4 a la 5. El final previsto pasa de 10 a 11. ¿Qué actividad lo ha cambiado?
+- En la reforma, ¿en qué semana queda claro que se terminará en la 13?
+- Compara «Según el plan» y «A su propio ritmo». ¿En qué proyecto cambia más el resultado?
+:::
+
+## Vigilar el colchón [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-localizar-colchon}
+
+Electrona tiene un plan de 17 días y ha prometido entregar en 20. Los tres días de diferencia son un **colchón**: tiempo reservado para que los imprevistos no lleguen al cliente.
+
+Un colchón está para gastarlo. Que se use no es un fracaso. Lo que hay que preguntarse es si se gasta **más deprisa de lo que avanza el proyecto**:
+
+| Día | Trabajo hecho | Final previsto | Colchón gastado |
+|--:|--:|:-:|:-:|
+| 4 | 24 % | 18 | 1 de 3 |
+| 5 | 32 % | 19 | 2 de 3 |
+| 10 | 62 % | 19 | 2 de 3 |
+| 14 | 83 % | 19 | 2 de 3 |
+
+: El colchón de Electrona. {#tbl-localizar-colchon}
+
+El momento preocupante no es el día 14, sino el **5**: con un tercio del trabajo hecho ya se han gastado dos tercios del colchón. En el 14 queda un día de colchón para muy poco trabajo, y es una situación cómoda. La misma cifra, 2 de 3, significa cosas opuestas.
+
+La idea viene de la cadena crítica de @goldratt1997, que coloca el margen al final del proyecto, a la vista de todos, en lugar de esconderlo dentro de cada actividad.
+
+::: {.callout-tip .ejemplo #ejemplo-localizar-colchon title="Ejemplo reproducible · El colchón, día a día"}
+**Datos.** Electrona con un colchón de 3 días, al final del día 5.
+
+**Predice.** Si el colchón fuera de 1 día, ¿cuándo se habría sabido que la fecha prometida no se cumplía?
+
+[Abrir: el colchón de Electrona](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=electrona&at=5&pa=plan&b=3&d=2&s=1&cat=3&e3=critical&at3=3){.abrir target="_blank"}
+
+Está en el apartado 2. Cambia el colchón y la fecha de control.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Con un día de colchón, la fecha prometida sería el 18. Se cumple hasta el día 4 y deja de cumplirse el 5, cuando se ve que fabricar Y durará ocho días en lugar de siete. Con 3 días de colchón, la entrega nunca peligra.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-localizar-colchon title="Ejercicio · Tres luces"}
+Propón una regla sencilla, con tres niveles, que compare el porcentaje de colchón gastado con el porcentaje de trabajo hecho. Aplícala a los cuatro días de la tabla.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Una posibilidad: verde si se ha gastado menos colchón que trabajo hecho; ámbar si se ha gastado hasta 20 puntos más; rojo si son más de 20. Día 4: 33 % frente a 24 %, ámbar. Día 5: 67 % frente a 32 %, rojo. Día 10: 67 % frente a 62 %, ámbar. Día 14: 67 % frente a 83 %, verde. Los 20 puntos son una elección: hay que acordarla antes.
+</details>
+::::
+
+## ¿Se trabaja en el orden previsto? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-localizar-p}
+
+Hay una pista del problema sin necesidad de la red. Lipke propone comparar, actividad por actividad, el trabajo hecho con el que el plan preveía en el momento ES. Si coinciden, se está siguiendo el orden del plan. Si no, hay trabajo adelantado en unas actividades y pendiente en otras. El **factor P** es la parte que coincide [@lipke2013].
+
+En el escenario de la figura -@fig-localizar-red, en la semana 4, P = 0,86: un 14 % del valor ganado corresponde a trabajo que no tocaba todavía, mientras falta otro tanto que sí tocaba. El SPI(t) decía 1,05 y no avisaba de nada.
+
+P siempre acaba en 1, y un valor bajo no dice si el desorden afecta a la entrega. Es una señal para mirar la red, no un sustituto. El propio Lipke ha llamado conjetura a la relación entre trabajar en orden y obtener mejores resultados.
+
+::: {.callout-tip .ejemplo #ejemplo-localizar-p title="Ejemplo reproducible · Trabajo adelantado y pendiente"}
+**Datos.** El escenario del retraso oculto, en la semana 4.
+
+**Predice.** ¿Qué actividad aparecerá como adelantada y cuáles como pendientes?
+
+[Abrir: el factor P del retraso oculto](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=nave&at=4&pa=plan&b=2&d=2&s=1&cat=4&e3=critical&at3=4){.abrir target="_blank"}
+
+Está en el apartado 4.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+La fabricación tiene trabajo adelantado. La cimentación y la estructura, pendiente. La tabla señala dónde mirar: justo las dos actividades críticas.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-localizar-p title="Ejercicio · Cuando P = 1 no tranquiliza"}
+En la nave de siempre, semana 4, P = 1. Sin embargo, va tarde. ¿Cómo es posible?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Se ha hecho exactamente el trabajo que el plan preveía para la semana 3 (la cimentación entera y el 60 % de la fabricación), pero en la semana 4. El orden es el del plan; el ritmo, no. P mide el orden y SPI(t), el ritmo.
+</details>
+::::
+
+## ¿Normal o alarma? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-localizar-limites}
+
+Un SPI(t) de 0,90 ¿es malo? Depende de lo variable que sea el proyecto. Si las duraciones suelen oscilar un 20 %, un 0,90 en la semana 2 no dice casi nada. En la semana 20, sí.
+
+Hay una forma de averiguarlo **antes de empezar**: simular muchas veces el plan con sus variaciones normales y anotar qué valores toma el índice en cada fecha. La franja en la que cae la mayoría es lo esperable. Fuera de ella hay algo que investigar (figura -@fig-localizar-banda).
+
+![El SPI(t) de la nave comparado con lo que cabía esperar. La franja contiene el 80 % central de 5.000 ejecuciones simuladas, con duraciones entre un 15 % más cortas y un 40 % más largas que las previstas. Son supuestos inventados. Figura propia, generada con `figuras/07-figuras.py`.](figuras/07-banda.svg){#fig-localizar-banda fig-alt="Franja de valores esperables del SPI(t) por semana, entre la 1 y la 9. La línea del SPI(t) de la nave, en torno a 0,75 y 0,80, queda por debajo de la franja."}
+
+En el ejemplo, la nave se sale desde la primera semana. No es mala suerte: algo distinto de la variabilidad prevista está ocurriendo. Con un umbral fijo de 0,90 habríamos tenido la misma alarma en este caso, pero también muchas falsas en otros.
+
+El precio es que hace falta un modelo de la incertidumbre, y si es malo, la franja también. El capítulo [](#sec-incertidumbre){.capitulo} continúa por ahí. @acebes2014 y @colin2014 desarrollan límites de este tipo para el valor ganado, y @pajares2011 combinan el valor ganado con el análisis de riesgos en dos índices de control.
+
+Tampoco hace falta que el umbral sea el mismo todo el proyecto. En las simulaciones de @vanhoucke2011, ser más exigente al principio y relajarse después funcionó mejor que un valor fijo de SPI(t): al principio queda tiempo para corregir.
+
+::: {.callout-tip .ejemplo #ejemplo-localizar-limites title="Ejemplo reproducible · El semáforo fijo"}
+**Datos.** Electrona, día 1, en el módulo de programación ganada.
+
+**Predice.** Solo se ha trabajado un día. Con un umbral de 0,90, ¿qué color tendrá el SPI(t)? ¿Darías la alarma?
+
+[Abrir: Electrona, primer día](https://josemagalan.github.io/project-control-lab/#v=es&lang=es&p=electrona&at=1){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+SPI(t) = 0,90, justo en el umbral. Con un solo día de datos, un pequeño retraso en una actividad mueve mucho el índice. Lo razonable es esperar a la siguiente medición y mirar por qué los materiales van más despacio, no convocar una reunión.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-localizar-limites title="Ejercicio · Dos errores"}
+Un umbral puede fallar de dos maneras: avisar cuando no pasa nada o callar cuando pasa algo. ¿Qué efecto tiene cada fallo en un equipo? ¿Cómo cambia la proporción si subes el umbral de 0,90 a 0,97?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Las falsas alarmas cuestan tiempo y, con el tiempo, hacen que nadie haga caso. Las alarmas que no suenan cuestan margen de reacción. Al subir el umbral aumentan las primeras y disminuyen las segundas. No hay un umbral que elimine las dos: depende de cuánto cueste cada error.
+</details>
+::::
+
+## Resumen {.unnumbered #resumen}
+
+- Un índice agregado puede ser mayor que 1 en un proyecto que terminará tarde, porque suma trabajo sin mirar las precedencias.
+- Actualizar la red con las fechas reales dice qué actividad mueve la entrega y cuánto margen tiene cada una.
+- Un retraso con margen se vigila. Una actividad sin margen se cuida, aunque vaya al día.
+- El colchón se juzga comparando lo gastado con lo avanzado.
+- El factor P avisa de que no se sigue el orden del plan.
+- Los umbrales fijos son una regla práctica. Un límite con fundamento necesita saber cuánta variación es normal.
+
+**Puedes seguir cuando** sepas explicar a alguien que solo mira índices por qué el proyecto de la figura -@fig-localizar-red va tarde.
+
+Para seguir el recorrido básico, continúa en el capítulo [](#sec-decidir){.capitulo}: sabemos dónde está el problema, toca decidir.
+
+## Ampliaciones [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas} {#sec-localizar-ampliaciones}
+
+**¿Desde arriba o desde abajo?** Se puede controlar mirando los índices del proyecto y bajando cuando algo falla, o vigilando desde el principio las actividades más sensibles. @vanhoucke2010 y @vanhoucke2011 estudian ambos enfoques. En las simulaciones del segundo trabajo, el control desde los índices es eficiente cuando las actividades van casi en fila. Con muchas ramas en paralelo da mejor resultado vigilar las actividades sensibles.
+
+**Explicar la desviación con aprendizaje automático.** @santos2023 entrenan modelos con simulaciones del proyecto y usan técnicas de explicabilidad para relacionar su estado con las propiedades de las actividades, tanto para anticipar qué pesará más como para averiguar qué ha causado la situación actual.
+
+**Más dimensiones.** El valor ganado no ve la calidad, la seguridad ni la satisfacción del cliente. Rozenes [-@rozenes2004] propone un control con más dimensiones. Aunque no se use un sistema así, un informe de control debería tener siempre una línea para lo que no cabe en los índices.
+
+::: {.callout-note .mas-portal title="Más en el portal"}
+- El último apartado del módulo **Localizar el problema** reúne lecturas sobre control con incertidumbre.
+:::
+
+## Referencias del capítulo {.unnumbered #referencias}
+
+::: {.referencias-capitulo #refs}
+:::

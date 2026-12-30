@@ -1,0 +1,233 @@
+# Proyectar {#sec-proyectar}
+
+**Portal:** módulo [Proyectar](https://josemagalan.github.io/project-control-lab/#v=forecast&lang=es){target="_blank"}
+
+::: {.callout-warning .objetivos title="Objetivos del capítulo"}
+Al terminar el recorrido básico de este capítulo podrás:
+
+- calcular el coste final previsto (EAC) con tres supuestos distintos;
+- prever la duración final con la programación ganada;
+- elegir el supuesto a partir de la causa de la desviación, y justificarlo;
+- presentar una previsión como un intervalo con sus condiciones;
+- valorar cuánto se equivocó una previsión y en qué sentido.
+:::
+
+## Toda previsión supone algo [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-proyectar-coste}
+
+En la semana 4, la dirección de la nave pregunta: *¿cuánto va a costar?* Lo gastado ya es un hecho: 15.000 €. Lo que falta es una suposición. Queda trabajo presupuestado en BAC − EV = 16.000 €, y nadie sabe lo que costará.
+
+El **coste final estimado** (*estimate at completion*, EAC) suma las dos partes:
+
+$$
+EAC = \underbrace{AC}_{\text{lo gastado}} + \underbrace{\frac{BAC - EV}{\text{factor}}}_{\text{lo que falta}}
+$$
+
+El **factor** es el rendimiento que suponemos para el trabajo pendiente. Los más usados son tres:
+
+| Si se supone que… | Factor | EAC de la nave |
+|:---|:-:|--:|
+| la causa ya pasó y lo que falta costará lo presupuestado | 1 | 15.000 + 16.000 = **31.000 €** |
+| la causa sigue y lo que falta rendirá como hasta ahora | CPI | 15.000 + 16.000 / 0,80 = **35.000 €** |
+| además, recuperar el plazo costará dinero | CPI · SPI | 15.000 + 16.000 / 0,58 = **42.500 €** |
+
+: Tres previsiones con los mismos datos. {#tbl-proyectar-coste}
+
+Entre la primera y la última hay 11.500 €, más del 40 % del presupuesto. **Los datos son los mismos: lo que cambia es la historia que contamos sobre lo que falta.** Quien elige la fórmula sin explicar la historia está eligiendo el resultado.
+
+Con el segundo factor, la fórmula se simplifica: EAC = BAC / CPI = 28.000 / 0,80 = 35.000 €. De cualquier EAC salen otras dos cifras útiles: lo que falta por gastar (ETC = EAC − AC) y la desviación prevista al final (VAC = BAC − EAC).
+
+::: {.callout-tip .ejemplo #ejemplo-proyectar-coste title="Ejemplo reproducible · ¿Cuál acertó?"}
+**Datos.** La nave en la semana 4. El sobrecoste viene del taller (2.400 €) y de la cimentación (600 €), que ya ha terminado.
+
+**Predice.** ¿Qué factor elegirías? ¿El coste final estará más cerca de 31.000, de 35.000 o de 42.500 €?
+
+[Abrir: el coste final de la nave](https://josemagalan.github.io/project-control-lab/#v=forecast&lang=es&ex=nave&at=4&f=index&me=es&err=abs){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+El proyecto costó 32.400 €, entre las dos primeras previsiones. El taller siguió caro hasta terminar (por eso 31.000 € se queda corto), pero le quedaba poco trabajo, y la estructura y el montaje salieron solo algo más caros (por eso 35.000 € se pasa). Ningún factor único describe bien un proyecto en el que cada actividad tiene su propia causa.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-proyectar-coste title="Ejercicio · Tres historias"}
+Un proyecto tiene BAC = 100.000 €, EV = 40.000 €, AC = 50.000 € y SPI = 1. Calcula el EAC si: a) el sobrecoste se debe a una avería ya reparada; b) se debe a que los precios han subido para todo el proyecto; c) las tareas hechas eran las difíciles y las que faltan son rutinarias.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+- a) Factor 1: 50.000 + 60.000 = 110.000 €.
+- b) Factor CPI = 0,80: 50.000 + 75.000 = 125.000 €.
+- c) No hay fórmula que lo sepa. Hay que volver a estimar lo que falta. Si se hace bien, esta es siempre la mejor opción, y también la más cara de obtener. Las fórmulas sirven para contrastarla.
+</details>
+::::
+
+## ¿Cuándo acabará? [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-proyectar-plazo}
+
+Con el plazo, el razonamiento es el mismo. Han pasado 4 semanas y, medido en tiempo, queda por hacer PD − ES = 9 − 3 = 6 semanas de plan:
+
+$$
+\text{duración prevista} = AT + \frac{PD - ES}{\text{factor}}
+$$
+
+- Si lo que falta va **según el plan** (factor 1): 4 + 6 = **10 semanas**.
+- Si se mantiene **el ritmo actual** (factor SPI(t) = 0,75): 4 + 6/0,75 = **12 semanas**. Es lo mismo que PD / SPI(t).
+
+La nave terminó en 11. De nuevo, ninguna acertó.
+
+Aquí hay dos decisiones, y a menudo se confunden. Una es el **método**: ¿mido el retraso con ES, con la duración ganada o con el SPI? Otra es el **factor**: ¿qué supongo de lo que falta? Cambiar de factor suele mover la previsión más que cambiar de método:
+
+| Nave, semana 4 | Según el plan | Al ritmo actual |
+|:---|--:|--:|
+| Valor planificado (SPI) | 10,4 | 12,4 |
+| Programación ganada (SPI(t)) | 10,0 | 12,0 |
+| Duración ganada (DPI) | 10,0 | 12,0 |
+
+: Seis previsiones de duración, en semanas. {#tbl-proyectar-plazo}
+
+::: {.callout-tip .ejemplo #ejemplo-proyectar-plazo title="Ejemplo reproducible · Un retraso general"}
+**Datos.** La reforma en la semana 5. El plan era de 10 semanas. Hasta ahora, todo ha ido más despacio de lo previsto.
+
+**Predice.** ¿Qué supuesto te parece más razonable? ¿Qué duración da?
+
+[Abrir: la duración de la reforma](https://josemagalan.github.io/project-control-lab/#v=forecast&lang=es&ex=late&at=5&f=index&me=es&err=abs){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Con la programación ganada, seguir el plan da 11,2 semanas y mantener el ritmo, 13,3. Duró 13. Cuando el retraso afecta a todas las actividades y nada va a cambiar, mantener el ritmo es el supuesto natural.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-proyectar-plazo title="Ejercicio · La causa manda"}
+En la semana 10 de un proyecto de 30, ES = 8. Calcula la duración prevista si: a) el retraso se debe a un permiso que llegó dos semanas tarde; b) se debe a que hay cuatro personas en lugar de cinco y no se contratará a nadie.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+- a) La causa ya pasó: 10 + (30 − 8) = 32 semanas.
+- b) La causa sigue: SPI(t) = 0,8 y 30 / 0,8 = 37,5 semanas.
+
+Entre una y otra hay más de cinco semanas, y los índices son idénticos.
+</details>
+::::
+
+## Un abanico, no un número [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-proyectar-abanico}
+
+«Terminará en la semana 12» suena preciso y casi seguro es falso. Es más útil decir: «Entre la 10 y la 12. Será la 10 si la estructura se hace en cuatro semanas y la 12 si seguimos al ritmo actual. En dos semanas sabremos cuál».
+
+La figura -@fig-proyectar-abanico muestra las dos previsiones de la nave semana a semana. El espacio entre ellas es lo que **no sabemos**. Se cierra a medida que hay menos trabajo pendiente sobre el que suponer.
+
+![Las dos previsiones de duración de la nave. La real queda entre ambas hasta casi el final. Figura propia, generada con `figuras/06-figuras.py`.](figuras/06-abanico.svg){#fig-proyectar-abanico fig-alt="Eje horizontal, semanas 1 a 11. La previsión al ritmo actual empieza en 12 y baja hacia 11. La previsión según el plan empieza en 9,2 y sube hasta 11. Una línea horizontal marca la duración real, 11 semanas."}
+
+Presentar una previsión así tiene tres ventajas. Dice de qué depende. Indica qué hay que vigilar. Y permite decidir ahora: si la entrega en la semana 12 es inaceptable, no hay que esperar a que se cumpla.
+
+No es una probabilidad. El intervalo sale de dos supuestos, no de un cálculo de riesgo, y la realidad puede caer fuera.
+
+::: {.callout-tip .ejemplo #ejemplo-proyectar-abanico title="Ejemplo reproducible · Fuera del abanico"}
+**Datos.** La nave industrial del capítulo [](#sec-tiempo){.capitulo}, en la semana 6, prevista con la programación ganada. El plan era de 9 semanas.
+
+**Predice.** ¿Estará la duración real, 12 semanas, dentro del abanico?
+
+[Abrir: la nave industrial con programación ganada](https://josemagalan.github.io/project-control-lab/#v=forecast&lang=es&ex=decoupled&at=6&f=index&me=es&err=abs){.abrir target="_blank"}
+
+Cambia después a duración ganada en el apartado 3.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+No. Con la programación ganada, las dos previsiones dan alrededor de 9,2 semanas: son muy parecidas y las dos están equivocadas. Un abanico estrecho no significa que la previsión sea buena. Significa que los dos supuestos coinciden. Con la duración ganada, el abanico va de 10,6 a 12,2 y sí contiene la duración real.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-proyectar-abanico title="Ejercicio · Reescribe la frase"}
+Un informe dice: «El proyecto costará 35.000 €». Reescríbelo para la nave en la semana 4 en no más de tres frases, de forma que quien lo lea sepa de qué depende.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Una posibilidad: «El coste final estará entre 31.000 y 35.000 €, frente a los 28.000 presupuestados. Será el valor bajo si la estructura y el montaje cuestan lo previsto, y el alto si salen tan caros como el taller. La primera factura de la estructura, la semana que viene, dirá hacia dónde vamos.»
+</details>
+::::
+
+::: {.callout-note .en-app title="En el portal · Proyectar"}
+[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=forecast&lang=es&ex=electrona&at=10&f=plan&me=es&err=sgn){.explorar target="_blank"}
+
+- En Electrona, ¿qué supuesto se equivoca menos? ¿Por qué no es el mismo que en la reforma?
+- Cambia el error a «Con signo». ¿Qué supuesto promete siempre de menos?
+- ¿Hay algún proyecto en el que el SPI en dinero gane a la programación ganada?
+:::
+
+## ¿Cuánto fiarse? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-proyectar-evidencia}
+
+En los ejemplos conocemos el final y podemos medir cuánto falló cada previsión:
+
+| Error medio en la duración | Según el plan | Al ritmo actual |
+|:---|--:|--:|
+| Nave pequeña | 7,2 % | **6,0 %** |
+| Reforma | 10,8 % | **5,0 %** |
+| Aplicación | **3,5 %** | 5,1 % |
+| Electrona | **3,4 %** | 7,4 % |
+| Nave industrial | 19,8 % | 19,2 % |
+
+: Error absoluto medio de la programación ganada en los cinco ejemplos. {#tbl-proyectar-errores}
+
+No hay un ganador. Y cinco ejemplos inventados no demuestran nada. ¿Qué dicen los estudios?
+
+- **Método.** @vanhoucke2009 simularon 4.100 redes y la programación ganada superó a los métodos basados en el SPI en proyectos adelantados y retrasados. Los tres métodos fallan más cuanto más ramas paralelas tiene la red.
+- **Factor.** @barrientos2021 compararon 27 métodos sobre otras 4.100 redes simuladas, y destacan uno que supone que lo que falta va según el plan, con una variante de la programación ganada. También avisan de que casi todos fallan mucho hasta la mitad del proyecto. Simular no es ejecutar: en una simulación, las causas de los retrasos suelen ser independientes entre actividades, y en un proyecto real pueden ser las mismas.
+- **Proyectos reales.** @batselier2015 evaluaron los métodos con 51 proyectos, la mayoría de construcción, y concluyeron que pueden dar previsiones muy precisas. Para el plazo, el mejor fue la programación ganada suponiendo que lo que falta va según el plan, no el que proyecta con el SPI(t). Una explicación posible, según los autores, es que quien dirige reacciona a los retrasos. Para el coste, la diferencia entre proyectar según el plan o con el CPI fue mínima. Las previsiones de plazo mejoran cuanto más en fila van las actividades.
+
+**El mito del 20 %.** Se repite que el CPI apenas cambia después del primer 20 % del proyecto y que, por tanto, BAC / CPI es fiable desde muy pronto. La idea procede de contratos de defensa de Estados Unidos. @christensen1992 la comprobaron con 26 series de datos de siete programas de aviones. Allí se cumplía, pero depende de qué se llame estable: desde el 20 %, el CPI de todos se movió dentro de una franja de menos de 0,20 puntos de ancho. En cambio, solo en el 84 % se quedó a menos de un 10 % del valor que tenía al 20 %. Con ese criterio, todos cumplían a partir de la mitad. Los propios autores avisan de que no se puede generalizar. @henderson2008 lo probaron con otros proyectos: solo 3 de 26 tenían al 20 % un CPI que se mantuviera a menos de 0,10 del valor final. @dekoning2016, con 9 proyectos de una ingeniería, encontraron que se estabilizaba de media al 38 %. La conclusión práctica es mirar la historia del CPI **de tu proyecto** antes de proyectarlo.
+
+::: {.callout-tip .ejemplo #ejemplo-proyectar-evidencia title="Ejemplo reproducible · El sentido del error"}
+**Datos.** La reforma, suponiendo que lo que falta va según el plan, con el error con signo.
+
+**Predice.** ¿El error será positivo (promete acabar después) o negativo (promete acabar antes)?
+
+[Abrir: el error con signo de la reforma](https://josemagalan.github.io/project-control-lab/#v=forecast&lang=es&ex=late&at=5&f=plan&me=es&err=sgn){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Negativo en todas las fases: de media, −10,8 % con la programación ganada. Es una previsión optimista de principio a fin. Para quien ha comprometido una fecha, prometer de menos no es lo mismo que prometer de más, aunque el error tenga el mismo tamaño.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-proyectar-evidencia title="Ejercicio · ¿Es estable?"}
+Los CPI de un proyecto al 10, 20, 30, 40 y 50 % de avance son 1,10, 1,02, 0,95, 0,91 y 0,87. ¿Usarías BAC / CPI con el último valor?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Con cuidado. El CPI baja en cada medición, así que suponer que se quedará en 0,87 es más bien optimista. BAC / 0,87 sirve como límite inferior razonable del coste. Lo importante es averiguar por qué empeora.
+</details>
+::::
+
+## Resumen {.unnumbered #resumen}
+
+- El coste final es lo gastado más una suposición sobre lo que falta. Con la duración ocurre lo mismo.
+- El factor representa la causa: 1 si ya pasó, el índice actual si sigue.
+- Elegir el factor suele importar más que elegir el método.
+- Una previsión útil es un intervalo con sus condiciones y con la fecha en que se sabrá más.
+- La programación ganada prevé mejor que el SPI en las simulaciones publicadas. Todos los métodos fallan más en redes muy paralelas.
+- La estabilidad del CPI a partir del 20 % no es una regla general.
+
+**Puedes seguir cuando** sepas dar dos previsiones para el mismo proyecto y explicar qué tendría que ser cierto para que se cumpliera cada una.
+
+Para seguir el recorrido básico, continúa en el capítulo [](#sec-localizar){.capitulo}. Las fórmulas de este han tratado el proyecto como un bloque, y eso esconde cosas.
+
+## Ampliaciones [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas} {#sec-proyectar-ampliaciones}
+
+**La comparación clásica.** @vandevoorde2006 compararon los métodos de previsión de la duración basados en el valor planificado, la duración ganada de Jacob y la programación ganada. De ahí viene la forma de ordenarlos que usa el portal.
+
+**Previsiones con probabilidad.** Si cada actividad tiene una distribución de duraciones y costes, se puede simular lo que falta y obtener la probabilidad de cumplir cada fecha. El portal del libro [*Proyectos a la vista*](https://josemagalan.github.io/project-network-lab-book/) permite simular el plan. En el capítulo [](#sec-localizar){.capitulo} se usa la misma idea para saber si una desviación es normal, y el capítulo [](#sec-incertidumbre){.capitulo} la desarrolla.
+
+::: {.callout-note .mas-portal title="Más en el portal"}
+- El módulo **Comparativa** muestra las previsiones de todos los métodos semana a semana, con el cálculo de cada una.
+:::
+
+## Referencias del capítulo {.unnumbered #referencias}
+
+::: {.referencias-capitulo #refs}
+:::

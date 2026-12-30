@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="360" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<line x1="80.0" y1="271.1" x2="590.0" y2="271.1" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="275.1" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">9</text>
+<line x1="80.0" y1="213.3" x2="590.0" y2="213.3" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="217.3" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">10</text>
+<line x1="80.0" y1="155.6" x2="590.0" y2="155.6" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="159.6" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">11</text>
+<line x1="80.0" y1="97.8" x2="590.0" y2="97.8" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="101.8" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">12</text>
+<line x1="80.0" y1="40.0" x2="590.0" y2="40.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="44.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">13</text>
+<text x="80.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">1</text>
+<text x="131.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">2</text>
+<text x="182.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">3</text>
+<text x="233.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">4</text>
+<text x="284.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">5</text>
+<text x="335.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">6</text>
+<text x="386.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">7</text>
+<text x="437.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">8</text>
+<text x="488.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">9</text>
+<text x="539.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">10</text>
+<text x="590.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">11</text>
+<line x1="80.0" y1="300.0" x2="590.0" y2="300.0" stroke="#5c5c63" stroke-width="1" />
+<text x="335.0" y="338.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Semana en la que se hace la previsión</text>
+<text x="34.0" y="26.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">Duración prevista, en semanas</text>
+<polygon points="80.0,97.8 131.0,97.8 182.0,97.8 233.0,97.8 284.0,130.1 335.0,150.0 386.0,117.0 437.0,120.1 488.0,122.5 539.0,141.1 590.0,155.6 590.0,155.6 539.0,155.6 488.0,155.6 437.0,167.1 386.0,178.7 335.0,205.6 284.0,209.5 233.0,213.3 182.0,227.8 131.0,242.2 80.0,256.7" fill="#e7f0fa"/>
+<polyline points="80.0,97.8 131.0,97.8 182.0,97.8 233.0,97.8 284.0,130.1 335.0,150.0 386.0,117.0 437.0,120.1 488.0,122.5 539.0,141.1 590.0,155.6" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round" />
+<polyline points="80.0,256.7 131.0,242.2 182.0,227.8 233.0,213.3 284.0,209.5 335.0,205.6 386.0,178.7 437.0,167.1 488.0,155.6 539.0,155.6 590.0,155.6" fill="none" stroke="#1f8a5b" stroke-width="2.5" stroke-linejoin="round" />
+<line x1="80.0" y1="155.6" x2="590.0" y2="155.6" stroke="#e34948" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="600.0" y="160.6" font-size="14" fill="#e34948" text-anchor="start" font-weight="600">Duró 11 semanas</text>
+<text x="284.0" y="83.8" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">Si se mantiene el ritmo actual</text>
+<text x="294.2" y="239.3" font-size="14" fill="#1f8a5b" text-anchor="start" font-weight="600">Si lo que falta va según el plan</text>
+</svg>

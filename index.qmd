@@ -1,0 +1,31 @@
+# Cómo leer este libro {.unnumbered}
+
+**Borrador completo del 30 de diciembre de 2026.** El título es provisional. Los proyectos, los nombres y los datos de los ejemplos son inventados.
+
+Este libro enseña a controlar un proyecto en marcha: a saber cómo va, cuánto costará, cuándo terminará y qué se puede hacer. Continúa donde termina [*Proyectos a la vista*](https://josemagalan.github.io/project-network-lab-book/), pero puede leerse sin haber leído aquel. Está pensado para estudiantes de grado.
+
+**Empieza por el [capítulo «¿Cómo va el proyecto?»](01-como-va.qmd).** Las actividades se hacen con papel, calculadora y el portal de control integrado de proyectos, que se abre en el navegador sin instalar nada.
+
+- Los **ejemplos reproducibles** abren el portal en un estado fijado. Intenta responder antes de abrirlos.
+- Las cajas **En el portal** proponen explorar por tu cuenta.
+- Los **ejercicios** se resuelven a mano y llevan la solución plegada.
+
+Las secciones están marcadas como Básico, Avanzado o Para saber más. El recorrido básico se puede leer seguido.
+
+## Qué hay en cada capítulo {.unnumbered}
+
+| Capítulo | Pregunta |
+|:---|---|
+| [](#sec-como){.capitulo}. ¿Cómo va el proyecto? | ¿Por qué no basta con comparar el gasto con el plan? |
+| [](#sec-plan){.capitulo}. Un solo plan | ¿Con qué se compara? |
+| [](#sec-medir){.capitulo}. Medir lo hecho | ¿Cuánto trabajo está hecho de verdad? |
+| [](#sec-valor){.capitulo}. Valor ganado | ¿Cuánto nos apartamos del plan? |
+| [](#sec-tiempo){.capitulo}. El plazo, en tiempo | ¿Cuántas semanas de retraso son? |
+| [](#sec-proyectar){.capitulo}. Proyectar | ¿Cuánto costará y cuándo acabará? |
+| [](#sec-localizar){.capitulo}. Lo que los índices no ven | ¿Dónde está el problema? |
+| [](#sec-decidir){.capitulo}. Decidir y cambiar | ¿Qué hacemos? |
+| [](#sec-electrona){.capitulo}. Un caso completo | ¿Cómo se junta todo? |
+| [](#sec-situaciones){.capitulo}. Interpretar situaciones | ¿Qué hay detrás de estos números? |
+| [](#sec-incertidumbre){.capitulo}. Control con incertidumbre (avanzado) | ¿Es normal esta desviación? |
+
+Con poco tiempo, lee los capítulos 1, 4, 6 y 7, y resuelve algunas situaciones del 10. Al final hay una página de fórmulas, la lista de actividades y una propuesta para clase.

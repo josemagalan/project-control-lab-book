@@ -1,0 +1,122 @@
+# Índice general {.unnumbered #sec-indice}
+
+<!-- Archivo generado por filtros/indices.py en cada «quarto render» (pre-render). No lo edites a mano: los cambios se perderían. Para cambiar el contenido, cambia los capítulos; para cambiar el formato, cambia el script. -->
+
+El libro tiene 11 capítulos y 65 secciones. En la primera parte, 42 son de nivel [[Básico]{.largo}[B]{.corto}]{.nivel .basico}, 14 de nivel [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} y 9 de nivel [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas}. El **recorrido básico** son las secciones azules: se leen seguidas, capítulo a capítulo, sin las demás. Las avanzadas amplían el recorrido básico y suelen apoyarse en él; «Para saber más» cierra cada capítulo con lecturas y temas que el libro no desarrolla.
+
+Las actividades —50 ejemplos reproducibles, 11 cajas «En el portal» y 64 ejercicios— están listadas en el [índice de actividades](actividades.qmd), por capítulo y por módulo del portal.
+
+## El libro de un vistazo {.unnumbered #vistazo}
+
+| Capítulo | B | A | + | Ejemplos | En el portal | Ejercicios |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| [1. ¿Cómo va el proyecto?](01-como-va.qmd) | 5 | 0 | 1 | 3 | 1 | 4 |
+| [2. Un solo plan](02-un-solo-plan.qmd) | 4 | 1 | 1 | 5 | 1 | 5 |
+| [3. Medir lo hecho](03-medir.qmd) | 4 | 1 | 1 | 5 | 1 | 5 |
+| [4. Valor ganado](04-valor-ganado.qmd) | 5 | 1 | 1 | 6 | 2 | 6 |
+| [5. El plazo, en tiempo](05-tiempo.qmd) | 5 | 1 | 1 | 6 | 1 | 6 |
+| [6. Proyectar](06-proyectar.qmd) | 3 | 1 | 1 | 4 | 1 | 4 |
+| [7. Lo que los índices no ven](07-localizar.qmd) | 3 | 2 | 1 | 5 | 1 | 5 |
+| [8. Decidir y cambiar](08-decidir.qmd) | 3 | 1 | 1 | 4 | 1 | 4 |
+| [9. Un caso completo: Electrona](09-electrona.qmd) | 5 | 0 | 0 | 5 | 0 | 5 |
+| [10. Interpretar situaciones](10-situaciones.qmd) | 5 | 0 | 0 | 2 | 1 | 14 |
+| [11. Control con incertidumbre](11-incertidumbre.qmd) | 0 | 6 | 1 | 5 | 1 | 6 |
+| **Total** | **42** | **14** | **9** | **50** | **11** | **64** |
+
+## 1. ¿Cómo va el proyecto? {.unnumbered #cap-1}
+
+- [1.1 Un informe tranquilizador](01-como-va.qmd#sec-como-informe) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [1.2 El dato que falta](01-como-va.qmd#sec-como-dato) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [1.3 Un proyecto no es una fábrica](01-como-va.qmd#sec-como-fabrica) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [1.4 Por qué tiene que ser integrado](01-como-va.qmd#sec-como-integrado) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [1.5 El ciclo de control](01-como-va.qmd#sec-como-ciclo) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [1.6 Ampliaciones](01-como-va.qmd#sec-como-ampliaciones) [[+]{.corto}]{.nivel .saber-mas .solo-corto}
+
+## 2. Un solo plan {.unnumbered #cap-2}
+
+- [2.1 ¿Con qué comparamos?](02-un-solo-plan.qmd#sec-plan-referencia) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [2.2 Descomponer el trabajo](02-un-solo-plan.qmd#sec-plan-edt) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [2.3 La curva S](02-un-solo-plan.qmd#sec-plan-curva) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [2.4 Las reservas](02-un-solo-plan.qmd#sec-plan-reservas) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [2.5 ¿Está listo el plan?](02-un-solo-plan.qmd#sec-plan-listo) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [2.6 Ampliaciones](02-un-solo-plan.qmd#sec-plan-ampliaciones) [[+]{.corto}]{.nivel .saber-mas .solo-corto}
+
+## 3. Medir lo hecho {.unnumbered #cap-3}
+
+- [3.1 El 90 % que no termina nunca](03-medir.qmd#sec-medir-problema) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [3.2 Cinco reglas para el mismo trabajo](03-medir.qmd#sec-medir-reglas) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [3.3 El gasto también se mide](03-medir.qmd#sec-medir-gasto) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [3.4 El trabajo que siempre va al día](03-medir.qmd#sec-medir-continuo) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [3.5 La regla también es un incentivo](03-medir.qmd#sec-medir-incentivos) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [3.6 Ampliaciones](03-medir.qmd#sec-medir-ampliaciones) [[+]{.corto}]{.nivel .saber-mas .solo-corto}
+
+## 4. Valor ganado {.unnumbered #cap-4}
+
+- [4.1 Tres cantidades y dos restas](04-valor-ganado.qmd#sec-valor-variaciones) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [4.2 Índices](04-valor-ganado.qmd#sec-valor-indices) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [4.3 ¿Se puede salvar el presupuesto?](04-valor-ganado.qmd#sec-valor-tcpi) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [4.4 El defecto del SPI](04-valor-ganado.qmd#sec-valor-defecto) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [4.5 De los partes y las facturas a los índices](04-valor-ganado.qmd#sec-valor-datos) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [4.6 Contar lo que dicen los números](04-valor-ganado.qmd#sec-valor-informe) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [4.7 Ampliaciones](04-valor-ganado.qmd#sec-valor-ampliaciones) [[+]{.corto}]{.nivel .saber-mas .solo-corto}
+
+## 5. El plazo, en tiempo {.unnumbered #cap-5}
+
+- [5.1 Una pregunta mejor](05-tiempo.qmd#sec-tiempo-es) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [5.2 Lo que arregla](05-tiempo.qmd#sec-tiempo-arregla) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [5.3 Lo que no arregla](05-tiempo.qmd#sec-tiempo-coste) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [5.4 Duración ganada](05-tiempo.qmd#sec-tiempo-edm) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [5.5 Los mismos datos, en semanas](05-tiempo.qmd#sec-tiempo-datos) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [5.6 ¿Cuál miro?](05-tiempo.qmd#sec-tiempo-eleccion) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [5.7 Ampliaciones](05-tiempo.qmd#sec-tiempo-ampliaciones) [[+]{.corto}]{.nivel .saber-mas .solo-corto}
+
+## 6. Proyectar {.unnumbered #cap-6}
+
+- [6.1 Toda previsión supone algo](06-proyectar.qmd#sec-proyectar-coste) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [6.2 ¿Cuándo acabará?](06-proyectar.qmd#sec-proyectar-plazo) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [6.3 Un abanico, no un número](06-proyectar.qmd#sec-proyectar-abanico) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [6.4 ¿Cuánto fiarse?](06-proyectar.qmd#sec-proyectar-evidencia) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [6.5 Ampliaciones](06-proyectar.qmd#sec-proyectar-ampliaciones) [[+]{.corto}]{.nivel .saber-mas .solo-corto}
+
+## 7. Lo que los índices no ven {.unnumbered #cap-7}
+
+- [7.1 El índice bueno y el proyecto tarde](07-localizar.qmd#sec-localizar-ceguera) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [7.2 Volver a calcular la red](07-localizar.qmd#sec-localizar-red) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [7.3 Vigilar el colchón](07-localizar.qmd#sec-localizar-colchon) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [7.4 ¿Se trabaja en el orden previsto?](07-localizar.qmd#sec-localizar-p) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [7.5 ¿Normal o alarma?](07-localizar.qmd#sec-localizar-limites) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [7.6 Ampliaciones](07-localizar.qmd#sec-localizar-ampliaciones) [[+]{.corto}]{.nivel .saber-mas .solo-corto}
+
+## 8. Decidir y cambiar {.unnumbered #cap-8}
+
+- [8.1 De la señal a la acción](08-decidir.qmd#sec-decidir-senal) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [8.2 Dónde acortar](08-decidir.qmd#sec-decidir-acortar) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [8.3 El cliente pide algo más](08-decidir.qmd#sec-decidir-cambio) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [8.4 ¿Cuándo rehacer la línea base?](08-decidir.qmd#sec-decidir-rehacer) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [8.5 Ampliaciones](08-decidir.qmd#sec-decidir-ampliaciones) [[+]{.corto}]{.nivel .saber-mas .solo-corto}
+
+## 9. Un caso completo: Electrona {.unnumbered #cap-9}
+
+- [9.1 El encargo](09-electrona.qmd#sec-electrona-plan) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [9.2 Día 5: tarde, y parece que sin sobrecoste](09-electrona.qmd#sec-electrona-dia5) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [9.3 Día 10: una petición](09-electrona.qmd#sec-electrona-dia10) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [9.4 Día 14: la recta final](09-electrona.qmd#sec-electrona-dia14) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [9.5 El informe](09-electrona.qmd#sec-electrona-informe) [[B]{.corto}]{.nivel .basico .solo-corto}
+
+## 10. Interpretar situaciones {.unnumbered #cap-10}
+
+- [10.1 Cinco preguntas en orden](10-situaciones.qmd#sec-situaciones-orden) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [10.2 Un mapa de combinaciones](10-situaciones.qmd#sec-situaciones-mapa) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [10.3 ¿Falla el proyecto o falla el dato?](10-situaciones.qmd#sec-situaciones-dato) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [10.4 Cuando los índices no se ponen de acuerdo](10-situaciones.qmd#sec-situaciones-discrepan) [[B]{.corto}]{.nivel .basico .solo-corto}
+- [10.5 Del índice a la previsión y a la decisión](10-situaciones.qmd#sec-situaciones-decision) [[B]{.corto}]{.nivel .basico .solo-corto}
+
+## 11. Control con incertidumbre {.unnumbered #cap-11}
+
+- [11.1 El plan era optimista](11-incertidumbre.qmd#sec-incertidumbre-plan) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [11.2 ¿Nos hemos desviado más de lo esperable?](11-incertidumbre.qmd#sec-incertidumbre-banda) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [11.3 Dos valores normales, un conjunto anómalo](11-incertidumbre.qmd#sec-incertidumbre-anomalia) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [11.4 ¿Qué probabilidad hay de cumplir?](11-incertidumbre.qmd#sec-incertidumbre-probabilidad) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [11.5 ¿Qué actividad lo explica?](11-incertidumbre.qmd#sec-incertidumbre-causas) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [11.6 Qué hace falta y qué puede fallar](11-incertidumbre.qmd#sec-incertidumbre-limites) [[A]{.corto}]{.nivel .avanzado .solo-corto}
+- [11.7 Ampliaciones](11-incertidumbre.qmd#sec-incertidumbre-ampliaciones) [[+]{.corto}]{.nivel .saber-mas .solo-corto}

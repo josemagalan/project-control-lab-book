@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="380" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<line x1="80.0" y1="320.0" x2="720.0" y2="320.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="324.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0</text>
+<line x1="80.0" y1="250.0" x2="720.0" y2="250.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="254.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">7.000</text>
+<line x1="80.0" y1="180.0" x2="720.0" y2="180.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="184.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">14.000</text>
+<line x1="80.0" y1="110.0" x2="720.0" y2="110.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="114.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">21.000</text>
+<line x1="80.0" y1="40.0" x2="720.0" y2="40.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="44.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">28.000</text>
+<text x="80.0" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">0</text>
+<text x="151.1" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">1</text>
+<text x="222.2" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">2</text>
+<text x="293.3" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">3</text>
+<text x="364.4" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">4</text>
+<text x="435.6" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">5</text>
+<text x="506.7" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">6</text>
+<text x="577.8" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">7</text>
+<text x="648.9" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">8</text>
+<text x="720.0" y="338.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">9</text>
+<line x1="80.0" y1="320.0" x2="720.0" y2="320.0" stroke="#5c5c63" stroke-width="1" />
+<text x="400.0" y="358.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Semana</text>
+<text x="34.0" y="26.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">Euros acumulados</text>
+<line x1="364.4" y1="320.0" x2="364.4" y2="40.0" stroke="#e6e4de" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polyline points="80.0,320.0 151.1,280.0 222.2,240.0 293.3,200.0 364.4,155.0 435.6,110.0 506.7,95.0 577.8,80.0 648.9,60.0 720.0,40.0" fill="none" stroke="#8a8984" stroke-width="2.5" stroke-linejoin="round" />
+<polyline points="80.0,320.0 151.1,282.5 222.2,245.0 293.3,207.5 364.4,170.0" fill="none" stroke="#e34948" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="364.4" cy="170.0" r="5" fill="#e34948"/>
+<polyline points="80.0,320.0 151.1,290.0 222.2,260.0 293.3,230.0 364.4,200.0" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="364.4" cy="200.0" r="5" fill="#2a78d6"/>
+<circle cx="364.4" cy="155.0" r="5" fill="#8a8984"/>
+<line x1="378.4" y1="200.0" x2="378.4" y2="170.0" stroke="#5c5c63" stroke-width="1.5" marker-start="url(#f)" marker-end="url(#f)"/>
+<text x="388.4" y="190.0" font-size="13" fill="#e34948" text-anchor="start" font-weight="600">CV = −3.000 €</text>
+<line x1="350.4" y1="200.0" x2="350.4" y2="155.0" stroke="#5c5c63" stroke-width="1.5" marker-start="url(#f)" marker-end="url(#f)"/>
+<text x="340.4" y="146.0" font-size="13" fill="#2a78d6" text-anchor="end" font-weight="600">SV = −4.500 €</text>
+<line x1="346.4" y1="155.0" x2="364.4" y2="155.0" stroke="#5c5c63" stroke-width="1" />
+<line x1="346.4" y1="200.0" x2="382.4" y2="200.0" stroke="#5c5c63" stroke-width="1" />
+<line x1="364.4" y1="170.0" x2="382.4" y2="170.0" stroke="#5c5c63" stroke-width="1" />
+<text x="549.3" y="72.0" font-size="14" fill="#5c5c63" text-anchor="end" font-weight="600">Valor planificado (PV)</text>
+<text x="388.4" y="222.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">Valor ganado (EV): 12.000 €</text>
+<line x1="386.4" y1="219.0" x2="369.4" y2="204.0" stroke="#2a78d6" stroke-width="1" />
+<text x="514.4" y="190.0" font-size="14" fill="#e34948" text-anchor="start" font-weight="600">Coste real (AC): 15.000 €</text>
+</svg>

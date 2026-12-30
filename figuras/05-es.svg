@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="390" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<line x1="80.0" y1="330.0" x2="720.0" y2="330.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="334.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0</text>
+<line x1="80.0" y1="288.6" x2="720.0" y2="288.6" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="292.6" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">3.000</text>
+<line x1="80.0" y1="247.1" x2="720.0" y2="247.1" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="251.1" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">6.000</text>
+<line x1="80.0" y1="205.7" x2="720.0" y2="205.7" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="209.7" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">9.000</text>
+<line x1="80.0" y1="164.3" x2="720.0" y2="164.3" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="168.3" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">12.000</text>
+<line x1="80.0" y1="122.9" x2="720.0" y2="122.9" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="126.9" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">15.000</text>
+<line x1="80.0" y1="81.4" x2="720.0" y2="81.4" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="85.4" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">18.000</text>
+<line x1="80.0" y1="40.0" x2="720.0" y2="40.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="44.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">21.000</text>
+<text x="80.0" y="348.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">0</text>
+<text x="186.7" y="348.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">1</text>
+<text x="293.3" y="348.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">2</text>
+<text x="400.0" y="348.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">3</text>
+<text x="506.7" y="348.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">4</text>
+<text x="613.3" y="348.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">5</text>
+<text x="720.0" y="348.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">6</text>
+<line x1="80.0" y1="330.0" x2="720.0" y2="330.0" stroke="#5c5c63" stroke-width="1" />
+<text x="400.0" y="368.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Semana</text>
+<text x="34.0" y="26.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">Euros acumulados</text>
+<polyline points="80.0,330.0 186.7,274.8 293.3,219.5 400.0,164.3 506.7,102.1 613.3,40.0 720.0,19.3" fill="none" stroke="#8a8984" stroke-width="2.5" stroke-linejoin="round" />
+<polyline points="80.0,330.0 186.7,288.6 293.3,247.1 400.0,205.7 506.7,164.3" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round" />
+<line x1="499.7" y1="164.3" x2="406.0" y2="164.3" stroke="#2a78d6" stroke-width="2" marker-end="url(#fa)"/>
+<line x1="400.0" y1="164.3" x2="400.0" y2="328.0" stroke="#2a78d6" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#fa)"/>
+<line x1="506.7" y1="164.3" x2="506.7" y2="330.0" stroke="#5c5c63" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="506.7" cy="164.3" r="6" fill="#2a78d6"/>
+<text x="518.7" y="169.3" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">Hoy: EV = 12.000 €</text>
+<text x="565.3" y="53.8" font-size="14" fill="#5c5c63" text-anchor="end" font-weight="600">Plan (PV)</text>
+<line x1="404.0" y1="306.5" x2="502.7" y2="306.5" stroke="#e34948" stroke-width="2" marker-start="url(#fr)" marker-end="url(#fr)"/>
+<text x="453.3" y="297.5" font-size="13" fill="#e34948" text-anchor="middle" font-weight="600">SV(t) = −1</text>
+<text x="392.0" y="283.0" font-size="14" fill="#2a78d6" text-anchor="end" font-weight="700">ES = 3</text>
+<text x="514.7" y="313.4" font-size="14" fill="#5c5c63" text-anchor="start" font-weight="700">AT = 4</text>
+</svg>

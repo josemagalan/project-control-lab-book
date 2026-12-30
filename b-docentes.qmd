@@ -1,0 +1,70 @@
+# Para docentes {#sec-docentes}
+
+El recorrido básico está pensado para unas ocho sesiones de una hora. Es una propuesta sin probar en clase.
+
+| Sesión | Capítulo | En clase | Trabajo previo o posterior |
+|:-:|---|---|---|
+| 1 | [](#sec-como){.capitulo} | Las tres obras: votar antes de calcular | Diagnósticos del portal |
+| 2 | [](#sec-plan){.capitulo} | Construir una línea base en parejas | Leer las secciones básicas |
+| 3 | [](#sec-medir){.capitulo} | Cada grupo mide el mismo proyecto con otra regla | Ejercicio del optimismo |
+| 4 | [](#sec-valor){.capitulo} | De la tabla a los índices y a la gráfica | Práctica guiada |
+| 5 | [](#sec-tiempo){.capitulo} | ES a mano; la nave industrial como sorpresa | Práctica de ES y EDM |
+| 6 | [](#sec-proyectar){.capitulo} | Tres equipos defienden tres previsiones | Error con signo en el portal |
+| 7 | [](#sec-localizar){.capitulo} y [](#sec-decidir){.capitulo} | El retraso oculto y el laboratorio de decisiones | Un cambio de alcance |
+| 8 | [](#sec-electrona){.capitulo} | El caso, con reparto de papeles | Informe de una página |
+
+: Una distribución posible. {#tbl-docentes-sesiones}
+
+**Calcular desde los datos primarios.** El módulo [De los datos a los índices](https://josemagalan.github.io/project-control-lab/#v=data&lang=es&ex=fence){target="_blank"} sirve para la sesión 4: el cercado en clase y los otros dos proyectos como trabajo. El enlace con `sol=1` muestra la solución.
+
+**Interpretar.** Las situaciones del capítulo [](#sec-situaciones){.capitulo} son independientes. Dos o tres bastan para abrir una sesión: cada grupo propone una explicación y el dato que pediría para comprobarla.
+
+**Nivel avanzado.** El capítulo [](#sec-incertidumbre){.capitulo} queda fuera de las ocho sesiones. Encaja en un curso de máster o en un trabajo. Tiene su propio módulo, [Control con incertidumbre](https://josemagalan.github.io/project-control-lab/#v=risk&lang=es&ex=nave&at=4){target="_blank"}, separado del recorrido básico.
+
+**Con menos tiempo.** En cuatro sesiones caben los capítulos [](#sec-como){.capitulo}, [](#sec-valor){.capitulo}, [](#sec-proyectar){.capitulo} y [](#sec-localizar){.capitulo}, con las secciones básicas. El caso queda como trabajo.
+
+**Tres ideas que suelen resistirse.** Son una hipótesis nuestra, no un dato medido.
+
+- Comparar el gasto con el plan y llamarlo sobrecoste. La sesión 1 va contra ella.
+- Creer que SPI = 1 significa «a tiempo». Funciona bien enseñar el final de la reforma antes de explicar ES.
+- Tomar una previsión por un resultado. Pide siempre qué tendría que ser cierto para que se cumpliera.
+
+**Enlaces.** Cada enlace al portal fija el proyecto, la fecha y las opciones. Se pueden copiar en un campus virtual o en una hoja de ejercicios. El portal también genera casos y prácticas con corrección, y no guarda datos de quien lo usa.
+
+**El informe para el comité.** El último ejercicio del capítulo [](#sec-situaciones){.capitulo} ocupa unos quince minutos en clase. Es una adaptación de la actividad que propone Dan McCreary con su [visualización del valor ganado](https://dmccreary.github.io/information-systems/sims/evm-variance-visualization/){target="_blank"}, en inglés, que muestra tres proyectos mes a mes.
+
+**Las reuniones de hito.** Una idea de DELIVER! [@wangenheim2012] que se puede llevar al portal sin tablero ni dados. Por parejas, se abre la reforma en la [semana 3](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=3){target="_blank"}. Cada pareja escribe cuándo acabará y cuánto costará, y solo entonces pasa a la [semana 6](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=6){target="_blank"}, a la [9](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=9){target="_blank"} y a la [12](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=12){target="_blank"}. Al final se compara con lo que ocurrió: 13 semanas y 32.552 €.
+
+| Semana | Final si el resto va según el plan | Final si sigue al ritmo actual | Coste según el plan | Coste con el CPI |
+|:---|--:|--:|--:|--:|
+| 3 | 11,0 | 15,0 | 30.401 € | 33.008 € |
+| 6 | 11,5 | 13,2 | 31.197 € | 32.784 € |
+| 9 | 12,0 | 12,9 | 32.053 € | 32.933 € |
+| 12 | 13,0 | 13,3 | 32.552 € | 32.945 € |
+
+: Previsiones de la reforma en cada reunión. {#tbl-docentes-hitos}
+
+Para cerrar: ¿qué previsión se acercó antes? ¿Qué se sabía en la semana 3 y qué se suponía? ¿Cuándo habría servido actuar?
+
+**El reparto de papeles del capítulo [](#sec-electrona){.capitulo}.** Dirección, control, taller y cliente. Se reparte la situación del día 10 y cada papel recibe solo su parte: el cliente no conoce el colchón, el taller no conoce la petición. Hay que llegar a un acuerdo en quince minutos y escribir el informe.
+
+## Otros recursos para enseñar control {.unnumbered #otros-recursos}
+
+Es el resultado de una búsqueda rápida, no una revisión. No hemos probado ninguno en clase. De @jaaska2023 y @castanon2023 solo hemos leído el resumen o la ficha.
+
+- **DELIVER!** Un juego de mesa de unos 90 minutos para carreras de informática. Las parejas contratan un equipo, avanzan con dados y sufren riesgos. En cada hito calculan SPI, CPI y EAC y deciden si cambian de equipo. Los autores ofrecen el material en inglés y portugués con licencia Creative Commons [@wangenheim2012]. Lo valoraron 28 estudiantes, casi siempre bien, pero no se midió cuánto aprendieron. Una de sus notas más bajas fue para la idea de que ganar depende del esfuerzo: los dados pesan.
+- **Project Scheduling Game.** Un juego por ordenador en el que se ajustan plazos y costes mientras aparecen imprevistos. @vanhouckewauters2015 cuentan su experiencia de cinco años con él.
+- **Un juego con ensayos de reflexión.** @jaaska2023 lo usaron con 39 estudiantes universitarios. Consideran que ayuda a afrontar imprevistos y a replanificar. No hubo grupo de comparación.
+- **Un simulador didáctico del valor ganado** para enseñar gestión en ingeniería [@castanon2023].
+- **MCSimulRisk.** Simulación de Monte Carlo en MATLAB, con los datos del proyecto en una hoja de Excel [@acebes2024]. Calcula SCoI, CCoI y las tríadas, así que permite repetir con otros proyectos lo que se ve en el capítulo [](#sec-incertidumbre){.capitulo}.
+
+De la experiencia de @vanhouckewauters2015 salen tres sugerencias. Los propios autores avisan de que no controlaron bien las condiciones, así que son pistas y no reglas:
+
+- **Un caso que lo integre todo** gustó algo más que los ejercicios sueltos, aunque quienes no tenían experiencia no sacaron mejor nota.
+- **Tabla y gráfica, las dos.** Los estudiantes de ingeniería decidieron mejor con tablas y los de escuelas de negocios, con gráficas.
+- **Anunciar que habrá imprevistos.** Quienes lo esperaban exploraron más opciones y obtuvieron mejores resultados.
+
+## Referencias {.unnumbered #referencias}
+
+::: {.referencias-capitulo #refs}
+:::

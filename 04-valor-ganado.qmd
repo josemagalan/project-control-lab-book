@@ -1,0 +1,371 @@
+# Valor ganado {#sec-valor}
+
+**Portal:** módulo [Valor ganado](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=nave&at=4){target="_blank"}
+
+::: {.callout-warning .objetivos title="Objetivos del capítulo"}
+Al terminar el recorrido básico de este capítulo podrás:
+
+- calcular las variaciones (CV, SV) y los índices (CPI, SPI) de un proyecto en su fecha de control;
+- llegar a esos índices desde el plan, los partes de avance y las facturas;
+- leer la gráfica de las tres curvas y el cuadrante de los índices;
+- usar el TCPI para saber si un objetivo de coste sigue siendo realista;
+- explicar por qué el SPI deja de servir al final de un proyecto retrasado;
+- redactar un diagnóstico de tres frases a partir de los números.
+:::
+
+## Tres cantidades y dos restas [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-valor-variaciones}
+
+Ya tenemos todo lo que necesita el **método del valor ganado** (*earned value management*, EVM). Al final de la semana 4, la obra 3 del capítulo [](#sec-como){.capitulo} está así. A partir de aquí la llamaremos «la nave».
+
+| Cantidad | Pregunta | De dónde sale | La nave, semana 4 |
+|:---|---|---|--:|
+| **PV**, valor planificado | ¿Cuánto trabajo debía estar hecho? | Línea base | 16.500 € |
+| **EV**, valor ganado | ¿Cuánto trabajo está hecho? | Avance · presupuesto | 12.000 € |
+| **AC**, coste real | ¿Cuánto ha costado? | Contabilidad | 15.000 € |
+
+: Las tres cantidades del valor ganado. {#tbl-valor-cantidades}
+
+Las dos restas del capítulo [](#sec-como){.capitulo} se llaman **variaciones**. En las dos, el valor ganado va delante, de modo que **negativo siempre es malo**:
+
+$$
+CV = EV - AC = 12.000 - 15.000 = -3.000 \text{ €}
+$$
+
+$$
+SV = EV - PV = 12.000 - 16.500 = -4.500 \text{ €}
+$$
+
+La **variación del coste** (CV) dice que el trabajo hecho ha costado 3.000 € más de lo presupuestado. La **variación del cronograma** (SV) dice que falta por hacer trabajo presupuestado en 4.500 €. Fíjate en la unidad de la segunda: son euros, no semanas. Es la primera rareza del método, y volveremos sobre ella.
+
+La figura -@fig-valor-curvas muestra las tres curvas. Para leerla, sitúate en la fecha de control y mira en vertical. La distancia entre EV y AC es CV. La distancia entre EV y PV es SV. Que AC quede por debajo de PV no dice nada por sí solo.
+
+![Las curvas de la nave hasta la semana 4. Las dos llaves parten de la curva del valor ganado. Figura propia, generada con `figuras/04-figuras.py`.](figuras/04-curvas.svg){#fig-valor-curvas fig-alt="Curva del valor planificado hasta 28.000 euros en la semana 9. Hasta la semana 4 se dibujan el valor ganado, que llega a 12.000 euros, y el coste real, que llega a 15.000. Una llave entre el valor ganado y el planificado marca SV, menos 4.500 euros; otra entre el ganado y el coste real marca CV, menos 3.000."}
+
+::: {.callout-tip .ejemplo #ejemplo-valor-variaciones title="Ejemplo reproducible · La nave en la semana 6"}
+**Datos.** Dos semanas después, la fabricación ha terminado y la estructura lleva el 40 %. PV = 22.500 €, AC = 24.240 €.
+
+**Predice.** Calcula EV, CV y SV. ¿Ha mejorado el plazo?
+
+[Abrir: la nave, semana 6](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=nave&at=6){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+EV = 3.000 + 15.000 + 6.000 · 40 % = 20.400 €. CV = −3.840 € y SV = −2.100 €. La SV ha pasado de −4.500 a −2.100 €, pero la razón es que el plan tenía poco trabajo en la semana 6: la fabricación debía estar acabada. La estructura, que es crítica, sigue con retraso. Una SV que mejora no siempre es una buena noticia.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-valor-variaciones title="Ejercicio · Signos"}
+Un proyecto tiene PV = 40.000 €, EV = 44.000 € y AC = 42.000 €. Calcula las variaciones y di cómo va. ¿Qué diría quien solo compare gasto y plan?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+CV = +2.000 € y SV = +4.000 €: va adelantado y ha costado menos de lo presupuestado. Quien solo mire AC − PV verá 2.000 € de gasto de más y puede pedir recortes en el proyecto que mejor va.
+</details>
+::::
+
+## Índices [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-valor-indices}
+
+Una variación de −3.000 € es enorme en una obra de 28.000 € y casi nada en una de 30 millones. Para comparar proyectos, o el mismo proyecto en dos fechas, se divide en lugar de restar:
+
+$$
+CPI = \frac{EV}{AC} = \frac{12.000}{15.000} = 0{,}80 \qquad\qquad SPI = \frac{EV}{PV} = \frac{12.000}{16.500} = 0{,}73
+$$
+
+El **índice de rendimiento del coste** (CPI) se lee así: por cada euro gastado se han hecho 80 céntimos de trabajo. El **índice de rendimiento del cronograma** (SPI): se ha hecho el 73 % del trabajo previsto para esta fecha. **Por debajo de 1 es malo** en los dos.
+
+Tres lecturas equivocadas son frecuentes:
+
+- **«SPI = 0,73: vamos un 27 % tarde.»** No. Falta un 27 % del *trabajo* previsto, medido en dinero. El tiempo de retraso es otra cosa.
+- **«CPI = 0,80: hemos gastado un 20 % de más.»** No. Hemos gastado un 25 % de más: 15.000 / 12.000 = 1,25.
+- **«CPI = 1,30: ¡estupendo!»** Puede ser. También puede ser que falten facturas, que el avance esté inflado o que el presupuesto fuera demasiado alto.
+
+El **cuadrante** (figura -@fig-valor-cuadrante) pone los dos índices en una gráfica. Lo más útil no es el punto de hoy, sino el recorrido.
+
+![El recorrido de la nave en el cuadrante de los índices. Se mueve casi en horizontal: el SPI vuelve hacia 1 y el CPI apenas mejora. Figura propia, generada con `figuras/04-figuras.py`.](figuras/04-cuadrante.svg){#fig-valor-cuadrante fig-alt="Gráfica con el SPI en el eje horizontal y el CPI en el vertical. La trayectoria de la nave empieza en 0,75 y 0,80 en la semana 1, pasa por 0,73 y 0,80 en la semana 4, por 0,91 y 0,84 en la semana 6, retrocede hasta 0,86 y 0,85 en la semana 9 y termina en 1,00 y 0,86 en la semana 11."}
+
+Muchos informes colorean los índices con un semáforo. El del portal usa 1 y 0,90. **Es una convención**, no una norma. En un proyecto muy variable, un 0,93 puede ser normal. En uno muy repetido, un 0,98 puede ser una alarma. El capítulo [](#sec-localizar){.capitulo} explica cómo poner límites con más fundamento.
+
+::: {.callout-tip .ejemplo #ejemplo-valor-indices title="Ejemplo reproducible · Un proyecto que va bien"}
+**Datos.** El desarrollo de una aplicación, al final de la semana 6.
+
+**Predice.** Los dos índices están por encima de 1. ¿En qué cuadrante cae? ¿Qué preguntas harías antes de felicitar al equipo?
+
+[Abrir: la app, semana 6](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=ahead&at=6){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Cae en el cuadrante de arriba a la derecha: adelantado y por debajo del presupuesto. Conviene preguntar si el trabajo terminado está probado y aceptado, si están todos los costes y si el adelanto está en lo que marca la entrega. En este ejemplo inventado las tres respuestas son buenas y el proyecto acaba en 10 semanas, una antes de lo previsto.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-valor-indices title="Ejercicio · Reconstruye los datos"}
+En un informe solo se lee: CPI = 1,25, SPI = 0,80, PV = 50.000 €. Calcula EV, AC, CV y SV, y describe el proyecto.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+EV = 0,80 · 50.000 = 40.000 €. AC = 40.000 / 1,25 = 32.000 €. CV = +8.000 € y SV = −10.000 €. Va retrasado y lo hecho ha salido barato. Una explicación posible es que hay menos gente de la prevista. Si es así, parte del ahorro habrá que gastarlo para recuperar el plazo.
+</details>
+::::
+
+::: {.callout-note .en-app title="En el portal · Valor ganado"}
+[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=nave&at=4){.explorar target="_blank"}
+
+- Arrastra el avance de la fabricación hasta que el SPI valga 1. ¿Se ha arreglado el proyecto?
+- Consigue un CPI mayor que 1 y un SPI menor que 1 cambiando solo un dato.
+- Recorre las semanas de la reforma y busca el peor SPI. ¿Coincide con el peor momento del proyecto?
+:::
+
+## ¿Se puede salvar el presupuesto? [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-valor-tcpi}
+
+El CPI mira hacia atrás. El **índice de rendimiento para completar** (TCPI) mira hacia delante: ¿con qué eficiencia hay que hacer lo que falta para terminar con el dinero que queda?
+
+$$
+TCPI = \frac{BAC - EV}{BAC - AC} = \frac{28.000 - 12.000}{28.000 - 15.000} = \frac{16.000}{13.000} = 1{,}23
+$$
+
+Queda trabajo presupuestado en 16.000 € y quedan 13.000 €. Habría que hacer 1,23 € de trabajo con cada euro, cuando hasta ahora se han hecho 0,80. Es una mejora de más del 50 %. Se puede escribir en un informe, pero hay que explicar qué va a cambiar para lograrlo.
+
+El TCPI es la mejor vacuna contra «ya recuperaremos». Cuanto más se tarda en reconocer el problema, más sube:
+
+| Semana | CPI | TCPI |
+|--:|--:|--:|
+| 2 | 0,80 | 1,07 |
+| 4 | 0,80 | 1,23 |
+| 6 | 0,84 | 2,02 |
+| 8 | 0,85 | 4,64 |
+
+: La nave: el rendimiento apenas cambia y el necesario se dispara. {#tbl-valor-tcpi}
+
+En la semana 9 el gasto (28.200 €) supera el BAC y el TCPI deja de tener sentido: no queda dinero para el trabajo pendiente. Hay que fijar otro objetivo, y eso es una decisión, no un cálculo.
+
+::: {.callout-tip .ejemplo #ejemplo-valor-tcpi title="Ejemplo reproducible · La reforma, a mitad de camino"}
+**Datos.** La reforma en la semana 7. BAC = 30.000 €, EV = 16.350 €, AC = 17.945 €.
+
+**Predice.** Calcula CPI y TCPI. ¿Es creíble terminar con 30.000 €?
+
+[Abrir: la reforma, semana 7](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=7){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+CPI = 0,91 y TCPI = 13.650 / 12.055 = 1,13. El equipo tendría que pasar de 0,91 a 1,13, un 24 % más de eficiencia. Si las causas del sobrecoste siguen, no es creíble. El proyecto terminó costando 32.552 €.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-valor-tcpi title="Ejercicio · Un TCPI cómodo"}
+Con BAC = 60.000 €, EV = 30.000 € y AC = 24.000 €, calcula el TCPI. ¿Qué significa que sea menor que 1? ¿Conviene devolver el dinero sobrante?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+TCPI = 30.000 / 36.000 = 0,83. Queda más dinero que trabajo: se puede trabajar con menos eficiencia que la planificada y cumplir. Antes de devolverlo hay que saber por qué se ha gastado menos y si lo que falta es más difícil que lo hecho.
+</details>
+::::
+
+## El defecto del SPI [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-valor-defecto}
+
+La reforma de la oficina tenía que durar 10 semanas y duró 13. ¿Qué dice el SPI en las últimas?
+
+| Semana | 9 | 10 | 11 | 12 | 13 |
+|:---|--:|--:|--:|--:|--:|
+| PV | 26.000 € | 30.000 € | 30.000 € | 30.000 € | 30.000 € |
+| EV | 21.000 € | 22.667 € | 24.333 € | 26.000 € | 30.000 € |
+| SPI | 0,81 | 0,76 | 0,81 | 0,87 | **1,00** |
+
+: El SPI de la reforma mejora mientras el proyecto acumula retraso. {#tbl-valor-defecto}
+
+El proyecto termina **tres semanas tarde con un SPI perfecto**. No es un error de cálculo. Pasada la fecha prevista, el PV se queda quieto en el BAC. El EV sigue subiendo hasta alcanzarlo, porque al final todo el trabajo se hace. El cociente acaba siempre en 1, y la SV, en 0 €.
+
+El SPI falla porque responde a otra pregunta. Dice qué parte del trabajo previsto está hecha, y al terminar está hecha toda. No sabe cuándo. **Mide el plazo en dinero.** Lipke lo señaló en 2003 y propuso la solución del capítulo siguiente [@lipke2003].
+
+En la práctica, el SPI orienta en la primera parte del proyecto y pierde valor a medida que se acerca el final planificado.
+
+::: {.callout-tip .ejemplo #ejemplo-valor-defecto title="Ejemplo reproducible · Un SPI que mejora solo"}
+**Datos.** La reforma en la semana 12, dos después de la fecha prevista. Aún falta el mobiliario.
+
+**Predice.** El SPI vale 0,87, el mejor valor desde el principio. ¿Se está recuperando el proyecto?
+
+[Abrir: la reforma, semana 12](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=late&at=12){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+No. Lleva dos semanas de retraso y le queda otra. El SPI ha subido porque el PV ya no puede crecer. Pasada la duración planificada, el SPI es igual al porcentaje completado: 26.000 / 30.000 = 0,87. El último apartado del módulo lo avisa.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-valor-defecto title="Ejercicio · Adivina el final"}
+Un proyecto terminó. Su último informe dice SPI = 1,00 y CPI = 0,92. ¿Qué sabes seguro sobre el plazo y sobre el coste?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Sobre el plazo, nada: todo proyecto terminado tiene SPI = 1. Sobre el coste, que ha costado BAC / 0,92, un 8,7 % más de lo presupuestado. El CPI no tiene el mismo defecto, porque compara con lo gastado de verdad y ese dato no se detiene.
+</details>
+::::
+
+## De los partes y las facturas a los índices [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-valor-datos}
+
+En los ejercicios, PV, EV y AC suelen venir dados. En un proyecto, no. Lo que hay es un plan, unos partes de avance y una carpeta de facturas. Esta sección recorre el camino completo con un proyecto pequeño: el cercado de una finca, al final de la semana 3.
+
+**Paso 1. Del plan al PV.** Cada actividad reparte su presupuesto por igual entre sus semanas. Los presupuestos no llevan IVA.
+
+| Actividad | Semanas | Presupuesto | Debía llevar | PV |
+|:---|:-:|--:|:-:|--:|
+| A · Replanteo y permisos | 1 | 600 € | 1 de 1 | 600 € |
+| B · Postes | 2 y 3 | 4.000 € | 2 de 2 | 4.000 € |
+| C · Malla | 3 a 5 | 6.000 € | 1 de 3 | 2.000 € |
+| D · Puerta y remates | 6 | 1.400 € | 0 de 1 | 0 € |
+| **Total** | | **12.000 €** | | **6.600 €** |
+
+: El plan del cercado y su valor planificado en la semana 3. {#tbl-valor-datos-pv}
+
+**Paso 2. De los partes al EV.** El parte no da porcentajes. Dice que el replanteo está terminado, que hay 50 postes colocados de 80 y que se han montado 40 metros de malla de 300.
+
+| Actividad | Avance | EV |
+|:---|:-:|--:|
+| A | terminada: 100 % | 600 € |
+| B | 50/80 = 62,5 % | 2.500 € |
+| C | 40/300 = 13,3 % | 800 € |
+| D | sin empezar: 0 % | 0 € |
+| **Total** | | **3.900 €** |
+
+: Del avance físico al valor ganado. {#tbl-valor-datos-ev}
+
+**Paso 3. De los apuntes al AC.** Aquí está la trampa. AC es el coste **del mismo trabajo que se ha contado en EV**, como se vio en el capítulo [](#sec-medir){.capitulo}. No es lo pagado ni lo facturado.
+
+| Apunte | Importe | Cuenta | Por qué |
+|:---|--:|--:|---|
+| Gestoría y topógrafo | 650 € | 650 € | Trabajo hecho |
+| 80 postes, a 20 € | 1.600 € | 1.000 € | Solo se han colocado 50 |
+| Colocar 50 postes | 2.000 € | 2.000 € | Trabajo hecho |
+| 300 m de malla, a 8 € | 2.400 € | 320 € | Solo se han montado 40 m |
+| Montar 40 m de malla, sin factura | 580 € | 580 € | Trabajo hecho: la factura llegará |
+| **Total** | | **4.550 €** | |
+
+: Qué parte de cada apunte es coste del trabajo hecho. {#tbl-valor-datos-ac}
+
+**Paso 4. Los índices.**
+
+$$
+CPI = \frac{3.900}{4.550} = 0{,}86 \qquad SPI = \frac{3.900}{6.600} = 0{,}59 \qquad EAC = \frac{12.000}{0{,}857} = 14.000 \text{ €}
+$$
+
+**Paso 5. Lo que significan.** La obra va muy retrasada: se ha hecho el 59 % del trabajo previsto. Además, cada euro ha rendido 86 céntimos.
+
+Ahora mira solo la contabilidad. Las cuatro facturas recibidas suman 6.650 € y el plan preveía 6.600 €. Quien compare esas dos cifras dirá que la obra va según lo previsto. Se equivoca, y las dos son correctas. Son respuestas a otras preguntas: cuánto se ha facturado y cuánto debía estar hecho.
+
+Cuatro apuntes confunden a menudo:
+
+- **Material comprado y sin usar.** Su coste se cuenta cuando se usa. Hay organizaciones que lo cuentan al recibirlo. Lo que no se puede hacer es contar la compra en AC y no reconocer nada en EV.
+- **Trabajo hecho y sin facturar.** Cuenta ya, con el importe del parte o del albarán.
+- **Anticipos.** Es dinero que sale por un trabajo que aún no está hecho. No cuentan.
+- **IVA.** Si el presupuesto no lo lleva, el coste tampoco.
+
+::: {.callout-tip .ejemplo #ejemplo-valor-datos title="Ejemplo reproducible · Tres apuntes sospechosos"}
+**Datos.** La exposición de una biblioteca, al final de la semana 4. BAC = 18.000 €. En la lista de costes hay un anticipo, un albarán sin factura y una factura de otra exposición.
+
+**Predice.** ¿Cuánto subirá o bajará el AC al tratar bien esos tres apuntes?
+
+[Abrir: la exposición, con la solución a la vista](https://josemagalan.github.io/project-control-lab/#v=data&lang=es&ex=expo&sol=1){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+La contabilidad suma 10.660 €. Se quitan el anticipo (900) y la factura ajena (640) y se suma el albarán (750): AC = 9.870 €. Con EV = 9.700 €, el sobrecoste es de 170 € y no de casi 1.000. El problema está en el plazo: SPI = 9.700 / 11.000 = 0,88.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-valor-datos title="Ejercicio · Pintar un hotel"}
+Hay que pintar 24 habitaciones iguales en 4 semanas, con un presupuesto de 9.600 €. Al final de la semana 3 hay 15 habitaciones terminadas y ninguna a medias. Se han recibido dos facturas: 1.800 € por la pintura de las 24 habitaciones y 4.200 € por la mano de obra de 14. La de la habitación 15, 300 €, no ha llegado. Calcula PV, EV, AC, CPI y SPI.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+PV = 9.600 · 3/4 = 7.200 €. EV = 9.600 · 15/24 = 6.000 €. AC = 1.800 · 15/24 + 4.200 + 300 = 1.125 + 4.500 = 5.625 €. CPI = 1,07 y SPI = 0,83: va retrasado y algo por debajo del coste presupuestado. Con las dos facturas sin más, 6.000 €, el CPI habría salido 1,00.
+</details>
+::::
+
+::: {.callout-note .en-app title="En el portal · De los datos a los índices"}
+[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=data&lang=es&ex=park){.explorar target="_blank"}
+
+- Hay tres proyectos con su plan, sus partes y sus apuntes. Calcula tú cada casilla: el portal la corrige y dice qué ha fallado.
+- En los sensores del parque, compara lo que suma la contabilidad con el PV. ¿Qué diría quien solo mire eso? ¿Cómo va de verdad?
+:::
+
+## Contar lo que dicen los números [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-valor-informe}
+
+Un índice no es un diagnóstico. Un buen informe separa tres cosas: el hecho, la explicación y la consecuencia. Para la nave en la semana 4:
+
+> **Hecho.** Lo hecho vale 12.000 € de los 16.500 previstos y ha costado 15.000 €. **Explicación.** La cimentación acabó una semana tarde y la estructura no ha podido empezar. El taller trabaja más despacio y a un coste mayor del presupuestado. **Consecuencia.** Si las causas siguen, terminar con 28.000 € no es creíble: exigiría rendir un 54 % más que hasta ahora.
+
+La segunda frase no sale de ninguna fórmula: exige mirar actividad por actividad. Aquí están:
+
+| Actividad | PV | EV | AC | CV | SV |
+|:---|--:|--:|--:|--:|--:|
+| A · Cimentación | 3.000 | 3.000 | 3.600 | −600 | 0 |
+| B · Estructura | 1.500 | 0 | 0 | 0 | −1.500 |
+| C · Fabricación | 12.000 | 9.000 | 11.400 | −2.400 | −3.000 |
+| **Total** | **16.500** | **12.000** | **15.000** | **−3.000** | **−4.500** |
+
+: La nave por actividades, en euros, al final de la semana 4. {#tbl-valor-actividades}
+
+La cimentación tiene SV = 0 y, sin embargo, es la causa del retraso más grave. Terminó, así que el valor ganado ya no recuerda que lo hizo tarde. Es el defecto del SPI, ahora dentro de una sola actividad.
+
+::: {.callout-tip .ejemplo #ejemplo-valor-informe title="Ejemplo reproducible · Dónde está el sobrecoste"}
+**Datos.** La nave en la semana 4, con la tabla de actividades sobre la gráfica del plan.
+
+**Predice.** ¿Qué parte del sobrecoste viene del taller? ¿Es también la actividad menos eficiente?
+
+[Abrir: la nave por actividades](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=nave&at=4){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+2.400 de los 3.000 €, el 80 %. Su CPI es 9.000 / 11.400 = 0,79, algo peor que el de la cimentación, 3.000 / 3.600 = 0,83. Que coincidan el mayor importe y el peor índice no es lo normal. Conviene mirar los dos: el índice dice dónde se trabaja peor y el importe, dónde importa más.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-valor-informe title="Ejercicio · Escribe el informe"}
+Redacta hecho, explicación y consecuencia para la reforma en la semana 7 con los datos del ejemplo [](#ejemplo-valor-tcpi). Añade que las instalaciones y la tabiquería empezaron una semana tarde y avanzan más despacio de lo previsto. PV = 21.000 €.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Una posible redacción: «Lo hecho vale 16.350 € de los 21.000 previstos y ha costado 17.945 €. El diseño se alargó una semana y retrasó el resto; además, instalaciones y tabiquería avanzan a menos ritmo del planificado. Con el rendimiento actual no se terminará con 30.000 €, y la fecha prevista tampoco se cumplirá, porque los acabados esperan a esas dos actividades.»
+</details>
+::::
+
+## Resumen {.unnumbered #resumen}
+
+- CV = EV − AC y CPI = EV/AC hablan del coste. SV = EV − PV y SPI = EV/PV hablan del avance. Negativo, o por debajo de 1, es malo.
+- El SPI dice qué parte del trabajo previsto está hecha, no cuánto tiempo de retraso hay.
+- El TCPI dice cuánto habría que rendir para cumplir el presupuesto. Comparado con el CPI, dice si es creíble.
+- Al terminar, el SPI vale 1 aunque el proyecto acabe tarde.
+- AC es el coste del mismo trabajo que se cuenta en EV. No es lo pagado ni lo facturado.
+- Los umbrales de los semáforos son convenciones.
+- Un informe separa el hecho, la explicación y la consecuencia. La explicación exige bajar a las actividades.
+
+**Puedes seguir cuando** sepas calcular a mano los índices de un proyecto de cuatro actividades a partir de su plan, sus partes y sus facturas, y explicar por qué el SPI de un proyecto terminado no informa de nada.
+
+Para seguir el recorrido básico, continúa en el capítulo [](#sec-tiempo){.capitulo}, donde el plazo se mide por fin en tiempo.
+
+## Ampliaciones [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas} {#sec-valor-ampliaciones}
+
+**Los nombres antiguos.** En textos anteriores verás BCWS por PV, BCWP por EV y ACWP por AC. En español circulan además CPTP, CPTR y CRTR. Las cuentas son las mismas. El apéndice [Fórmulas y siglas](a-formulas.qmd) recoge las equivalencias.
+
+**Un índice combinado.** El producto CPI · SPI se usa a veces para resumir el estado en un solo número. Ayuda a ver si un índice compensa al otro, pero mezcla de nuevo lo que tanto ha costado separar. @anbari2003 presenta el método con estas y otras extensiones gráficas.
+
+::: {.callout-note .mas-portal title="Más en el portal"}
+- El módulo **Práctica** genera proyectos con solución paso a paso y reconoce los errores típicos, como invertir un índice.
+- El menú del pie, **Preguntas para Moodle**, crea bancos de preguntas para el profesorado.
+:::
+
+## Referencias del capítulo {.unnumbered #referencias}
+
+::: {.referencias-capitulo #refs}
+:::

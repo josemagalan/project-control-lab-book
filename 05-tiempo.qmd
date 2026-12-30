@@ -1,0 +1,320 @@
+# El plazo, en tiempo {#sec-tiempo}
+
+**Portal:** módulos [Programación ganada](https://josemagalan.github.io/project-control-lab/#v=es&lang=es&p=nave&at=4){target="_blank"} y [Duración ganada](https://josemagalan.github.io/project-control-lab/#v=edm&lang=es&p=decoupled&at=6){target="_blank"}
+
+::: {.callout-warning .objetivos title="Objetivos del capítulo"}
+Al terminar el recorrido básico de este capítulo podrás:
+
+- calcular la programación ganada (ES) a mano y leerla en la gráfica;
+- interpretar SV(t) y SPI(t), y explicar qué arreglan respecto a SV y SPI;
+- reconocer cuándo el coste de las actividades distorsiona la medida del plazo;
+- calcular el avance en unidades de duración con la duración ganada (EDM);
+- elegir qué índice mirar según cómo sea el proyecto.
+:::
+
+## Una pregunta mejor [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-tiempo-es}
+
+El SPI pregunta en vertical: *en esta fecha, ¿cuánto trabajo falta?* La respuesta sale en euros. La **programación ganada** (*earned schedule*, ES) mira la misma gráfica en horizontal y pregunta: **el trabajo que hoy está hecho, ¿cuándo debía estarlo?** La respuesta sale en semanas [@lipke2003].
+
+Volvamos a la nave en la semana 4. El valor ganado es de 12.000 €. ¿En qué momento preveía el plan tener hechos 12.000 €? En la tabla del capítulo [](#sec-plan){.capitulo}, al final de la semana 3. Entonces **ES = 3**: en cuatro semanas se ha hecho el trabajo de tres (figura -@fig-tiempo-es).
+
+![Cómo se lee la programación ganada. Desde el valor ganado de hoy se va en horizontal hasta la curva del plan y se baja al eje. Figura propia, generada con `figuras/05-figuras.py`.](figuras/05-es.svg){#fig-tiempo-es fig-alt="Curva del plan de la nave. Desde el punto del valor ganado, semana 4 y 12.000 euros, una línea horizontal hacia la izquierda corta la curva del plan en la semana 3. De ahí baja una vertical al eje, marcada ES = 3. La distancia horizontal entre 3 y 4 es SV(t), menos una semana."}
+
+Con ES se repiten las dos comparaciones, ahora con la fecha de control (AT):
+
+$$
+SV(t) = ES - AT = 3 - 4 = -1 \text{ semana} \qquad\qquad SPI(t) = \frac{ES}{AT} = \frac{3}{4} = 0{,}75
+$$
+
+La lectura es directa: **vamos una semana por detrás**, y cada semana de trabajo ha rendido como 0,75 semanas del plan.
+
+Casi nunca el valor ganado coincide con el final exacto de una semana del plan. Entonces se interpola. En la semana 5, EV = 16.200 €. El plan preveía 12.000 € en la semana 3 y 16.500 € en la 4, así que ES está entre las dos:
+
+$$
+ES = 3 + \frac{16.200 - 12.000}{16.500 - 12.000} = 3 + 0{,}93 = 3{,}93
+$$
+
+::: {.callout-tip .ejemplo #ejemplo-tiempo-es title="Ejemplo reproducible · Un proyecto adelantado"}
+**Datos.** El desarrollo de la aplicación, al final de la semana 6. El plan duraba 11.
+
+**Predice.** El proyecto va adelantado. ¿ES será mayor o menor que 6?
+
+[Abrir: la programación ganada de la app](https://josemagalan.github.io/project-control-lab/#v=es&lang=es&p=ahead&at=6){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Mayor: ES = 7. En seis semanas se ha hecho el trabajo que el plan preveía para siete. SV(t) = +1 semana y SPI(t) = 7/6 = 1,17. El portal muestra los dos valores del plan entre los que se busca y la interpolación.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-tiempo-es title="Ejercicio · Electrona, día 5"}
+Al final del día 5, Electrona ha ganado 17.750 €. El plan preveía 17.000 € el día 4 y 22.000 € el día 5. Calcula ES, SV(t) y SPI(t).
+
+<details>
+<summary>**Ver la solución**</summary>
+
+ES = 4 + (17.750 − 17.000) / 5.000 = 4,15 días. SV(t) = −0,85 días. SPI(t) = 4,15 / 5 = 0,83. Va casi un día por detrás.
+</details>
+::::
+
+## Lo que arregla [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-tiempo-arregla}
+
+La reforma terminó tres semanas tarde con SPI = 1. Con la programación ganada, el final es otro:
+
+| Semana | 4 | 6 | 8 | 10 | 12 | 13 |
+|:---|--:|--:|--:|--:|--:|--:|
+| SPI | 0,57 | 0,66 | 0,84 | 0,76 | 0,87 | **1,00** |
+| SPI(t) | 0,75 | 0,76 | 0,78 | 0,77 | 0,75 | **0,77** |
+
+: Los dos índices de plazo de la reforma. {#tbl-tiempo-final}
+
+El SPI(t) no olvida. Al terminar, ES es siempre la duración planificada (todo el trabajo del plan) y AT, la duración real, así que SPI(t) = 10 / 13 = 0,77 y SV(t) = 10 − 13 = −3 semanas. Es justo el retraso (figura -@fig-tiempo-spi).
+
+![El SPI y el SPI(t) de la reforma. Se parecen al principio y se separan hacia el final. Figura propia, generada con `figuras/05-figuras.py`.](figuras/05-spi.svg){#fig-tiempo-spi fig-alt="Dos líneas de la semana 1 a la 13. El SPI baja hasta 0,57 en la semana 4, sube con altibajos y termina en 1,00. El SPI(t) se mantiene alrededor de 0,75 desde la semana 4 y termina en 0,77."}
+
+Hay una segunda ventaja, menos visible. El SPI salta de una semana a otra porque depende de lo empinado que sea el plan en ese momento: entre las semanas 4 y 8 pasa de 0,57 a 0,84 sin que el equipo trabaje de otro modo. El SPI(t) es mucho más estable, y un índice estable permite hacer previsiones.
+
+::: {.callout-tip .ejemplo #ejemplo-tiempo-arregla title="Ejemplo reproducible · El final de la nave"}
+**Datos.** La nave en la semana 11, terminada. El plan duraba 9.
+
+**Predice.** ¿Cuánto valen SV, SPI, SV(t) y SPI(t)?
+
+[Abrir: la nave terminada](https://josemagalan.github.io/project-control-lab/#v=es&lang=es&p=nave&at=11){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+SV = 0 € y SPI = 1,00: para el valor ganado, todo perfecto. SV(t) = 9 − 11 = −2 semanas y SPI(t) = 9/11 = 0,82: dos semanas tarde, como fue.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-tiempo-arregla title="Ejercicio · Dos informes finales"}
+Dos proyectos planificados para 20 semanas han terminado con SPI(t) = 0,80 y 1,25. ¿Cuánto duraron?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Al terminar, SPI(t) = PD / duración real. El primero duró 20 / 0,80 = 25 semanas, y el segundo, 20 / 1,25 = 16.
+</details>
+::::
+
+## Lo que no arregla [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-tiempo-coste}
+
+La programación ganada da la respuesta en semanas, pero sigue midiendo el trabajo en euros. Una actividad cara pesa mucho y una barata, poco, aunque de la barata dependa la entrega.
+
+La **nave industrial** (otro ejemplo del portal, no la nave pequeña) es un caso extremo. La estructura cuesta 48.000 € de los 52.000 del proyecto y va al día. Las licencias, la documentación, la señalización y la formación son baratas y van tarde. En la semana 6:
+
+$$
+SPI = 0{,}97 \qquad SPI(t) = 0{,}97
+$$
+
+Todo parece en orden. El proyecto termina en la semana 12 en lugar de la 9.
+
+Nada está mal calculado. En euros se ha hecho el 97 % de lo previsto. El problema es que, para el **plazo**, el dinero es una mala vara de medir.
+
+::: {.callout-tip .ejemplo #ejemplo-tiempo-coste title="Ejemplo reproducible · Un 0,97 tranquilizador"}
+**Datos.** La nave industrial, al final de la semana 6.
+
+**Predice.** Mira la tabla de actividades. ¿Cuáles van tarde? ¿Qué parte del presupuesto suman?
+
+[Abrir: la nave industrial, semana 6](https://josemagalan.github.io/project-control-lab/#v=es&lang=es&p=decoupled&at=6){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+La documentación debía estar terminada y va al 57 %. La señalización va al 20 % cuando tocaba el 75 %. La formación no ha empezado y debía ir por la mitad. Las tres suman 2.000 €, menos del 4 % del presupuesto. Su retraso casi no mueve ningún índice en euros.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-tiempo-coste title="Ejercicio · Cambia los precios"}
+Imagina que en la nave industrial la estructura se comprara prefabricada y solo costara 1.000 €. El trabajo y las fechas no cambian. ¿Subiría o bajaría el SPI(t)? ¿Qué dice eso del índice?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Bajaría mucho, porque las actividades retrasadas pasarían a pesar casi todo. El proyecto iría exactamente igual de tarde. Un índice de plazo que cambia cuando cambian los precios mide algo más que el plazo.
+</details>
+::::
+
+## Duración ganada [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-tiempo-edm}
+
+La **gestión de la duración ganada** (*earned duration management*, EDM) de @khamooshi2014 quita el dinero de la cuenta del plazo. Cada actividad pesa **por lo que dura**.
+
+El procedimiento es el mismo, con semanas de actividad en lugar de euros:
+
+1. **Duración planificada acumulada** (TPD): las semanas de actividad que debían estar hechas, sumando todas las actividades.
+2. **Duración ganada** (TED): la duración de cada actividad por su porcentaje completado, y se suman.
+3. **ED(t)**: el momento en el que el plan preveía esa duración ganada. Se busca en la curva, igual que ES.
+4. **DPI** = ED(t) / AT, el índice de rendimiento de la duración.
+
+Para la nave industrial en la semana 6, el plan preveía 19 semanas de actividad. Se han ganado:
+
+$$
+TED = 8 \cdot 75\,\% + 3 \cdot 100\,\% + 5 \cdot 57\,\% + 4 \cdot 20\,\% = 12{,}66
+$$
+
+El plan preveía 11 en la semana 4 y 15 en la 5, así que
+
+$$
+ED(t) = 4 + \frac{12{,}66 - 11}{15 - 11} = 4{,}41 \qquad\qquad DPI = \frac{4{,}41}{6} = 0{,}74
+$$
+
+Donde los índices en euros veían un 0,97, la duración ganada ve un 0,74.
+
+::: {.callout-tip .ejemplo #ejemplo-tiempo-edm title="Ejemplo reproducible · La misma semana, sin dinero"}
+**Datos.** La nave industrial en la semana 6, con la duración ganada.
+
+**Predice.** Si el DPI es 0,74 y el plan dura 9 semanas, ¿cuánto durará el proyecto a este ritmo?
+
+[Abrir: la duración ganada de la nave industrial](https://josemagalan.github.io/project-control-lab/#v=edm&lang=es&p=decoupled&at=6){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+9 / 0,736 = 12,2 semanas. El proyecto duró 12. Con el SPI(t) la previsión habría sido de 9,2. En este ejemplo gana la duración ganada con claridad, porque está construido para mostrar su ventaja.
+</details>
+:::
+
+Tampoco es perfecta. Una formación de ocho semanas que no espera nadie pesa el doble que una estructura de cuatro de la que depende todo. **Durar más no es ser más importante.** Lo importante para la entrega es estar en el camino crítico, y ninguno de los tres métodos lo mira.
+
+:::: {.callout-note .ejercicio #ejercicio-tiempo-edm title="Ejercicio · La nave pequeña"}
+En la semana 4, la nave pequeña tiene hecho el 100 % de la cimentación (3 semanas) y el 60 % de la fabricación (5 semanas). El plan preveía 2, 4, 6 y 8 semanas de actividad al final de las semanas 1 a 4. Calcula TED, ED(t) y DPI, y compáralo con SPI(t) = 0,75.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+TED = 3 + 5 · 0,6 = 6. El plan lo preveía en la semana 3, así que ED(t) = 3 y DPI = 0,75. Coinciden, porque aquí el retraso se reparte entre actividades caras y baratas.
+</details>
+::::
+
+::: {.callout-note .en-app title="En el portal · Los tres índices de plazo"}
+[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=compare&lang=es&p=decoupled&at=6){.explorar target="_blank"}
+
+- En «Comparativa» puedes reproducir un proyecto semana a semana. ¿Cuál de los tres índices avisa antes en la nave industrial? ¿Y en la reforma?
+- ¿En qué semana empieza a separarse el SPI de los otros dos en cada proyecto?
+- Busca un proyecto en el que SPI(t) y DPI sean casi iguales de principio a fin. ¿Por qué?
+:::
+
+## Los mismos datos, en semanas [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-tiempo-datos}
+
+Volvamos al cercado de la sección «De los partes y las facturas a los índices» del capítulo [](#sec-valor){.capitulo}. Estamos al final de la semana 3 y ya sabemos que EV = 3.900 €. Para el plazo hacen falta dos filas más, y las dos salen del plan: el valor planificado y la duración planificada, acumulados semana a semana.
+
+| Final de la semana | 1 | 2 | 3 | 4 | 5 | 6 |
+|:---|--:|--:|--:|--:|--:|--:|
+| PV acumulado (€) | 600 | 2.600 | 6.600 | 8.600 | 10.600 | 12.000 |
+| TPD (semanas de actividad) | 1 | 2 | 4 | 5 | 6 | 7 |
+
+: El plan del cercado, en euros y en semanas de actividad. {#tbl-tiempo-datos}
+
+En la semana 3 coinciden los postes y la malla. Por eso el PV sube 4.000 € y la TPD, dos semanas de actividad.
+
+**Programación ganada.** 3.900 está entre 2.600 (semana 2) y 6.600 (semana 3):
+
+$$
+ES = 2 + \frac{3.900 - 2.600}{6.600 - 2.600} = 2{,}33 \qquad SPI(t) = \frac{2{,}33}{3} = 0{,}78
+$$
+
+**Duración ganada.** Los avances eran 100 %, 62,5 % y 13,3 %, y las duraciones, 1, 2 y 3 semanas:
+
+$$
+TED = 1 + 1{,}25 + 0{,}40 = 2{,}65 \qquad ED(t) = 2 + \frac{2{,}65 - 2}{4 - 2} = 2{,}33 \qquad DPI = 0{,}78
+$$
+
+El cercado va dos tercios de semana por detrás. Los dos métodos coinciden porque cada semana de postes o de malla cuesta lo mismo, 2.000 €: pesar por euros o por semanas da igual.
+
+Fíjate en que ninguna de estas cuentas usa las facturas. **El plazo se calcula sin AC**, así que un error en los costes no lo toca. Un error en el avance, sí.
+
+::: {.callout-tip .ejemplo #ejemplo-tiempo-datos title="Ejemplo reproducible · Los sensores del parque"}
+**Datos.** Los sensores de un parque natural, al final del mes 5. EV = 57.000 €. El PV acumulado es de 51.000 € en el mes 5 y de 59.000 € en el 6.
+
+**Predice.** ¿ES será mayor o menor que 5? Calcúlalo.
+
+[Abrir: los sensores, con la solución a la vista](https://josemagalan.github.io/project-control-lab/#v=data&lang=es&ex=park&sol=1){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Mayor: ES = 5 + (57.000 − 51.000) / 8.000 = 5,75 meses. SPI(t) = 5,75 / 5 = 1,15. Va tres cuartos de mes por delante. El coste es otra historia: CPI = 0,92.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-tiempo-datos title="Ejercicio · La exposición, por duración"}
+En la exposición de la biblioteca, al final de la semana 4, las actividades duran 2, 3, 4, 2 y 4 semanas y sus avances son 70 %, 53,3 %, 70 %, 0 % y 50 %. La TPD era de 5 semanas de actividad en la semana 3 y de 8 en la 4. Calcula TED, ED(t) y DPI. El SPI(t) es 0,91. La última actividad es la difusión, la más barata por semana, y debía ir al 25 %. ¿Por qué no coinciden los dos índices?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+TED = 1,4 + 1,6 + 2,8 + 0 + 2 = 7,8. ED(t) = 3 + (7,8 − 5) / 3 = 3,93 y DPI = 3,93 / 4 = 0,98. La difusión va una semana adelantada. Pesada por su duración compensa casi todo el retraso de las demás; pesada por su coste, mucho menos. Ninguno de los dos índices dice si adelantar la difusión sirve para inaugurar antes.
+</details>
+::::
+
+## ¿Cuál miro? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-tiempo-eleccion}
+
+| Si… | Mira | Porque |
+|:---|---|---|
+| Quieres saber cuánto trabajo falta respecto al plan | SV, SPI | Es la pregunta que responden |
+| Quieres el retraso en semanas y las actividades cuestan de forma parecida | ES, SPI(t) | Usa los datos del valor ganado y no falla al final |
+| Unas pocas actividades caras dominan el presupuesto | DPI, junto con SPI(t) | El peso no depende del precio |
+| Quieres saber si se mueve la entrega | La red de actividades | Ningún índice agregado mira las precedencias |
+
+: Una guía rápida. {#tbl-tiempo-eleccion}
+
+Lo más informativo no es elegir uno, sino **comparar**. Si SPI(t) y DPI coinciden, el retraso está repartido. Si SPI(t) es bueno y DPI malo, van tarde las actividades baratas. Si ocurre lo contrario, van tarde las caras y cortas. Una diferencia grande es una razón para bajar al detalle.
+
+Los tres comparten un límite: dependen de cómo se midió el avance (capítulo [](#sec-medir){.capitulo}) y de la línea base (capítulo [](#sec-plan){.capitulo}). Un cálculo más elaborado no arregla un dato malo.
+
+::: {.callout-tip .ejemplo #ejemplo-tiempo-eleccion title="Ejemplo reproducible · Cuando los dos discrepan"}
+**Datos.** La nave industrial en la semana 10. La estructura ya ha terminado y faltan la formación y la entrega.
+
+**Predice.** El SPI(t) era 0,97 en la semana 6. ¿Habrá subido o bajado?
+
+[Abrir: la nave industrial, semana 10](https://josemagalan.github.io/project-control-lab/#v=es&lang=es&p=decoupled&at=10){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Ha bajado a 0,80. El DPI es 0,76 y casi no se ha movido desde el principio. El SPI(t) acaba viendo el retraso cuando ya no queda trabajo caro que lo tape. El DPI estaba por debajo de 0,8 desde la segunda semana; el SPI(t) no baja de 0,9 hasta la novena.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-tiempo-eleccion title="Ejercicio · Interpreta la diferencia"}
+En la semana 8 de un proyecto, SPI(t) = 0,82 y DPI = 0,98. ¿Qué tipo de actividades van tarde? ¿Qué mirarías después?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Van tarde actividades caras que pesan poco en duración, es decir, caras y cortas: por ejemplo, el montaje de un equipo. Lo siguiente es ver si están en el camino crítico y si el dinero no ganado se debe a que no se han hecho o a que falta aceptarlas.
+</details>
+::::
+
+## Resumen {.unnumbered #resumen}
+
+- La programación ganada busca en el plan cuándo debía estar hecho lo que hoy está hecho.
+- SV(t) = ES − AT da el retraso en semanas. SPI(t) = ES/AT no vuelve a 1 al terminar tarde.
+- SPI(t) sigue pesando las actividades por su coste. Si pocas concentran el presupuesto, puede ocultar un retraso.
+- La duración ganada pesa por la duración. También puede engañar, porque durar más no es ser más importante.
+- Comparar SPI(t) y DPI informa más que elegir uno.
+
+**Puedes seguir cuando** sepas obtener ES a partir de una tabla de valores planificados y explicar con un ejemplo qué ve el DPI que no ve el SPI(t).
+
+Para seguir el recorrido básico, continúa en el capítulo [](#sec-proyectar){.capitulo}: ya sabemos cómo va, falta saber cómo acabará.
+
+## Ampliaciones [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas} {#sec-tiempo-ampliaciones}
+
+**Diez años después.** @lipke2013 hace balance de la programación ganada. Recoge estudios favorables, entre ellos simulaciones y datos de 64 proyectos de defensa, y admite límites: las previsiones empeoran en redes con muchas ramas en paralelo, y las paradas del trabajo distorsionan los índices en proyectos cortos. Es el balance de su propio autor, y conviene leerlo como tal.
+
+**Otra «duración ganada».** Antes de la EDM ya existía un método llamado *earned duration*, el de Jacob, que multiplica AT por el SPI. Hereda los problemas del SPI. El portal lo incluye en el módulo de duración ganada para compararlo.
+
+**El avance en la propuesta original.** @khamooshi2014 miden el avance de una actividad con tiempo: lo que lleva entre lo que lleva más lo que se estima que falta. Una actividad que lleva 3 semanas y necesita otras 2 va al 60 %. Aquí, como en el portal, se usa el mismo porcentaje de avance que en el valor ganado, para que las diferencias entre los métodos no vengan del dato. Los autores distinguen además dos índices: EDI = TED / TPD, que compara cantidades de trabajo como el SPI y también acaba en 1, y DPI, que no.
+
+**Dos significados de ES.** En los libros de redes, ES suele ser *earliest start*, el comienzo temprano de una actividad. Aquí ES es siempre la programación ganada, y el comienzo temprano se escribe con palabras.
+
+::: {.callout-note .mas-portal title="Más en el portal"}
+- En **Práctica** puedes elegir solo ejercicios de programación ganada o de duración ganada.
+:::
+
+## Referencias del capítulo {.unnumbered #referencias}
+
+::: {.referencias-capitulo #refs}
+:::

@@ -1,0 +1,232 @@
+# Decidir y cambiar {#sec-decidir}
+
+**Portal:** módulo [Decidir](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es){target="_blank"}
+
+::: {.callout-warning .objetivos title="Objetivos del capítulo"}
+Al terminar el recorrido básico de este capítulo podrás:
+
+- pasar de una señal a una causa antes de proponer una acción;
+- elegir qué actividad acortar para recuperar plazo al menor coste;
+- valorar un cambio de alcance en trabajo, plazo y coste a la vez;
+- distinguir un cambio aprobado de un arreglo que oculta la desviación;
+- decir cuándo está justificado rehacer la línea base.
+:::
+
+## De la señal a la acción [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-decidir-senal}
+
+Un CPI de 0,80 es una señal, no un diagnóstico. No dice si el taller trabaja mal, si se presupuestó de menos o si alguien ha imputado una factura donde no era. Cada causa pide una acción distinta, y aplicar la equivocada cuesta dinero.
+
+La figura -@fig-decidir-flujo resume las preguntas que conviene hacerse, en este orden. Las primeras son las más baratas de responder.
+
+![De la señal a la decisión. Las preguntas baratas van antes. Figura propia, generada con `figuras/08-figuras.py`.](figuras/08-decision.svg){#fig-decidir-flujo fig-alt="Cuatro preguntas en columna. ¿El dato es correcto? Si no, corregir la medición. ¿El trabajo es el que se aprobó? Si no, tramitar el cambio. ¿Afecta a la entrega o al coste final? Si no, vigilar. ¿Compensa actuar? Si no, aceptar y comunicar la nueva previsión. Si la respuesta a todo es sí, actuar y comprobar el efecto en el siguiente control."}
+
+Cada salida lleva a algo diferente:
+
+- **Corregir la medición.** El avance estaba mal declarado o el gasto, mal imputado. Se corrige el dato y se explica.
+- **Tramitar el cambio.** Se está haciendo trabajo que nadie había aprobado. No es una desviación, sino otro alcance.
+- **Vigilar.** Hay holgura o colchón. Se anota qué tendría que pasar para actuar.
+- **Aceptar.** Corregirlo cuesta más que el problema. Se comunica la nueva previsión.
+- **Actuar.** Se cambia algo del trabajo que falta, y en el siguiente control se comprueba si ha servido.
+
+Vigilar y aceptar son decisiones. **No hacer nada sin decirlo no lo es.**
+
+::: {.callout-tip .ejemplo #ejemplo-decidir-senal title="Ejemplo reproducible · La nave, semana 4"}
+**Datos.** CPI = 0,80. El sobrecoste es de 600 € en la cimentación, terminada, y de 2.400 € en el taller, al 60 %.
+
+**Predice.** ¿Sobre cuál de los dos se puede actuar? ¿Cuánto dinero está todavía en juego en el taller, si sigue igual?
+
+[Abrir: la nave, semana 4, por actividades](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=nave&at=4){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Solo sobre el taller. Ha ganado 9.000 € y ha gastado 11.400, así que cada euro de trabajo le cuesta 1,27. Le quedan 6.000 € por ganar, que a ese ritmo costarían 7.600: hay 1.600 € en juego. Una medida que cueste 2.000 € no compensa, aunque funcione.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-decidir-senal title="Ejercicio · ¿Qué salida corresponde?"}
+Di a qué salida de la figura lleva cada caso.
+
+1. Una actividad con tres semanas de margen va una semana tarde.
+2. El equipo ha añadido una función que pidió el cliente por teléfono.
+3. Una actividad lleva seis semanas al 90 %.
+4. Recuperar dos días costaría 8.000 €. El contrato no tiene penalización y el cliente puede esperar.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+1. Vigilar. 2. Tramitar el cambio. 3. Comprobar el dato: probablemente el porcentaje no se basa en nada verificable. 4. Aceptar y comunicar la nueva fecha.
+</details>
+::::
+
+## Dónde acortar [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-decidir-acortar}
+
+Si hay que recuperar plazo, la pregunta no es qué va peor, sino **qué se puede acortar todavía y cuánto cuesta**. Una actividad es buena candidata si cumple tres condiciones: no ha terminado, está en el camino crítico de lo que falta y acortarla cuesta menos que el retraso.
+
+En el laboratorio del portal, la cimentación de la nave se retrasa una semana y el proyecto acabará en la 10. Cada actividad se puede acortar una semana pagando un extra:
+
+| Se acorta | Coste extra | En la semana 2 | En la semana 4 | En la semana 6 |
+|:---|--:|:-:|:-:|:-:|
+| A · Cimentación | 1.500 € | acaba en la **9** | ya terminó | ya terminó |
+| B · Estructura | 2.000 € | acaba en la **9** | acaba en la **9** | acaba en la **9** |
+| C · Fabricación | 800 € | sigue en la 10 | casi terminada | ya terminó |
+| D · Montaje | 2.500 € | acaba en la **9** | acaba en la **9** | acaba en la **9** |
+
+: Qué se consigue al acortar cada actividad según cuándo se decide. {#tbl-decidir-acortar}
+
+Dos cosas saltan a la vista. La opción más barata, la fabricación, no sirve de nada: tiene holgura. Y **las opciones caducan**: en la semana 2 recuperar el plazo cuesta 1.500 €; en la 4, 2.000 €, y en la 8 solo queda el montaje, por 2.500 €. Una semana sin medir también tiene un precio.
+
+Al decidir, hay que mirar el efecto en las tres dimensiones. Acortar la estructura recupera el plazo, pero sube el coste previsto en 2.000 €. Y puede afectar a la calidad, que ningún índice registra.
+
+::: {.callout-tip .ejemplo #ejemplo-decidir-acortar title="Ejemplo reproducible · El laboratorio"}
+**Datos.** La cimentación ha perdido una semana y estamos en la semana 4.
+
+**Predice.** El cliente cobra 1.800 € por cada semana de retraso. ¿Acortarías la estructura?
+
+[Abrir: el laboratorio de decisiones, semana 4](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=1&s=0&xat=4&cp=nave&h=approved){.abrir target="_blank"}
+
+Prueba cada actividad y cambia la semana.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Mirando solo el dinero, no: acortar la estructura cuesta 2.000 € y el retraso, 1.800. En la semana 2 sí habría compensado, acortando la cimentación por 1.500 €. La misma penalización lleva a decisiones distintas según cuándo se sepa.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-decidir-acortar title="Ejercicio · Dos semanas"}
+En la semana 4, el proyecto acabará en la 10 y hay que entregar en la 8. ¿Basta con acortar la estructura y el montaje una semana cada uno? ¿Cuánto cuesta? ¿Qué pasa con la fabricación, que en el plan termina en la semana 5?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+La estructura terminaría en la semana 7 en lugar de la 8, y el montaje, de una semana, en la 8. Se llega, por 4.500 €. La fabricación sigue teniendo margen, porque el montaje no empieza hasta la semana 7. Cada vez que se acorta una rama, hay que comprobar que otra no se haya vuelto crítica.
+</details>
+::::
+
+::: {.callout-note .en-app title="En el portal · Decidir"}
+[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=2&s=1&xat=3&cp=electrona&h=silent){.explorar target="_blank"}
+
+- Con dos semanas de retraso en la cimentación, ¿hasta qué semana se puede recuperar todavía una?
+- En el apartado 2, compara las tres formas de tratar el cambio en Electrona. ¿Qué filas cambian y cuáles no?
+:::
+
+## El cliente pide algo más [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-decidir-cambio}
+
+En la semana 4, el cliente de la nave pide una puerta de carga. Son una semana de trabajo y 3.000 €, después de la estructura y antes del montaje. «Total, es una puerta.»
+
+Un cambio de **alcance** es a la vez un cambio de **coste** y de **plazo**. Aquí es donde más se nota que el control debe ser integrado. La puerta está en el camino crítico, así que el final previsto pasa de la semana 10 a la **11**. Quien valore solo los 3.000 € dará un precio equivocado.
+
+Hay tres maneras de tratarlo:
+
+| | Antes | Hacerlo sin decirlo | Aprobar el cambio | Copiar la realidad en el plan |
+|:---|--:|--:|--:|--:|
+| Presupuesto (BAC) | 28.000 € | 28.000 € | **31.000 €** | **34.000 €** |
+| Duración del plan | 9 | 9 | **10** | **11** |
+| CPI | 0,80 | 0,80 | 0,80 | **1,00** |
+| SPI(t) | 0,75 | 0,75 | 0,75 | **1,00** |
+| Coste final previsto | 31.000 € | 34.000 € | 34.000 € | 34.000 € |
+| Final previsto | 10 | 11 | 11 | 11 |
+
+: La misma petición, tratada de tres formas. {#tbl-decidir-cambio}
+
+- **Hacerlo sin decirlo.** Es lo más cómodo hoy. Pero esos 3.000 € costarán dinero sin ganar valor, y en los informes parecerá que el equipo trabaja mal. Muchos cambios pequeños tratados así hunden un proyecto. Se conoce como *scope creep*, la corrupción gradual del alcance.
+- **Aprobar el cambio.** El plan incluye el trabajo nuevo **desde hoy**. El presupuesto sube 3.000 € y la duración, una semana. El CPI y el SPI(t) no se mueven, porque lo ya hecho se sigue comparando con lo que se había prometido.
+- **Copiar la realidad en el plan.** Aprovechando el cambio, se pone como presupuesto lo que se cree que va a costar todo. Los índices valen 1. El proyecto costará y durará lo mismo. Es la **línea base de goma** del capítulo [](#sec-como){.capitulo}.
+
+Las dos últimas filas son la prueba: las tres opciones cuestan lo mismo y acaban igual de tarde. **Solo una deja ver por qué.**
+
+::: {.callout-tip .ejemplo #ejemplo-decidir-cambio title="Ejemplo reproducible · Una puerta de carga"}
+**Datos.** La nave en la semana 4 y la petición de la puerta.
+
+**Predice.** Si el cambio se aprueba, ¿el CPI subirá, bajará o seguirá igual?
+
+[Abrir: el cambio en la nave](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=1&s=0&xat=4&cp=nave&h=approved){.abrir target="_blank"}
+
+Está en el apartado 2. Prueba las tres opciones.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Seguirá igual, en 0,80. Aprobar un cambio modifica el futuro del plan, no el pasado. Si al aprobar un cambio los índices mejoran de golpe, hay que preguntar qué más se ha cambiado.
+</details>
+:::
+
+Un procedimiento mínimo de control de cambios cabe en cinco preguntas: ¿qué se pide y por qué?, ¿qué trabajo añade o quita?, ¿cómo afecta al plazo, al coste y a lo demás?, ¿quién lo aprueba?, ¿dónde queda escrito? La guía de la GAO pide llevar un registro de los cambios de la línea base [@gao2020]. La razón es práctica: dentro de seis meses alguien preguntará de dónde salen esos 3.000 €.
+
+:::: {.callout-note .ejercicio #ejercicio-decidir-cambio title="Ejercicio · Un cambio que quita"}
+En la semana 4, el cliente renuncia a una parte de los acabados: el montaje costará 1.000 € menos y durará lo mismo. ¿Cuánto valen el nuevo BAC, el CPI y el coste final previsto, si lo que falta cuesta lo presupuestado?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+BAC = 27.000 €. El CPI sigue en 0,80. EAC = 15.000 + (27.000 − 12.000) = 30.000 €. El sobrecoste previsto sigue siendo de 3.000 €. Decir «hemos recortado el sobrecoste a 2.000 €» comparando 30.000 con los 28.000 de antes sería mezclar un cambio con una mejora.
+</details>
+::::
+
+## ¿Cuándo rehacer la línea base? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-decidir-rehacer}
+
+Un plan muy alejado de la realidad deja de servir para dirigir. Si la entrega era en junio, estamos en octubre y todo sale en rojo, los índices ya no distinguen una semana buena de una mala. Entonces puede tener sentido hacer una línea base nueva, y no solo por un cambio de alcance.
+
+No es una trampa si se cumplen cuatro condiciones:
+
+1. **Se reconoce la desviación.** El informe dice cuánto se ha perdido respecto al plan anterior.
+2. **Lo aprueba quien aprobó el primero**, no quien ejecuta.
+3. **El plan nuevo es realista**: se ha vuelto a estimar el trabajo pendiente, no se ha repartido lo que sobra.
+4. **Se conserva la línea base anterior.** Al terminar, el proyecto se compara con la nueva y con la primera.
+
+Es distinto rehacer una vez con motivo que hacerlo cada trimestre. Un proyecto con siete líneas base ha ido siempre según el plan y ha terminado años tarde.
+
+Hay otra trampa parecida y más discreta: usar el dinero de reserva para tapar sobrecostes. Según la GAO, la reserva de gestión queda fuera de la línea base y no es para compensar variaciones [@gao2020]. Si se usa para cubrir trabajo nuevo, se documenta y entra en el plan. Si se usa para que el CPI parezca mejor, es otra línea base de goma.
+
+::: {.callout-tip .ejemplo #ejemplo-decidir-rehacer title="Ejemplo reproducible · Todo en verde"}
+**Datos.** Electrona, día 10, cuando el cliente pide un ensayo de calidad.
+
+**Predice.** Si se copia la realidad en el plan, ¿cuánto valdrán los índices? ¿En qué día acabará el proyecto?
+
+[Abrir: una línea base de goma en Electrona](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=1&s=0&xat=4&cp=electrona&h=rubber){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Todos los índices valen 1,00 y el proyecto acaba el día 21, después de la fecha prometida, el 20. Un panel completamente verde describe un proyecto que incumple el contrato.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-decidir-rehacer title="Ejercicio · Detecta la goma"}
+Te entregan los informes de seis meses. ¿Qué tres cosas buscarías para saber si alguien ha movido la línea base para mejorar los índices?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Por ejemplo: si el BAC o la fecha final cambian sin un cambio de alcance registrado; si los valores planificados de meses **pasados** son distintos en dos informes; y si los índices mejoran de golpe sin que mejore el trabajo de esa semana.
+</details>
+::::
+
+## Resumen {.unnumbered #resumen}
+
+- Una señal no es una causa. Antes de actuar hay que comprobar el dato, el alcance y el efecto en el final.
+- Vigilar y aceptar son decisiones, si se toman y se comunican.
+- Para recuperar plazo se acorta lo que está en el camino crítico, no lo más barato ni lo que va peor. Las opciones caducan.
+- Un cambio de alcance se valora a la vez en trabajo, plazo y coste, y se aprueba antes de hacerlo.
+- Un cambio aprobado no mueve los índices de lo ya hecho.
+- Una línea base nueva es legítima si reconoce la desviación, la aprueba quien corresponde y conserva la anterior.
+
+**Puedes seguir cuando** sepas explicar por qué, al aprobar un cambio, el CPI debe quedarse como estaba.
+
+Para terminar el recorrido básico, el capítulo [](#sec-electrona){.capitulo} aplica todo lo anterior a un proyecto completo.
+
+## Ampliaciones [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas} {#sec-decidir-ampliaciones}
+
+**Acortar con método.** La relación entre el coste y la duración de cada actividad, y el procedimiento para acortar un proyecto entero al menor coste, están en [*Proyectos a la vista*](https://josemagalan.github.io/project-network-lab-book/).
+
+**Cuánto control es suficiente.** Medir también cuesta. Una revisión diaria de un proyecto de un año gasta más de lo que ahorra, y una trimestral llega siempre tarde. @rozenes2006 revisan la literatura sobre control de proyectos, y es un buen punto de partida para esta cuestión. @willems2015 clasifican los artículos sobre control y valor ganado y señalan huecos: incluir la incertidumbre, comprobar los métodos con muchos proyectos y estudiar qué acciones correctivas funcionan.
+
+::: {.callout-note .mas-portal title="Más en el portal"}
+- El apartado **Antes de decidir** reúne cinco preguntas para llevar a una reunión de seguimiento.
+:::
+
+## Referencias del capítulo {.unnumbered #referencias}
+
+::: {.referencias-capitulo #refs}
+:::

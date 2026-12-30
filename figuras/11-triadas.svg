@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="380" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<line x1="60.0" y1="310.0" x2="365.0" y2="310.0" stroke="#e6e4de" stroke-width="1" />
+<text x="52.0" y="314.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0</text>
+<line x1="60.0" y1="252.3" x2="365.0" y2="252.3" stroke="#e6e4de" stroke-width="1" />
+<text x="52.0" y="256.3" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">3</text>
+<line x1="60.0" y1="194.6" x2="365.0" y2="194.6" stroke="#e6e4de" stroke-width="1" />
+<text x="52.0" y="198.6" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">6</text>
+<line x1="60.0" y1="136.9" x2="365.0" y2="136.9" stroke="#e6e4de" stroke-width="1" />
+<text x="52.0" y="140.9" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">9</text>
+<line x1="60.0" y1="79.2" x2="365.0" y2="79.2" stroke="#e6e4de" stroke-width="1" />
+<text x="52.0" y="83.2" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">12</text>
+<text x="60.0" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">0 %</text>
+<text x="136.2" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">25 %</text>
+<text x="212.5" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">50 %</text>
+<text x="288.8" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">75 %</text>
+<text x="365.0" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">100 %</text>
+<line x1="60.0" y1="310.0" x2="365.0" y2="310.0" stroke="#5c5c63" stroke-width="1" />
+<text x="212.5" y="348.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Trabajo hecho (EV / BAC)</text>
+<text x="14.0" y="46.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400"></text>
+<text x="60.0" y="34.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="600">Tiempo (semanas)</text>
+<polygon points="60.0,310.0 75.2,301.9 90.5,293.8 105.8,285.6 121.0,277.5 136.2,269.4 151.5,261.3 166.8,253.2 182.0,245.4 197.2,237.9 212.5,230.8 227.8,223.6 243.0,216.5 258.2,209.4 273.5,202.3 288.8,192.4 304.0,173.6 319.2,151.9 334.5,136.3 349.8,121.4 365.0,106.3 365.0,137.7 349.8,151.8 334.5,165.8 319.2,180.7 304.0,197.4 288.8,212.3 273.5,221.7 258.2,227.9 243.0,233.8 227.8,239.6 212.5,245.6 197.2,251.8 182.0,258.1 166.8,264.6 151.5,271.1 136.2,277.6 121.0,284.1 105.8,290.6 90.5,297.0 75.2,303.5 60.0,310.0" fill="#cfe1f5"/>
+<polyline points="60.0,310.0 92.7,290.8 125.4,271.5 158.0,252.3 190.7,233.1 236.5,213.8 282.2,194.6 295.3,175.4 308.4,156.2 321.4,136.9 343.2,117.7 365.0,98.5" fill="none" stroke="#e34948" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="92.7" cy="290.8" r="3" fill="#e34948"/>
+<circle cx="125.4" cy="271.5" r="3" fill="#e34948"/>
+<circle cx="158.0" cy="252.3" r="3" fill="#e34948"/>
+<circle cx="190.7" cy="233.1" r="3" fill="#e34948"/>
+<circle cx="236.5" cy="213.8" r="3" fill="#e34948"/>
+<circle cx="282.2" cy="194.6" r="3" fill="#e34948"/>
+<circle cx="295.3" cy="175.4" r="3" fill="#e34948"/>
+<circle cx="308.4" cy="156.2" r="3" fill="#e34948"/>
+<circle cx="321.4" cy="136.9" r="3" fill="#e34948"/>
+<circle cx="343.2" cy="117.7" r="3" fill="#e34948"/>
+<circle cx="365.0" cy="98.5" r="3" fill="#e34948"/>
+<text x="358.9" y="241.1" font-size="13" fill="#2a78d6" text-anchor="end" font-weight="600">Banda del 80 %</text>
+<text x="197.2" y="133.1" font-size="13" fill="#e34948" text-anchor="middle" font-weight="600">La nave</text>
+<line x1="435.0" y1="310.0" x2="740.0" y2="310.0" stroke="#e6e4de" stroke-width="1" />
+<text x="427.0" y="314.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0</text>
+<line x1="435.0" y1="242.4" x2="740.0" y2="242.4" stroke="#e6e4de" stroke-width="1" />
+<text x="427.0" y="246.4" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">10</text>
+<line x1="435.0" y1="174.9" x2="740.0" y2="174.9" stroke="#e6e4de" stroke-width="1" />
+<text x="427.0" y="178.9" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">20</text>
+<line x1="435.0" y1="107.3" x2="740.0" y2="107.3" stroke="#e6e4de" stroke-width="1" />
+<text x="427.0" y="111.3" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">30</text>
+<text x="435.0" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">0 %</text>
+<text x="511.2" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">25 %</text>
+<text x="587.5" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">50 %</text>
+<text x="663.8" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">75 %</text>
+<text x="740.0" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">100 %</text>
+<line x1="435.0" y1="310.0" x2="740.0" y2="310.0" stroke="#5c5c63" stroke-width="1" />
+<text x="587.5" y="348.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Trabajo hecho (EV / BAC)</text>
+<text x="389.0" y="46.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400"></text>
+<text x="435.0" y="34.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="600">Coste (miles de euros)</text>
+<polygon points="435.0,310.0 450.2,298.6 465.5,287.2 480.8,275.7 496.0,264.3 511.2,252.9 526.5,241.5 541.8,230.1 557.0,218.7 572.2,207.3 587.5,196.1 602.8,184.8 618.0,173.6 633.2,162.3 648.5,151.0 663.8,139.7 679.0,128.5 694.2,117.7 709.5,107.1 724.8,96.9 740.0,86.3 740.0,122.1 724.8,132.0 709.5,142.0 694.2,152.0 679.0,161.9 663.8,171.8 648.5,181.6 633.2,191.0 618.0,200.2 602.8,209.5 587.5,218.8 572.2,228.0 557.0,237.2 541.8,246.3 526.5,255.4 511.2,264.5 496.0,273.6 480.8,282.7 465.5,291.8 450.2,300.9 435.0,310.0" fill="#cfe1f5"/>
+<polyline points="435.0,310.0 467.7,284.7 500.4,259.3 533.0,234.0 565.7,208.6 611.5,177.4 657.2,146.2 670.3,137.3 683.4,128.4 696.4,119.5 718.2,105.3 740.0,91.1" fill="none" stroke="#e34948" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="467.7" cy="284.7" r="3" fill="#e34948"/>
+<circle cx="500.4" cy="259.3" r="3" fill="#e34948"/>
+<circle cx="533.0" cy="234.0" r="3" fill="#e34948"/>
+<circle cx="565.7" cy="208.6" r="3" fill="#e34948"/>
+<circle cx="611.5" cy="177.4" r="3" fill="#e34948"/>
+<circle cx="657.2" cy="146.2" r="3" fill="#e34948"/>
+<circle cx="670.3" cy="137.3" r="3" fill="#e34948"/>
+<circle cx="683.4" cy="128.4" r="3" fill="#e34948"/>
+<circle cx="696.4" cy="119.5" r="3" fill="#e34948"/>
+<circle cx="718.2" cy="105.3" r="3" fill="#e34948"/>
+<circle cx="740.0" cy="91.1" r="3" fill="#e34948"/>
+<text x="733.9" y="234.9" font-size="13" fill="#2a78d6" text-anchor="end" font-weight="600">Banda del 80 %</text>
+<text x="572.2" y="124.2" font-size="13" fill="#e34948" text-anchor="middle" font-weight="600">La nave</text>
+</svg>

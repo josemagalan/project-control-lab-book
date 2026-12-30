@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="300" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<rect x="20" y="24" width="170" height="74" rx="9" fill="#fdecec" stroke="#e34948" stroke-width="2.5"/>
+<text x="105.0" y="48.0" font-size="15" fill="#1c1c1f" text-anchor="middle" font-weight="700">Cimentación</text>
+<text x="105.0" y="67.0" font-size="12.5" fill="#5c5c63" text-anchor="middle" font-weight="400">3 semanas · 3.000 €</text>
+<text x="105.0" y="86.0" font-size="12.5" fill="#e34948" text-anchor="middle" font-weight="600">2 semanas tarde</text>
+<rect x="270" y="24" width="170" height="74" rx="9" fill="#fdecec" stroke="#e34948" stroke-width="2.5"/>
+<text x="355.0" y="48.0" font-size="15" fill="#1c1c1f" text-anchor="middle" font-weight="700">Estructura</text>
+<text x="355.0" y="67.0" font-size="12.5" fill="#5c5c63" text-anchor="middle" font-weight="400">4 semanas · 6.000 €</text>
+<text x="355.0" y="86.0" font-size="12.5" fill="#5c5c63" text-anchor="middle" font-weight="600">tiene que esperar</text>
+<rect x="560" y="74" width="170" height="74" rx="9" fill="#fdecec" stroke="#e34948" stroke-width="2.5"/>
+<text x="645.0" y="98.0" font-size="15" fill="#1c1c1f" text-anchor="middle" font-weight="700">Montaje</text>
+<text x="645.0" y="117.0" font-size="12.5" fill="#5c5c63" text-anchor="middle" font-weight="400">2 semanas · 4.000 €</text>
+<text x="645.0" y="136.0" font-size="12.5" fill="#5c5c63" text-anchor="middle" font-weight="600">tiene que esperar</text>
+<rect x="145" y="134" width="170" height="74" rx="9" fill="#f3f2ee" stroke="#8a8984" stroke-width="1.5"/>
+<text x="230.0" y="158.0" font-size="15" fill="#1c1c1f" text-anchor="middle" font-weight="700">Fabricación</text>
+<text x="230.0" y="177.0" font-size="12.5" fill="#5c5c63" text-anchor="middle" font-weight="400">5 semanas · 15.000 €</text>
+<text x="230.0" y="196.0" font-size="12.5" fill="#1f8a5b" text-anchor="middle" font-weight="600">1 semana antes</text>
+<line x1="192.0" y1="61.0" x2="267.0" y2="61.0" stroke="#e34948" stroke-width="3" marker-end="url(#fr)"/>
+<line x1="442.0" y1="61.0" x2="557.0" y2="100.0" stroke="#e34948" stroke-width="3" marker-end="url(#fr)"/>
+<line x1="317.0" y1="171.0" x2="557.0" y2="126.0" stroke="#8a8984" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="232" width="350" height="48" rx="9" fill="#e6f4ec" stroke="#1f8a5b" stroke-width="1.5"/>
+<text x="195.0" y="262.0" font-size="14.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">Semana 4: SPI(t) = 1,05, parece adelantado</text>
+<rect x="390" y="232" width="350" height="48" rx="9" fill="#fdecec" stroke="#e34948" stroke-width="1.5"/>
+<text x="565.0" y="262.0" font-size="14.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">Acabará en la semana 11, no en la 9</text>
+</svg>

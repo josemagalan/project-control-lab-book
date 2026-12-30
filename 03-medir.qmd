@@ -1,0 +1,258 @@
+# Medir lo hecho {#sec-medir}
+
+**Portal:** módulo [Medir el avance](https://josemagalan.github.io/project-control-lab/#v=measure&lang=es){target="_blank"}
+
+::: {.callout-warning .objetivos title="Objetivos del capítulo"}
+Al terminar el recorrido básico de este capítulo podrás:
+
+- explicar por qué «está al 90 %» no es un dato hasta saber cómo se ha medido;
+- aplicar las reglas de porcentaje, 0/100, 50/50 e hitos, y elegir una para cada tipo de trabajo;
+- calcular cómo cambia el diagnóstico al cambiar la regla;
+- detectar cuándo el gasto y el avance no corresponden a la misma fecha;
+- separar el esfuerzo continuo del resto del trabajo.
+:::
+
+## El 90 % que no termina nunca [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-medir-problema}
+
+Lunes: «El programa está al 90 %». Lunes siguiente: «Al 90 %, ha salido un detalle». Tres semanas después: «Casi, al 95 %».
+
+Nadie miente. Quien informa calcula cuánto ha trabajado, no cuánto le queda, y lo que queda suele ser lo que no había visto. Mientras el avance sea una impresión, tenderá a crecer deprisa al principio y a pararse al final.
+
+En el control integrado esto es grave, porque **el valor ganado es el presupuesto multiplicado por ese porcentaje**. El presupuesto sale del plan. El gasto sale de la contabilidad. El porcentaje sale, demasiadas veces, de una conversación. Y todos los índices del libro dependen de él.
+
+::: {.callout-tip .ejemplo #ejemplo-medir-problema title="Ejemplo reproducible · Veinte puntos de optimismo"}
+**Datos.** La reforma de una oficina, al final de la semana 5. Hay dos actividades en curso: instalaciones, al 25 %, y tabiquería, al 20 %. Se han gastado 10.249 €.
+
+**Predice.** Si quien informa añade 20 puntos a cada una, ¿el proyecto parecerá caro o barato?
+
+[Abrir: el informe optimista](https://josemagalan.github.io/project-control-lab/#v=measure&lang=es&ex=late&at=5&r=pct&op=20&le=20){.abrir target="_blank"}
+
+Mira el apartado 3.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Con el avance real, el valor ganado es de 9.450 € por 10.249 € gastados: 0,92 € de trabajo por cada euro. Con los 20 puntos, sube a 12.450 € y el índice, a 1,21. El proyecto pasa de caro a barato sin que haya cambiado nada en la obra.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-medir-problema title="Ejercicio · La cuenta sale más tarde"}
+Un paquete de 10.000 € avanza un 20 % real cada semana, pero durante las tres primeras se informa de un 30 % semanal. En la cuarta se descubre el error y se informa del avance real. ¿Cuánto valor parece ganarse cada semana?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Se informa de 30, 60 y 90 % y, en la cuarta semana, del 80 % real. El valor ganado por semana parece ser 3.000, 3.000, 3.000 y **−1.000 €**. El trabajo ha ido igual todas las semanas. El valor ganado negativo es la corrección de los tres informes anteriores.
+</details>
+::::
+
+## Cinco reglas para el mismo trabajo [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-medir-reglas}
+
+La solución no es pedir sinceridad, sino acordar antes **qué se podrá comprobar**. Las reglas más usadas son estas:
+
+| Regla | Cuánto se gana | Cuándo conviene |
+|:---|---|---|
+| **0/100** | Nada hasta terminar | Paquetes que empiezan y acaban en el mismo periodo, como recibir un material |
+| **50/50** (o 25/75) | Una parte al empezar y el resto al terminar | Paquetes de uno o dos periodos |
+| **Hitos ponderados** | Una parte en cada hito comprobable | Paquetes largos con resultados intermedios |
+| **Medición física** | Unidades hechas entre unidades totales | Trabajo que se cuenta: metros, planos, piezas |
+| **Porcentaje estimado** | Lo que estime quien lo hace | Solo si hay un criterio escrito que lo respalde |
+
+: Reglas para medir el avance. Las recomendaciones de duración siguen la guía de la GAO [@gao2020]. {#tbl-medir-reglas}
+
+Las tres primeras no preguntan «¿cuánto llevas?», sino «¿has empezado?, ¿has terminado?, ¿has pasado este hito?». Son preguntas con una respuesta que otra persona puede verificar.
+
+Ninguna regla es neutral. El ejemplo siguiente aplica varias al mismo trabajo. Para aislar su efecto, el portal deja fijo el valor planificado. En un proyecto real, la regla se aplica igual al plan y al avance.
+
+::: {.callout-tip .ejemplo #ejemplo-medir-reglas title="Ejemplo reproducible · Un trabajo, varios diagnósticos"}
+**Datos.** La reforma, otra vez al final de la semana 5. Diseño (4.000 €) y demolición (2.000 €) están terminados. Instalaciones (9.000 €) va al 25 % y tabiquería (6.000 €), al 20 %. El resto no ha empezado. Gasto, 10.249 €.
+
+**Predice.** Calcula el valor ganado con 0/100 y con 50/50. ¿Con cuál sale mejor el proyecto?
+
+[Abrir: la reforma con cinco reglas](https://josemagalan.github.io/project-control-lab/#v=measure&lang=es&ex=late&at=5&r=r50&op=0&le=20){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+| Regla | Valor ganado | Valor por euro gastado (CPI) |
+|:---|--:|--:|
+| Porcentaje completado | 9.450 € | 0,92 |
+| 0/100 | 6.000 € | 0,59 |
+| 25/75 | 9.750 € | 0,95 |
+| 50/50 | 13.500 € | 1,32 |
+| Hitos cada 25 % | 8.250 € | 0,80 |
+
+Con 0/100 solo cuentan las dos terminadas. Con 50/50, las dos en curso ganan la mitad de su presupuesto, aunque lleven una cuarta parte del trabajo. El proyecto parece un desastre o una ganga según la regla.
+</details>
+:::
+
+¿Significa esto que el valor ganado no sirve? No. Significa dos cosas:
+
+- **La regla se elige antes de empezar y se mantiene.** Si no cambia, la evolución de los índices es comparable de una semana a otra.
+- **Cuanto más cortos son los paquetes, menos importa la regla.** Las cinco coinciden en lo terminado y en lo no empezado. Solo discrepan en lo que está a medias.
+
+:::: {.callout-note .ejercicio #ejercicio-medir-reglas title="Ejercicio · Elige la regla"}
+Elige una regla para cada paquete y justifícala: a) recibir 40 ventanas ya fabricadas; b) tender 12 km de cable en dos meses; c) redactar un proyecto técnico en diez semanas; d) pintar una sala en cuatro días, con control semanal.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+- a) 0/100: el material está o no está.
+- b) Medición física: kilómetros tendidos entre 12.
+- c) Hitos ponderados: por ejemplo, borrador, revisión y versión aprobada, con pesos acordados antes.
+- d) 0/100 o 50/50: cabe en un periodo de control.
+</details>
+::::
+
+::: {.callout-note .en-app title="En el portal · Medir el avance"}
+[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=measure&lang=es&ex=nave&at=4&r=ms&op=0&le=20){.explorar target="_blank"}
+
+- En la nave, semana 4, ¿qué regla castiga más a la fabricación, que está al 60 %? ¿Por qué el valor ganado es tan bajo?
+- Busca una semana de la reforma en la que las cinco reglas den lo mismo. ¿Qué tiene de especial?
+- ¿Con qué regla es más fácil mejorar el informe sin trabajar más?
+:::
+
+## El gasto también se mide [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-medir-gasto}
+
+El coste real parece un dato firme, porque sale de la contabilidad. Pero la contabilidad y el proyecto tienen relojes distintos. La factura del taller puede llegar un mes después del trabajo, y un anticipo puede pagarse un mes antes.
+
+La regla es sencilla: **el coste real debe ser el del trabajo que se ha contado como hecho**, en la misma fecha de corte. No importa si está pagado. Importa si se ha consumido.
+
+Veamos qué ocurre si no se cumple. En la obra 3, el trabajo hecho en la semana 4 vale 12.000 € y ha costado 15.000 €. Supón que faltan 3.000 € de una factura del taller que aún no ha llegado. La contabilidad dirá 12.000 €:
+
+$$
+\text{valor por euro gastado} = \frac{12.000}{12.000} = 1{,}00 \qquad \text{en lugar de} \qquad \frac{12.000}{15.000} = 0{,}80
+$$
+
+El sobrecoste no ha desaparecido: aparecerá de golpe en el informe siguiente.
+
+Los tres errores habituales son:
+
+- **Fechas distintas:** el avance es del viernes y el gasto, del último cierre de mes.
+- **Gasto comprometido por gasto real:** se anota un pedido entero al firmarlo, aunque el material no haya llegado.
+- **Coste en el paquete equivocado:** el total está bien, pero un paquete parece caro y otro barato.
+
+::: {.callout-tip .ejemplo #ejemplo-medir-gasto title="Ejemplo reproducible · La factura que no ha llegado"}
+**Datos.** El plan de la nave, con 12.000 € de trabajo hecho y 12.000 € anotados en la contabilidad.
+
+**Predice.** ¿Qué diagnóstico dará el portal? ¿Y cuando llegue la factura de 3.000 €?
+
+[Abrir: la obra 3 sin la factura](https://josemagalan.github.io/project-control-lab/#v=start&lang=es&o=3&ev=12000&ac=12000&n=1){.abrir target="_blank"}
+
+En el apartado 3, sube después el gasto real a 15.000 €.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Sin la factura, el retraso se ve (faltan 4.500 € de trabajo) y el coste parece perfecto. Al anotarla, aparecen los 3.000 € de sobrecoste. Si la factura llega en la semana 6, el informe de esa semana echará la culpa a la semana equivocada.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-medir-gasto title="Ejercicio · Un anticipo"}
+El primer día se paga al taller un anticipo de 6.000 €. Al final de la semana 1, el taller ha hecho el 15 % de la fabricación (15.000 € de presupuesto), que le ha costado 2.850 €. ¿Qué coste real anotas? ¿Qué pasaría si anotaras el anticipo?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Se anotan 2.850 €, el coste del trabajo hecho. El valor ganado es 15.000 · 15 % = 2.250 €, y el valor por euro, 2.250 / 2.850 = 0,79. Con el anticipo saldría 2.250 / 6.000 = 0,38: una alarma falsa, porque los 3.150 € restantes son trabajo que el taller aún debe.
+</details>
+::::
+
+## El trabajo que siempre va al día [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-medir-continuo}
+
+Dirigir la obra, vigilarla o atender al cliente no produce una entrega. Dura lo que dura el proyecto. Se llama **esfuerzo continuo** (*level of effort*) y gana valor por el simple paso del tiempo: si se planificaron 500 € semanales de dirección, cada semana se ganan 500 €.
+
+Por definición, su valor ganado es siempre igual al planificado. **Nunca va tarde**, aunque el proyecto esté parado. El problema aparece cuando se suma al resto: tira de los índices hacia 1.
+
+::: {.callout-tip .ejemplo #ejemplo-medir-continuo title="Ejemplo reproducible · Un retraso diluido"}
+**Datos.** La reforma en la semana 5, a la que se añade una partida de dirección igual al 40 % del presupuesto. Se supone que cuesta justo lo previsto.
+
+**Predice.** El proyecto llevaba hecho el 63 % de lo previsto para esa fecha. ¿Subirá o bajará ese porcentaje?
+
+[Abrir: la reforma con esfuerzo continuo](https://josemagalan.github.io/project-control-lab/#v=measure&lang=es&ex=late&at=5&r=pct&op=0&le=40){.abrir target="_blank"}
+
+Mira el apartado 4.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Sube del 63 al 74 % y el valor por euro, de 0,92 a 0,95. La obra va igual de tarde. Los 6.000 € de dirección que se suman al plan y al valor ganado han diluido el retraso.
+</details>
+:::
+
+La solución es doble: usar esta categoría solo para lo que de verdad no tiene entregables y mostrar sus cifras aparte. La GAO sugiere revisar con atención los proyectos en los que supera el 15 % del presupuesto, sin tratarlo como un límite estricto [@gao2020].
+
+:::: {.callout-note .ejercicio #ejercicio-medir-continuo title="Ejercicio · ¿Es esfuerzo continuo?"}
+¿Cuáles de estos trabajos lo son? a) seguridad de la obra; b) formar a 60 personas en seis meses; c) coordinar a los proveedores; d) revisar 200 planos.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Lo son a) y c): no hay un resultado que se pueda contar. En b) y d) sí lo hay, personas formadas y planos revisados, y conviene medirlos. Llamarlos «esfuerzo continuo» escondería un retraso.
+</details>
+::::
+
+## La regla también es un incentivo [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-medir-incentivos}
+
+Lo que se mide se persigue. Si a un equipo se le evalúa por el valor ganado, buscará la forma más barata de ganarlo, y cada regla ofrece una:
+
+- con **50/50**, empezar muchas actividades y terminar pocas;
+- con **0/100**, dejar para luego las largas y hacer primero las cortas;
+- con **hitos**, cumplir el hito de forma y dejar el trabajo difícil para después;
+- con **porcentaje**, informar de lo que se espera oír.
+
+Además, todas permiten ganar valor **fuera de orden**: hacer lo caro y fácil antes que lo crítico. El valor ganado no distingue qué trabajo se hace. Lo veremos en el capítulo [](#sec-localizar){.capitulo}.
+
+También queda fuera la **calidad**. Una estructura mal soldada gana el mismo valor que una buena hasta que alguien la rechaza. Por eso el criterio para dar un paquete por terminado debe incluir que se haya aceptado, no solo que se haya hecho. Si después hay que rehacerlo, se descuenta el valor ganado y se deja escrito por qué.
+
+::: {.callout-tip .ejemplo #ejemplo-medir-incentivos title="Ejemplo reproducible · Empezar no es avanzar"}
+**Datos.** Electrona, al final del día 5, con la regla 50/50. Hay tres fabricaciones en curso: Y, al 13 %; Z, al 60 %, y X, al 11 %.
+
+**Predice.** ¿Cuánto valor ganan de más Y y X respecto a su avance real?
+
+[Abrir: Electrona con 50/50](https://josemagalan.github.io/project-control-lab/#v=measure&lang=es&ex=electrona&at=5&r=r50&op=0&le=20){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Y gana 7.000 € con un avance real de 1.750 €, y X, 4.500 € con un avance de 1.000 €. En total, 8.750 € de más. Las dos acaban de empezar. Con paquetes de 6 y 7 días, esta regla no es adecuada.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-medir-incentivos title="Ejercicio · Diseña una regla"}
+Una empresa encarga un informe de 20.000 € en ocho semanas. Propón cuatro hitos con pesos, de forma que cobrar pronto obligue a hacer pronto lo difícil.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Una posibilidad: datos recogidos y validados, 35 %; análisis con resultados revisados, 35 %; borrador completo, 15 %; versión aceptada por el cliente, 15 %. Lo difícil pesa más, cada hito se comprueba y el último depende de que se acepte. Una mala solución sería dar un 40 % por el índice y la introducción.
+</details>
+::::
+
+## Resumen {.unnumbered #resumen}
+
+- El valor ganado depende del avance, y el avance depende de la regla con la que se mide.
+- La regla se acuerda antes de empezar, se adapta al tipo de trabajo y no se cambia.
+- Con paquetes cortos, todas las reglas se parecen.
+- El coste real debe corresponder al trabajo contado como hecho, en la misma fecha.
+- El esfuerzo continuo nunca va tarde. Sumado al resto, esconde retrasos.
+- Terminar incluye que el trabajo se haya aceptado.
+
+**Puedes seguir cuando** sepas decir, para un paquete de tu propia experiencia, qué regla usarías y cómo podría alguien engañarte con ella.
+
+Para seguir el recorrido básico, continúa en el capítulo [](#sec-valor){.capitulo}: con el plan, el avance y el gasto ya se puede calcular.
+
+## Ampliaciones [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas} {#sec-medir-ampliaciones}
+
+**Proyectos ágiles.** En Scrum el alcance se mide en puntos. @sulaiman2006 adaptan el valor ganado a ese marco: el valor planificado sale de las iteraciones previstas y el ganado, de los puntos terminados. Por ejemplo, una versión de 200 puntos, 10 iteraciones y 40.000 €. Tras 4 iteraciones se han terminado 60 puntos y se han gastado 18.000 €. El valor planificado es 40.000 · 4/10 = 16.000 €; el ganado, 40.000 · 60/200 = 12.000 €. Se gana 0,67 por euro y se ha hecho el 75 % de lo previsto. La regla de medición es 0/100: solo cuentan los puntos aceptados.
+
+**Medir cuesta.** Un sistema de medición detallado consume horas de quienes hacen el trabajo. @kim2003 proponen un modelo para implantar el valor ganado que considera el conjunto de condiciones de las que depende, no solo las fórmulas.
+
+::: {.callout-note .mas-portal title="Más en el portal"}
+- En los tres módulos de los métodos, el porcentaje de cada actividad se puede arrastrar sobre el Gantt. Prueba cuánto cambian los índices con 10 puntos de diferencia en la actividad más cara.
+:::
+
+## Referencias del capítulo {.unnumbered #referencias}
+
+::: {.referencias-capitulo #refs}
+:::

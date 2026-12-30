@@ -1,0 +1,246 @@
+---
+numeracion-cajas: correlativa
+---
+
+# Interpretar situaciones {#sec-situaciones}
+
+**Portal:** módulo [Comparativa](https://josemagalan.github.io/project-control-lab/#v=compare&lang=es&p=electrona&at=13){target="_blank"}
+
+::: {.callout-warning .objetivos title="Objetivos del capítulo"}
+Al terminar el recorrido básico de este capítulo podrás:
+
+- leer un conjunto de índices en un orden fijo, sin saltar a la conclusión;
+- proponer varias explicaciones para una misma combinación de índices;
+- decir qué dato pedirías para distinguirlas;
+- reconocer cuándo el problema está en el dato y no en el proyecto.
+:::
+
+Calcular un índice es mecánico. Interpretarlo, no. Este capítulo es una colección de situaciones para practicar. En casi todas hay más de una explicación posible. Lo que se pide no es acertar, sino **decir qué se sabe, qué no se sabe y qué se preguntaría**.
+
+Salvo cuando se indica un proyecto del portal, los datos son inventados para cada situación.
+
+## Cinco preguntas en orden [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-situaciones-orden}
+
+1. **¿Me fío del dato?** ¿Con qué regla se midió el avance? ¿Están todos los costes? ¿Ha cambiado la línea base?
+2. **¿Cuánto nos ha costado lo hecho?** CPI y CV.
+3. **¿Cómo vamos de plazo?** SPI(t) y SV(t), y el DPI si unas pocas actividades dominan el presupuesto. El SPI, solo en la primera mitad.
+4. **¿Dónde está?** Actividad por actividad, y en la red: ¿afecta a la entrega?
+5. **¿Qué consecuencia tiene?** Previsión, comparación con lo comprometido y decisión.
+
+El orden importa. Si falla la primera respuesta, las demás sobran.
+
+::: {.callout-tip .ejemplo #ejemplo-situaciones-orden title="Ejemplo reproducible · Un salto en el SPI"}
+**Datos.** Electrona. Entre los días 12 y 13 el SPI pasa de 0,86 a 0,93.
+
+**Predice.** ¿Se está recuperando? Antes de responder, mira cuánto trabajo preveía el plan para el día 13.
+
+[Abrir: Electrona, día 13](https://josemagalan.github.io/project-control-lab/#v=compare&lang=es&p=electrona&at=13){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+El plan preveía 46.500 € en el día 12 y 47.000 € en el 13: casi nada nuevo. Ese día se ganaron 3.500 €, una cantidad normal. El SPI sube sobre todo porque el plan se tomó un respiro. El SPI(t) también sube, de 0,78 a 0,83, por la misma razón: cuando la curva del plan es casi plana, un poco de trabajo equivale a mucho tiempo. El DPI apenas se mueve, de 0,76 a 0,77.
+</details>
+:::
+
+## Un mapa de combinaciones [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-situaciones-mapa}
+
+La tabla -@tbl-situaciones-mapa cruza el coste y el plazo. La última columna es la importante: son hipótesis para comprobar, no conclusiones.
+
+| Coste | Plazo | Qué se sabe | Explicaciones posibles |
+|:---|:---|---|---|
+| CPI > 1 | SPI(t) > 1 | Más trabajo del previsto, a menor coste | Buen rendimiento; presupuesto y plazos holgados; avance inflado; faltan costes |
+| CPI > 1 | SPI(t) < 1 | Menos trabajo del previsto, a menor coste | Hay menos gente de la prevista; esperas que no cuestan dinero; faltan costes |
+| CPI < 1 | SPI(t) > 1 | Más trabajo del previsto, a mayor coste | Horas extra; más equipo del previsto; se adelantó lo caro |
+| CPI < 1 | SPI(t) < 1 | Menos trabajo del previsto, a mayor coste | Más difícil de lo pensado; repeticiones; presupuesto y plazos cortos |
+| CPI ≈ 1 | SPI(t) ≈ 1 | En conjunto, como el plan | Va bien; un problema tapa a otro; avance calculado a partir del gasto |
+
+: Qué dicen y qué no dicen los dos índices juntos. {#tbl-situaciones-mapa}
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-mapa title="Ejercicio · Dos ahorros distintos"}
+Dos proyectos tienen CPI = 1,12 y SPI(t) = 0,85. En el primero faltan dos personas desde el principio. En el segundo, el proveedor principal no ha enviado sus tres últimas facturas. ¿Qué previsión de coste harías en cada uno?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+En el primero el ahorro por unidad de trabajo puede ser real, pero recuperar el plazo costará dinero: contratar, horas extra o penalizaciones. En el segundo el ahorro no existe. Hay que pedir las facturas, o estimarlas, y volver a calcular antes de prever nada. Los índices eran iguales; la causa, no.
+</details>
+::::
+
+## ¿Falla el proyecto o falla el dato? [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-situaciones-dato}
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-gasto title="Ejercicio · El gasto cuadra"}
+Un informe dice: «Gasto previsto, 80.000 €. Gasto real, 80.000 €. Desviación, 0 €». El trabajo hecho estaba presupuestado en 60.000 €. ¿Cómo va el proyecto?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Mal en coste y en avance. CPI = 60.000 / 80.000 = 0,75 y SPI = 0,75. Se ha gastado lo previsto para hacer tres cuartas partes de lo previsto. La desviación de 0 € compara AC con PV, y esa resta no mide nada útil.
+</details>
+::::
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-caida title="Ejercicio · La caída de un mes"}
+El CPI de cuatro meses seguidos es 1,02; 1,03; 1,02 y 0,84. Los datos acumulados, en euros:
+
+| Mes | 5 | 6 | 7 | 8 |
+|:---|--:|--:|--:|--:|
+| EV | 50.000 | 60.000 | 70.000 | 72.000 |
+| AC | 49.000 | 58.500 | 68.500 | 85.500 |
+
+¿Qué ha pasado en el mes 8? Propón dos explicaciones y di cómo las distinguirías.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Un índice acumulado casi no se mueve, así que un salto así pide mirar solo el último mes: se han ganado 2.000 € y se han gastado 17.000. Primera explicación: el avance estaba inflado y al llegar a las pruebas no crece, aunque se siga trabajando. Segunda: ha entrado de golpe una factura de meses anteriores. Se distinguen con la fecha de los trabajos facturados y con el parte de avance por actividad. Si es la segunda, el CPI de los meses 5 a 7 era falso.
+</details>
+::::
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-noventa title="Ejercicio · Casi terminado"}
+Una actividad de 10.000 € lleva cuatro semanas declarando 80 %, 88 %, 91 % y 93 %. El gasto es de 2.000 € cada semana. ¿Qué te preocupa? ¿Qué pedirías?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Cada semana cuesta lo mismo y rinde menos: 8, 3 y 2 puntos. La última ha costado 2.000 € para ganar 200. Es probable que el porcentaje sea una opinión. Pediría la lista de lo que falta, con entregas comprobables, y una estimación nueva del trabajo restante. Mientras tanto, contaría la actividad con una regla más prudente.
+</details>
+::::
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-arranque title="Ejercicio · Un arranque espléndido"}
+Al 10 % de un proyecto de 52.000 €, EV = 5.200 € y AC = 4.000 €. Alguien calcula 52.000 / 1,30 = 40.000 € y propone gastar el ahorro en otra cosa. ¿Qué le dices?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Que es pronto. Con tan poco trabajo hecho, una sola factura cambia el índice, y lo primero que se hace no suele parecerse a lo que falta. Comprobaría que estén los costes de lo ya ejecutado y daría la previsión como intervalo. Con los 1.200 € de ahorro y el resto a coste presupuestado saldrían 50.800 €, no 40.000.
+</details>
+::::
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-meseta title="Ejercicio · Trabajo gratis"}
+En un mes, EV pasa de 40.000 a 48.000 € y AC se queda en 41.000 €. ¿Es una buena noticia?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Nadie hace 8.000 € de trabajo sin coste. Lo más probable es que falten apuntes: una contrata que factura al final, horas sin cargar. El CPI salta de 0,98 a 1,17 por un motivo contable. También podría haberse reconocido un hito pagado antes. En los dos casos EV y AC no hablan del mismo trabajo en la misma fecha.
+</details>
+::::
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-linea title="Ejercicio · El milagro de abril"}
+En marzo, EV = 90.000 €, PV = 110.000 € y BAC = 200.000 €. En abril, EV = 104.000 €, PV = 104.000 € y BAC = 230.000 €. El informe dice: «Hemos recuperado el retraso». ¿Lo aceptas?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+No. El PV acumulado ha bajado de un mes a otro y el BAC ha subido 30.000 €. Eso solo ocurre si se ha cambiado la línea base. Puede ser legítimo, si se ha aprobado más alcance. Pediría la aprobación, el motivo y los índices de abril calculados también con el plan anterior. Si no hay cambio de alcance, se ha borrado el retraso, no recuperado (capítulo [](#sec-decidir){.capitulo}).
+</details>
+::::
+
+## Cuando los índices no se ponen de acuerdo [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-situaciones-discrepan}
+
+::: {.callout-tip .ejemplo #ejemplo-situaciones-tres title="Ejemplo reproducible · Tres plazos para un proyecto"}
+**Datos.** La nave industrial, semana 9. SPI = 0,97, SPI(t) = 0,88 y DPI = 0,76.
+
+**Predice.** ¿Qué dice cada uno? ¿Cuál enseñarías a quien espera la nave?
+
+[Abrir: la nave industrial, semana 9](https://josemagalan.github.io/project-control-lab/#v=compare&lang=es&p=decoupled&at=9){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+El SPI dice que está hecho casi todo el trabajo previsto, en dinero. Es verdad, y sirve de poco: la semana 9 era la última del plan. El SPI(t) empieza a ver el retraso. El DPI lo ve entero, porque lo que falta es barato y largo. A quien espera la nave le interesa una fecha: con el SPI(t) saldrían 10,2 semanas; con el DPI, unas 12. Terminó en la 12.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-suma title="Ejercicio · Un 1,00 que esconde dos cosas"}
+Un proyecto tiene CPI = 1,00. Por dentro, el diseño tiene EV = 30.000 € y AC = 24.000 €, y la obra, EV = 20.000 € y AC = 26.000 €. El diseño ha terminado y queda mucha obra. ¿Qué previsión harías?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+El diseño rindió a 1,25 y la obra va a 0,77. El 1,00 es una casualidad de la suma. Lo que falta es obra, así que el ritmo que importa es 0,77. Proyectar con el CPI total llevaría a un sobrecoste que hoy nadie anuncia. Los índices agregados se proyectan bien solo si lo que falta se parece a lo hecho.
+</details>
+::::
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-holgura title="Ejercicio · Retraso sin consecuencias, o casi"}
+SPI(t) = 0,92. La única actividad retrasada va una semana tarde y tenía tres de holgura. ¿Hay que actuar?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+La entrega no se mueve: quedan dos semanas de holgura. Conviene avisar a quien trabaja en ella y volver a mirar pronto. Si el retraso sigue creciendo al mismo ritmo, la actividad acabará siendo crítica. Lo que no conviene es gastar dinero en recuperar un plazo que no se ha perdido.
+</details>
+::::
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-barato title="Ejercicio · Barato y tarde"}
+Electrona, día 4: CPI = 1,03 y SPI(t) = 0,82. La previsión de coste con el CPI es de 54.100 €, por debajo de los 56.000 del presupuesto. El proyecto acabó costando 60.371 €. ¿Se podía haber sospechado?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+En parte. El CPI de los primeros días hablaba de materiales y de los primeros días de Z. Fabricar X e Y, lo más caro, no había empezado. Con el retraso acumulado, además, era de esperar que hubiera que pagar por recuperar tiempo o por trabajar con prisas. Una previsión honesta habría dicho: «con lo visto, 54.100; pero aún no hemos empezado lo que más cuesta».
+</details>
+::::
+
+## Del índice a la previsión y a la decisión [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-situaciones-decision}
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-iguales title="Ejercicio · Mismo CPI, distinta urgencia"}
+Dos proyectos de 100.000 € tienen CPI = 0,90. El primero lleva hecho el 15 % y el segundo, el 85 %. Calcula el TCPI de los dos. ¿En cuál se puede hacer más?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Primero: EV = 15.000, AC = 16.667, TCPI = 85.000 / 83.333 = 1,02. Segundo: EV = 85.000, AC = 94.444, TCPI = 15.000 / 5.556 = 2,70. En el primero hay margen para corregir y cumplir el presupuesto. En el segundo, no: toca pedir dinero o reducir alcance. La previsión con el ritmo actual es la misma, 111.111 €, pero la decisión es distinta.
+</details>
+::::
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-tres-eac title="Ejercicio · Tres previsiones, una historia"}
+BAC = 90.000 €, PV = 45.000 €, EV = 36.000 € y AC = 40.000 €. Calcula las tres previsiones de coste habituales y elige una para cada historia: a) una avería que ya está reparada; b) el trabajo es más difícil de lo que se pensó; c) lo mismo, y además hay que cumplir la fecha.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+CPI = 0,90 y SPI = 0,80. a) 40.000 + 54.000 = 94.000 €: la causa no se repetirá. b) 90.000 / 0,90 = 100.000 €: el resto rendirá igual. c) 40.000 + 54.000 / (0,90 · 0,80) = 115.000 €: se añade el precio de recuperar. Las fórmulas no eligen. Lo hace quien conoce la causa.
+</details>
+::::
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-informe title="Ejercicio · El informe completo"}
+Un proyecto de 12 meses y 240.000 €, al final del mes 6: PV = 130.000 €, EV = 104.000 €, AC = 118.000 €. El plan preveía 104.000 € al final del mes 5. El retraso está en una actividad crítica. Hay un colchón de medio mes. Escribe hecho, explicación, consecuencia y petición, en menos de 100 palabras.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+CPI = 0,88, ES = 5, SPI(t) = 0,83. Una posibilidad: «**Hecho.** Vamos un mes por detrás y lo hecho ha costado 14.000 € más de lo presupuestado. **Explicación.** El retraso está en una actividad crítica; estamos confirmando la causa del sobrecoste. **Consecuencia.** Al ritmo actual, la obra duraría algo más de 14 meses y costaría unos 272.000 €. El colchón cubre medio mes. **Petición.** Decidir esta semana si se refuerza esa actividad o se acuerda otra fecha.»
+</details>
+::::
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-comite title="Ejercicio · Cien palabras para el comité"}
+Elige un proyecto del módulo [Comparativa](https://josemagalan.github.io/project-control-lab/#v=compare&lang=es&p=late&at=7){target="_blank"} y una fecha de control. Primero, resume su salud en una frase. Después, escribe un informe de cien palabras para un comité que no conoce las siglas. Intercámbialo con otra persona: ¿puede decidir algo con lo que has escrito?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Para la reforma en la semana 7, la frase podría ser: «Va dos semanas tarde y algo cara, y no se está recuperando». Un buen informe pasa cuatro pruebas: no usa siglas sin explicar, da fechas y euros en lugar de índices, separa lo que se sabe de lo que se supone y termina con una petición.
+</details>
+::::
+
+::: {.callout-note .en-app title="En el portal · Inventa tu situación"}
+[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=nave&at=4){.explorar target="_blank"}
+
+- Cambia el avance y el coste de las actividades hasta conseguir CPI = 1 con un problema grave dentro.
+- Copia el enlace y pásaselo a otra persona. ¿Qué preguntas te hace antes de dar un diagnóstico?
+:::
+
+## Resumen {.unnumbered #resumen}
+
+- Primero el dato, luego el coste y el plazo, después el lugar y por último la consecuencia.
+- Una combinación de índices tiene varias explicaciones. El trabajo consiste en descartarlas.
+- Un salto en un índice acumulado casi siempre habla del dato o del plan. Mira el último periodo por separado.
+- Si dos índices de plazo discrepan, la diferencia dice qué tipo de actividades van tarde.
+- La previsión depende de la causa, y la causa no sale de la fórmula.
+
+**Puedes seguir cuando**, ante un índice malo, lo primero que hagas sea una pregunta y no un diagnóstico.
+
+## Referencias del capítulo {.unnumbered #referencias}
+
+Este capítulo no cita fuentes nuevas. Aplica lo visto en los anteriores.

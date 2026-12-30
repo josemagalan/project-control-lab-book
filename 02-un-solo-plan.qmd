@@ -1,0 +1,273 @@
+# Un solo plan {#sec-plan}
+
+**Portal:** módulo [Línea base](https://josemagalan.github.io/project-control-lab/#v=plan&lang=es){target="_blank"}
+
+::: {.callout-warning .objetivos title="Objetivos del capítulo"}
+Al terminar el recorrido básico de este capítulo podrás:
+
+- descomponer un proyecto en paquetes de trabajo que se puedan medir;
+- unir alcance, plazo y coste en una sola tabla y pasar de ella a la curva S;
+- explicar por qué un mismo proyecto puede parecer adelantado o retrasado según la línea base elegida;
+- distinguir la reserva para contingencias de la reserva de gestión;
+- decir cuándo un plan está listo para servir de línea base.
+:::
+
+## ¿Con qué comparamos? [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-plan-referencia}
+
+En el capítulo [](#sec-como){.capitulo} comparábamos tres obras con «lo previsto». Dimos por bueno que en la semana 4 debían estar hechos 16.500 € de trabajo. ¿De dónde sale ese número, y quién lo ha decidido?
+
+Sale de tres planes que suelen hacer personas distintas:
+
+- el **alcance**, qué hay que entregar;
+- el **cronograma**, cuándo se hace cada parte;
+- el **presupuesto**, cuánto cuesta cada parte.
+
+Si cada uno se organiza a su manera, no se pueden comparar. El presupuesto por tipo de gasto (personal, materiales, alquileres) sirve a la contabilidad, pero no dice cuánto debía costar la cimentación. El cronograma por equipos no dice qué parte de la entrega queda terminada. Para controlar de forma integrada, los tres tienen que hablar de **las mismas piezas**.
+
+Cuando ese plan se aprueba, se convierte en la **línea base**: la versión que sirve de referencia para comparar con lo que ocurre [@pmi2025, guía, p. 47]. La parte de la línea base que mide el rendimiento reparte en el tiempo el presupuesto de todo el trabajo [@gao2020].
+
+::: {.callout-tip .ejemplo #ejemplo-plan-referencia title="Ejemplo reproducible · De la tabla al plan"}
+**Datos.** La nave pequeña: cuatro actividades con su duración, su presupuesto y lo que cada una espera.
+
+**Predice.** ¿Cuánto dura el proyecto? ¿Qué actividad puede retrasarse sin mover el final, y cuántas semanas?
+
+[Abrir: la tabla de la nave](https://josemagalan.github.io/project-control-lab/#v=plan&lang=es&ex=nave&m=early&rc=10&rg=5){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Dura 9 semanas: 3 de cimentación, 4 de estructura y 2 de montaje. La fabricación termina en la semana 5 y nadie la necesita hasta la 7, así que tiene 2 semanas de holgura. Las otras tres son críticas: si una se retrasa, se retrasa el proyecto.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-plan-referencia title="Ejercicio · Dos hojas que no encajan"}
+Una empresa tiene un presupuesto con tres líneas (personal, 12.000 €; materiales, 13.000 €; alquiler de maquinaria, 3.000 €) y un cronograma con las cuatro actividades de la nave. En la semana 4 se han gastado 15.000 €. ¿Qué preguntas del capítulo [](#sec-como){.capitulo} no puede responder?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+No puede decir cuánto vale el trabajo hecho, porque ninguna actividad tiene presupuesto. Sabe que se han gastado 15.000 € y qué actividades van tarde, pero no puede separar el efecto del coste del efecto del avance. Necesita repartir las tres líneas entre las cuatro actividades.
+</details>
+::::
+
+## Descomponer el trabajo [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-plan-edt}
+
+La **estructura de desglose del trabajo** (EDT) divide la entrega en partes cada vez más pequeñas. Las últimas, los **paquetes de trabajo**, son las que se programan, se presupuestan y se miden (figura -@fig-plan-edt).
+
+![La EDT de la nave. Cada paquete lleva su presupuesto, y los presupuestos se suman hacia arriba. Figura propia, generada con `figuras/02-figuras.py`.](figuras/02-edt.svg){#fig-plan-edt fig-alt="Árbol de tres niveles. Arriba, Nave pequeña, 28.000 euros. Debajo, Obra civil, 9.000; Taller, 15.000, y Montaje, 4.000. De Obra civil cuelgan Cimentación, 3.000, y Estructura, 6.000. De Taller cuelga Fabricación, 15.000. De Montaje cuelga Montaje y acabados, 4.000."}
+
+Dos reglas evitan casi todos los problemas:
+
+1. **Todo el trabajo está, y está una sola vez.** Si la limpieza final no aparece en ningún paquete, costará dinero sin ganar valor. Si aparece en dos, se ganará dos veces.
+2. **Se descompone lo que se entrega, no quién lo hace.** «Cimentación» se puede terminar y comprobar. «Trabajo del equipo de obra», no.
+
+¿De qué tamaño debe ser un paquete? Si es muy grande, pasará meses «en curso» y su avance será una opinión. Si es muy pequeño, medirlo costará más que hacerlo. El tamaño depende de quién lo dirige, del riesgo y de cada cuánto se informa. @raz1998 ofrecen una lista de comprobación para revisar el desglose. Una regla práctica es que un paquete no dure más de dos o tres periodos de control. Así siempre hay alguno terminando.
+
+En proyectos grandes, los paquetes se agrupan en **cuentas de control**: el punto en el que una parte del trabajo se cruza con la persona responsable de ella. Allí se recogen los costes y se explican las desviaciones [@gao2020]. En la nave bastan tres: obra civil, taller y montaje.
+
+::: {.callout-tip .ejemplo #ejemplo-plan-edt title="Ejemplo reproducible · Un paquete demasiado grande"}
+**Datos.** Electrona fabrica el primer lote de un producto con once actividades. Es el caso del capítulo [](#sec-electrona){.capitulo}.
+
+**Predice.** Mira duraciones y presupuestos. ¿Qué actividad partirías antes si el avance se revisa cada dos días?
+
+[Abrir: la tabla de Electrona](https://josemagalan.github.io/project-control-lab/#v=plan&lang=es&ex=electrona&m=early&rc=10&rg=5){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Fabricar Y: dura 7 días, cuesta 14.000 € (la cuarta parte del presupuesto) y es crítica. Entre su comienzo y su final hay tres revisiones en las que solo se sabrá que está «en curso». Se puede partir en fases que terminen en algo comprobable, por ejemplo, piezas cortadas, montadas y probadas. La siguiente candidata es Fabricar X, con 6 días y 9.000 €.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-plan-edt title="Ejercicio · Encuentra los fallos"}
+Alguien propone esta EDT para organizar un congreso: 1) Reservar la sala; 2) Trabajo de la secretaría; 3) Programa e inscripciones; 4) Inscripciones; 5) Atender a los asistentes. ¿Qué cambiarías?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+- «Trabajo de la secretaría» describe a quien trabaja, no lo que se entrega. Hay que repartirlo entre las entregas.
+- «Inscripciones» está dos veces: su coste se contaría dos veces.
+- Falta trabajo: por ejemplo, la difusión, los ponentes y el cierre económico.
+- «Atender a los asistentes» no termina en nada comprobable. Es esfuerzo continuo, y se mide de otra manera (capítulo [](#sec-medir){.capitulo}).
+</details>
+::::
+
+## La curva S [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-plan-curva}
+
+Con la tabla completa, la línea base es una suma. Se reparte el presupuesto de cada actividad entre sus semanas, se suma lo que toca cada semana y se acumula:
+
+| Semana | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|:---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| A · Cimentación | 1.000 | 1.000 | 1.000 | | | | | | |
+| B · Estructura | | | | 1.500 | 1.500 | 1.500 | 1.500 | | |
+| C · Fabricación | 3.000 | 3.000 | 3.000 | 3.000 | 3.000 | | | | |
+| D · Montaje | | | | | | | | 2.000 | 2.000 |
+| **Acumulado (PV)** | 4.000 | 8.000 | 12.000 | **16.500** | 21.000 | 22.500 | 24.000 | 26.000 | 28.000 |
+
+: La línea base de la nave, en euros, si cada actividad empieza lo antes posible. {#tbl-plan-curva}
+
+Ahí están los 16.500 € de la semana 4. El último valor, 28.000 €, es el **presupuesto hasta la conclusión** (*budget at completion*, BAC), y la semana en la que se alcanza, la 9, es la **duración planificada** (PD).
+
+La línea que une los acumulados se llama **curva S** porque en muchos proyectos el ritmo es lento al principio, rápido en el centro y lento al final. La de la nave no tiene esa forma: es más empinada al principio, porque la fabricación es cara y empieza el primer día. Lo que importa de la curva es su pendiente, que dice cuánto trabajo toca cada semana.
+
+Hay dos simplificaciones que conviene tener presentes. La primera: hemos repartido el presupuesto por igual, pero una actividad que compra el material al principio debería llevar más presupuesto en sus primeras semanas. La segunda: la curva S mide **trabajo, no pagos**. Si el taller cobra a 60 días, la caja irá por otro lado.
+
+::: {.callout-tip .ejemplo #ejemplo-plan-curva title="Ejemplo reproducible · Dos líneas base para una obra"}
+**Datos.** La misma nave, con las actividades lo más tarde posible.
+
+**Predice.** El proyecto dura lo mismo. ¿Cuánto valdrá el PV de la semana 4: más, menos o igual que 16.500 €?
+
+[Abrir: la nave, lo más tarde posible](https://josemagalan.github.io/project-control-lab/#v=plan&lang=es&ex=nave&m=late&rc=10&rg=5){.abrir target="_blank"}
+
+Pasa el cursor por la gráfica del apartado 3.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Vale 10.500 €. Solo cambia la fabricación, que se desplaza dos semanas y empieza en la 3: al final de la 4 lleva 2 de sus 5 semanas, 6.000 € en lugar de 12.000 €. Las curvas se separan mientras hay holgura y se juntan al final.
+</details>
+:::
+
+La diferencia tiene consecuencias (figura -@fig-plan-curvas). La obra 3 del capítulo [](#sec-como){.capitulo} había hecho 12.000 € de trabajo. Frente al primer plan, le faltan 4.500 €. Frente al segundo, **va adelantada 1.500 €**. Y en los dos casos la cimentación, que es crítica, ha terminado una semana tarde.
+
+![Dos líneas base del mismo proyecto. El punto es la obra 3 en la semana 4: queda por debajo de una y por encima de la otra. Figura propia, generada con `figuras/02-figuras.py`.](figuras/02-curvas.svg){#fig-plan-curvas fig-alt="Dos curvas acumuladas de 0 a 28.000 euros en 9 semanas. La que empieza lo antes posible vale 16.500 euros en la semana 4 y la que espera lo máximo, 10.500. Un punto en la semana 4 y 12.000 euros queda entre las dos."}
+
+¿Qué línea base es la buena? Depende del plan que de verdad se quiere seguir. Empezar pronto protege la holgura, pero adelanta gasto. Empezar tarde retrasa el gasto y convierte en crítico todo lo que se retrasa. Lo que no vale es elegirla después de ver los resultados.
+
+:::: {.callout-note .ejercicio #ejercicio-plan-curva title="Ejercicio · Un plan intermedio"}
+El taller propone empezar la fabricación una semana más tarde que en el primer plan, en la semana 2.
+
+1. Calcula el PV de las semanas 1 a 4.
+2. ¿Cuál es la holgura que le queda a la fabricación?
+3. Con esta línea base, ¿cómo ve el informe a la obra 3, con 12.000 € de trabajo hecho en la semana 4?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+1. Semana 1, 1.000 €; semana 2, 1.000 + 1.000 + 3.000 = 5.000 €; semana 3, 9.000 €; semana 4, 9.000 + 1.500 + 3.000 = 13.500 €.
+2. Una semana: termina en la 6 y el montaje empieza tras la 7.
+3. Retrasada 1.500 €. Está más cerca del plan, aunque la obra es la misma.
+</details>
+::::
+
+::: {.callout-note .en-app title="En el portal · Línea base"}
+[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=plan&lang=es&ex=nave&m=early&rc=10&rg=5){.explorar target="_blank"}
+
+- Haz que la fabricación dure 8 semanas. ¿Qué pasa con el camino crítico y con las dos curvas?
+- Intenta que la cimentación espere al montaje. ¿Qué avisa el portal?
+- Cambia el presupuesto de la fabricación a 3.000 €. ¿Se separan más o menos las curvas?
+:::
+
+## Las reservas [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-plan-reservas}
+
+Los 28.000 € pagan el trabajo si todo va como se espera. Casi nunca va así. Hay dos reservas, y la diferencia entre ellas es quién las controla y para qué son:
+
+| | Reserva para contingencias | Reserva de gestión |
+|:---|---|---|
+| Para qué | Riesgos identificados: puede llover, puede fallar el proveedor | Trabajo dentro del alcance que nadie previó |
+| Quién la usa | Quien dirige el proyecto | La dirección, con autorización expresa |
+| ¿Está en la línea base? | Sí, según la guía del PMI | No |
+
+: Las dos reservas. {#tbl-plan-reservas}
+
+La guía del PMI incluye la reserva para contingencias en la línea base [@pmi2025, guía, p. 60]. La de la GAO deja fuera de la línea base la reserva de gestión y advierte que no se puede usar para tapar desviaciones que ya se han producido [@gao2020]. Si se gasta en trabajo nuevo, ese trabajo entra en la línea base y el cambio queda registrado.
+
+También el **plazo** tiene reservas. Si el plan termina en la semana 9 y al cliente se le promete la 11, hay un colchón de 2 semanas. Veremos cómo se vigila en el capítulo [](#sec-localizar){.capitulo}.
+
+En los cálculos de este libro, BAC es la suma de los presupuestos de las actividades, sin reservas. Es lo más sencillo para aprender. En un proyecto real hay que decidirlo, escribirlo y no cambiarlo, porque todas las previsiones de coste se comparan con ese número.
+
+::: {.callout-tip .ejemplo #ejemplo-plan-reservas title="Ejemplo reproducible · Cuánto dinero hay de verdad"}
+**Datos.** La nave, con un 10 % para contingencias y un 5 % de gestión. Los porcentajes son solo un ejemplo.
+
+**Predice.** El trabajo acaba costando 32.400 €. ¿Se ha pasado del presupuesto?
+
+[Abrir: las reservas de la nave](https://josemagalan.github.io/project-control-lab/#v=plan&lang=es&ex=nave&m=early&rc=10&rg=5){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+El presupuesto con las dos reservas es de 28.000 + 2.800 + 1.400 = 32.200 €. Con 32.400 € se ha pasado, por 200 €, incluso contando las reservas. Frente al trabajo planificado, el exceso es de 4.400 €. Las dos frases son ciertas y describen cosas distintas: un informe debe decir de cuál habla.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-plan-reservas title="Ejercicio · ¿De qué bolsillo?"}
+¿Qué reserva se usaría en cada caso, si es que se usa alguna?
+
+1. El suelo tiene más agua de lo esperado. El riesgo estaba en el plan.
+2. El cliente pide una puerta de carga que no estaba en el contrato.
+3. Una norma nueva obliga a poner más extintores. Nadie lo había previsto.
+4. La fabricación lleva 3.000 € de sobrecoste porque se trabaja despacio.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+1. Contingencias: es un riesgo identificado.
+2. Ninguna. Es más alcance: se negocia y, si se aprueba, cambian el presupuesto y la línea base (capítulo [](#sec-decidir){.capitulo}).
+3. Gestión, con autorización: es trabajo necesario para el alcance que nadie previó.
+4. Ninguna. Es una desviación de coste y debe verse como tal. Taparla con una reserva la esconde.
+</details>
+::::
+
+## ¿Está listo el plan? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-plan-listo}
+
+Una línea base mala produce alarmas falsas o las esconde. Antes de aprobarla, conviene pasarle estas preguntas:
+
+- **¿Es completa?** ¿Hay algún trabajo que se vaya a pagar y no esté?
+- **¿Es ejecutable?** ¿Hay personas y máquinas para hacer a la vez lo que el plan pone a la vez? Un calendario calculado solo con precedencias no lo comprueba.
+- **¿Es creíble?** ¿Quien hará el trabajo ha dado o aceptado las duraciones?
+- **¿Es medible?** ¿Se sabe, para cada paquete, cómo se decidirá cuánto está hecho?
+- **¿Tiene dueño?** ¿Alguien responde de cada cuenta de control?
+
+Hay dos formas de hacer trampa que no parecen trampas. Una es **adelantar presupuesto**: poner mucho valor en las primeras actividades para que el proyecto gane valor deprisa. Si la cimentación de la nave llevara 8.000 € y el montaje se quedara sin ellos, al terminarla se habría «ganado» un valor que no corresponde al trabajo. La otra es **detallar solo el principio** y dejar el resto en un bloque grande. Es razonable planificar en detalle lo cercano y a grandes rasgos lo lejano, siempre que el bloque se detalle antes de empezarlo y sin cambiar su presupuesto total.
+
+::: {.callout-tip .ejemplo #ejemplo-plan-listo title="Ejemplo reproducible · Presupuesto adelantado"}
+**Datos.** La nave con 7.000 € en la cimentación y 2.000 € en la estructura. El total no cambia.
+
+**Predice.** Al terminar la cimentación, ¿cuánto valor se habrá ganado de más respecto al plan original?
+
+[Abrir: la nave con el presupuesto adelantado](https://josemagalan.github.io/project-control-lab/#v=plan&lang=es&ex=nave&m=early&rc=10&rg=5&t=A_3_7000_-B_4_2000_A-C_5_15000_-D_2_4000_B.C){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+4.000 €. El BAC sigue siendo 28.000 € y la duración, 9 semanas, así que nada llama la atención en el total. Pero si la cimentación cuesta de verdad 3.000 €, el informe mostrará un ahorro de 4.000 € al terminarla y un sobrecoste parecido durante la estructura.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-plan-listo title="Ejercicio · Revisa este plan"}
+Un plan tiene 40 actividades de una semana en los dos primeros meses y una sola actividad, «Desarrollo», de siete meses y el 70 % del presupuesto. Di un problema que tendrá el control en el tercer mes y cómo evitarlo.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+En el tercer mes solo habrá una actividad en curso, y su avance será una estimación a ojo que pesa el 70 % del total. Los índices dependerán de esa opinión. Se evita detallando los dos o tres meses siguientes antes de llegar a ellos, dentro del presupuesto ya aprobado para ese bloque.
+</details>
+::::
+
+## Resumen {.unnumbered #resumen}
+
+- Controlar de forma integrada exige un solo plan en el que alcance, plazo y coste se refieran a las mismas piezas.
+- La EDT descompone la entrega en paquetes que se programan, se presupuestan y se miden.
+- La línea base reparte el presupuesto en el tiempo y lo acumula. Su final da el BAC y la duración planificada.
+- La holgura permite varias líneas base para el mismo proyecto, y el diagnóstico depende de cuál se aprobó.
+- La reserva para contingencias cubre riesgos identificados. La de gestión queda fuera de la línea base. Ninguna sirve para tapar una desviación.
+
+**Puedes seguir cuando** sepas construir a mano la curva S de un proyecto de cuatro actividades y explicar qué pasa con ella si una actividad con holgura empieza más tarde.
+
+Para seguir el recorrido básico, continúa en el capítulo [](#sec-medir){.capitulo}: ya hay con qué comparar, falta saber cuánto se ha hecho.
+
+## Ampliaciones [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas} {#sec-plan-ampliaciones}
+
+**De dónde salen las duraciones.** Este capítulo da por hecha la red de actividades. Cómo se construye, cómo se calculan las holguras y qué ocurre si las duraciones son inciertas o los recursos son limitados se explica en [*Proyectos a la vista*](https://josemagalan.github.io/project-network-lab-book/).
+
+**Un manual que lo une todo.** @vanhoucke2016 trata la programación, el riesgo y el control como partes del mismo problema. Es un buen paso siguiente si quieres más técnica.
+
+::: {.callout-note .mas-portal title="Más en el portal"}
+- El enlace de la página guarda tu tabla: puedes enviar un plan modificado a otra persona.
+- El botón **Seguir este plan en valor ganado** lleva la tabla al módulo siguiente para anotar el avance.
+:::
+
+## Referencias del capítulo {.unnumbered #referencias}
+
+::: {.referencias-capitulo #refs}
+:::

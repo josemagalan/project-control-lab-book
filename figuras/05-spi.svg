@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="360" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<line x1="80.0" y1="300.0" x2="640.0" y2="300.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="304.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0,5</text>
+<line x1="80.0" y1="252.7" x2="640.0" y2="252.7" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="256.7" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0,6</text>
+<line x1="80.0" y1="205.5" x2="640.0" y2="205.5" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="209.5" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0,7</text>
+<line x1="80.0" y1="158.2" x2="640.0" y2="158.2" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="162.2" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0,8</text>
+<line x1="80.0" y1="110.9" x2="640.0" y2="110.9" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="114.9" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0,9</text>
+<line x1="80.0" y1="63.6" x2="640.0" y2="63.6" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="67.6" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">1,0</text>
+<text x="80.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">1</text>
+<text x="126.7" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">2</text>
+<text x="173.3" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">3</text>
+<text x="220.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">4</text>
+<text x="266.7" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">5</text>
+<text x="313.3" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">6</text>
+<text x="360.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">7</text>
+<text x="406.7" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">8</text>
+<text x="453.3" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">9</text>
+<text x="500.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">10</text>
+<text x="546.7" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">11</text>
+<text x="593.3" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">12</text>
+<text x="640.0" y="318.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">13</text>
+<line x1="80.0" y1="300.0" x2="640.0" y2="300.0" stroke="#5c5c63" stroke-width="1" />
+<text x="360.0" y="338.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Semana</text>
+<text x="34.0" y="26.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">Índice</text>
+<line x1="500.0" y1="300.0" x2="500.0" y2="40.0" stroke="#5c5c63" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="494.0" y="46.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">fin del plan</text>
+<line x1="80.0" y1="63.6" x2="640.0" y2="63.6" stroke="#5c5c63" stroke-width="1" />
+<polyline points="80.0,221.2 126.7,221.2 173.3,221.2 220.0,266.2 266.7,238.5 313.3,223.6 360.0,168.3 406.7,138.1 453.3,154.5 500.0,179.2 546.7,152.9 593.3,126.7 640.0,63.6" fill="none" stroke="#8a8984" stroke-width="3" stroke-linejoin="round" />
+<circle cx="640.0" cy="63.6" r="5" fill="#8a8984"/>
+<text x="650.0" y="68.6" font-size="14" fill="#5c5c63" text-anchor="start" font-weight="600">SPI: 1,00</text>
+<polyline points="80.0,221.2 126.7,221.2 173.3,221.2 220.0,181.8 266.7,180.2 313.3,179.2 360.0,178.4 406.7,170.0 453.3,168.7 500.0,173.9 546.7,178.2 593.3,181.8 640.0,172.7" fill="none" stroke="#2a78d6" stroke-width="3" stroke-linejoin="round" />
+<circle cx="640.0" cy="172.7" r="5" fill="#2a78d6"/>
+<text x="650.0" y="177.7" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">SPI(t): 0,77</text>
+</svg>

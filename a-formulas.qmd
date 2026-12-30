@@ -1,0 +1,67 @@
+# Fórmulas y siglas {#sec-formulas}
+
+## Datos de partida {.unnumbered #datos}
+
+| Sigla | En español | Qué es | Nombres antiguos |
+|:--------|:-------------|:----------------------|:----------|
+| PV | Valor planificado | Presupuesto del trabajo que debía estar hecho | BCWS, CPTP |
+| EV | Valor ganado | Presupuesto del trabajo hecho | BCWP, CPTR |
+| AC | Coste real | Lo que ha costado el trabajo hecho | ACWP, CRTR |
+| BAC | Presupuesto al finalizar | El presupuesto de todo el proyecto | |
+| PD | Duración planificada | La duración del plan | SAC |
+| AT | Tiempo transcurrido | La fecha de control, contada desde el comienzo | |
+| ES | Programación ganada | Cuándo preveía el plan tener hecho lo que hoy está hecho | |
+| TPD, TED | Duración planificada y ganada | Suma de las duraciones previstas y ganadas de las actividades | |
+| ED(t) | Duración ganada del proyecto | Cuándo preveía el plan la duración ganada de hoy | |
+
+## Comparar {.unnumbered #comparar}
+
+| | Variación | Índice | Peor de lo previsto |
+|:---|---|---|---|
+| Coste | CV = EV − AC | CPI = EV / AC | CV < 0, CPI < 1 |
+| Avance, en dinero | SV = EV − PV | SPI = EV / PV | SV < 0, SPI < 1 |
+| Avance, en tiempo | SV(t) = ES − AT | SPI(t) = ES / AT | SV(t) < 0, SPI(t) < 1 |
+| Avance, por duración | ED(t) − AT | DPI = ED(t) / AT | DPI < 1 |
+
+Programación ganada, si EV está entre los valores planificados de dos periodos seguidos, *N* y *N* + 1:
+
+$$
+ES = N + \frac{EV - PV_N}{PV_{N+1} - PV_N}
+$$
+
+ED(t) se calcula igual, con TED y TPD en lugar de EV y PV.
+
+## Proyectar {.unnumbered #proyectar}
+
+| | Fórmula | Supone que lo que falta… |
+|:---------|:-------------------|:-----------------|
+| Coste final | EAC = AC + (BAC − EV) | cuesta lo presupuestado |
+| | EAC = BAC / CPI | rinde como hasta ahora |
+| | EAC = AC + (BAC − EV) / (CPI · SPI) | además paga el retraso |
+| Duración final | AT + (PD − ES) | va según el plan |
+| | PD / SPI(t) | va al ritmo actual |
+| | AT + (PD − ED(t)) y PD / DPI | lo mismo, con la duración ganada |
+| Falta por gastar | ETC = EAC − AC | |
+| Desviación al final | VAC = BAC − EAC | |
+| Rendimiento necesario | TCPI = (BAC − EV) / (BAC − AC) | debe rendir así para cumplir el presupuesto |
+
+## Índices de control con riesgo (avanzado) {.unnumbered #control-riesgo}
+
+| Índice | Fórmula | Si es negativo |
+|:---------|:-------------------|:-----------------|
+| Plazo | SCoI = colchón de plazo acumulado + SV(t) | el retraso supera lo que justifica el riesgo |
+| Coste | CCoI = colchón de coste acumulado en ES + CV | el sobrecoste supera lo que justifica el riesgo |
+
+Se explican en el capítulo [](#sec-incertidumbre){.capitulo}.
+
+## Palabras que se usan en este libro {.unnumbered #palabras}
+
+- **Línea base** (*baseline*): el plan aprobado de alcance, plazo y coste con el que se compara.
+- **Fecha de control** (*status date*): el momento en el que se mide.
+- **Esfuerzo continuo** (*level of effort*, LOE): trabajo que acompaña al proyecto y gana valor solo con el paso del tiempo.
+- **Colchón** (*buffer*): tiempo entre el final previsto y la fecha prometida.
+- **Margen**: lo que puede retrasarse todavía una actividad sin mover el final previsto hoy.
+- **Línea base de goma** (*rubber baseline*): la que se mueve para ocultar las desviaciones.
+- **Factor P**: parte del trabajo hecho que sigue el orden del plan.
+
+En los libros de redes, ES suele ser el comienzo temprano (*earliest start*). Aquí es siempre la programación ganada.

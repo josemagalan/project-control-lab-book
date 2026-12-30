@@ -1,0 +1,268 @@
+# Un caso completo: Electrona {#sec-electrona}
+
+**Portal:** módulos [Línea base](https://josemagalan.github.io/project-control-lab/#v=plan&lang=es&ex=electrona&m=early){target="_blank"}, [Localizar el problema](https://josemagalan.github.io/project-control-lab/#v=path&lang=es&ex=electrona&at=10&pa=plan&b=3&d=2&s=1&cat=3&e3=critical&at3=3){target="_blank"} y [Decidir](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=1&s=0&xat=4&cp=electrona&h=approved){target="_blank"}
+
+::: {.callout-warning .objetivos title="Objetivos del capítulo"}
+Al terminar este capítulo podrás:
+
+- recorrer el ciclo de control completo en tres fechas del mismo proyecto;
+- combinar índices, detalle por actividad y red en un solo diagnóstico;
+- valorar una petición del cliente y proponer opciones;
+- redactar un informe de control de una página.
+:::
+
+## El encargo [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-electrona-plan}
+
+Electrona fabrica un equipo a partir de tres componentes, X, Y y Z. Primero ensambla Y con Z, y después añade X. El caso, los nombres y los números son inventados.
+
+| Actividad | Duración (días) | Coste | Después de |
+|:---|--:|--:|---|
+| A · Materiales de X e Y | 3 | 6.000 € | — |
+| B · Puesta a punto | 1 | 1.500 € | — |
+| C · Materiales de Z | 2 | 3.000 € | — |
+| D · Fabricar Y | 7 | 14.000 € | A, B |
+| E · Fabricar Z | 5 | 7.500 € | B, C |
+| F · Fabricar X | 6 | 9.000 € | A, B |
+| G · Transportar X | 1 | 500 € | F |
+| H · Ensamblar YZ | 2 | 5.000 € | D, E |
+| I · Transportar YZ | 1 | 500 € | H |
+| J · Ensamblar XYZ | 3 | 7.500 € | G, I |
+| K · Envasar | 1 | 1.500 € | J |
+
+: El plan de Electrona. {#tbl-electrona-plan}
+
+El plan dura **17 días** y cuesta **56.000 €**. El camino crítico es A → D → H → I → J → K. La empresa ha prometido entregar el **día 20**, así que tiene un colchón de 3 días.
+
+::: {.callout-tip .ejemplo #ejemplo-electrona-plan title="Ejemplo reproducible · La línea base"}
+**Datos.** La tabla anterior, con todo lo antes posible.
+
+**Predice.** ¿Qué ramas tienen holgura? ¿Cuánta tiene la de X?
+
+[Abrir: la línea base de Electrona](https://josemagalan.github.io/project-control-lab/#v=plan&lang=es&ex=electrona&m=early){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+La rama de X (F y G) tiene 3 días de holgura, y la fabricación de Z, otros 3. Las dos podrían retrasarse sin mover el final, y conviene recordarlo cuando lleguen los índices.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-electrona-plan title="Ejercicio · Lo que falta por acordar"}
+Antes del primer día hay que decidir tres cosas que la tabla no dice. ¿Cuáles?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Cómo se medirá el avance de cada actividad (capítulo [](#sec-medir){.capitulo}), cada cuánto se controlará, y quién aprueba los cambios y el uso de las reservas (capítulos [](#sec-plan){.capitulo} y [](#sec-decidir){.capitulo}). Si se deciden después, se decidirán a favor de alguien.
+</details>
+::::
+
+## Día 5: tarde, y parece que sin sobrecoste [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-electrona-dia5}
+
+Los materiales de X e Y han tardado un día más. PV = 22.000 €, EV = 17.750 € y AC = 17.787 €.
+
+**Comparar.** CPI = 1,00, SPI = 0,81 y SPI(t) = 0,83. El coste, perfecto. El plazo, casi un día por detrás.
+
+**Localizar.** El CPI de 1,00 es una media. Por actividades:
+
+| Actividad | EV | AC | CV |
+|:---|--:|--:|--:|
+| A y B, terminadas | 7.500 € | 7.500 € | 0 € |
+| C, terminada | 3.000 € | 2.700 € | +300 € |
+| E · Fabricar Z, 60 % | 4.500 € | 4.275 € | +225 € |
+| D · Fabricar Y, 13 % | 1.750 € | 2.012 € | **−262 €** |
+| F · Fabricar X, 11 % | 1.000 € | 1.300 € | **−300 €** |
+| **Total** | **17.750 €** | **17.787 €** | **−37 €** |
+
+: El coste por actividades, día 5. {#tbl-electrona-dia5}
+
+Lo que va bien ha terminado o casi. **Lo que va mal acaba de empezar**, y son las dos actividades más caras del proyecto. El ahorro no se repetirá, el sobrecoste sí.
+
+Con el plazo pasa algo parecido. La red dice que el proyecto acabará el día 19: un día por los materiales y otro porque Y va más despacio de lo previsto. Se han gastado 2 de los 3 días de colchón con un tercio del trabajo hecho.
+
+**Decidir.** El día 19 está dentro de lo prometido. La decisión es **vigilar, con una condición escrita**: si el final previsto pasa del día 20, se acortará el ensamblaje final. Y se pregunta por qué X e Y salen caras, porque aún se puede hacer algo.
+
+::: {.callout-tip .ejemplo #ejemplo-electrona-dia5 title="Ejemplo reproducible · El CPI que no avisa"}
+**Datos.** Electrona, día 5. Si D y F siguen gastando como hasta ahora, D costará 16.096 € y F, 11.700 €.
+
+**Predice.** BAC / CPI da un coste final de unos 56.100 €. ¿Cuánto da la suma actividad por actividad?
+
+[Abrir: Electrona, día 5](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=electrona&at=5){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+D se pasaría en 2.096 € y F, en 2.700. Con el ahorro de C (300 €) y el de E, que sería de 375 €, el total es 56.000 + 4.796 − 675 = **60.121 €**. El proyecto costó 60.371 €. La previsión global se queda 4.200 € corta y la detallada, 250. Era posible saberlo el quinto día, con los mismos datos.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-electrona-dia5 title="Ejercicio · ¿Tan pronto?"}
+La previsión detallada se apoya en un solo día de trabajo en D y en F. ¿Qué dirías a quien la considere precipitada?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Que tiene razón en desconfiar: con un día, el ritmo puede ser casual. Pero la previsión de 56.100 € se apoya en los mismos datos y además los mezcla con ahorros que no van a repetirse. Lo prudente es dar el intervalo, de 56.100 a 60.100 €, y mirar D y F en el siguiente control.
+</details>
+::::
+
+## Día 10: una petición [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-electrona-dia10}
+
+PV = 41.500 €, EV = 34.500 € y AC = 37.197 €. CPI = 0,93, SPI(t) = 0,77.
+
+**Proyectar.** El coste estará entre 58.700 € (lo que falta, según el plan) y 60.400 € (al ritmo actual). Para el plazo, los índices y la red no coinciden:
+
+| Previsión de la duración | Días |
+|:---|--:|
+| Programación ganada, al ritmo actual | 22,0 |
+| Programación ganada, según el plan | 19,3 |
+| Red actualizada | **19** |
+
+: Tres previsiones el día 10. {#tbl-electrona-plazo}
+
+El SPI(t) de 0,77 mezcla el retraso de Y, que importa, con el de X, que va tres días tarde y aún tiene margen. Por eso promete un final mucho peor que la red. Esta vez el índice agregado no oculta el problema: lo **exagera**.
+
+Y entonces llama el cliente. Quiere un **ensayo de calidad** antes de envasar: 2 días y 3.000 €.
+
+El ensayo va entre el ensamblaje final y el envasado, en pleno camino crítico. El final previsto pasa del 19 al **21**. La fecha prometida es el 20. El colchón que quedaba era de un día, y el ensayo pide dos.
+
+Hay varias respuestas posibles:
+
+| Opción | Final | Coste añadido | Qué supone |
+|:---|:-:|--:|---|
+| Rechazarlo | 19 | 0 € | El cliente se queda sin ensayo |
+| Aceptar y entregar el 21 | 21 | 3.000 € | El cliente acepta un día más |
+| Aceptar y acortar un día el ensamblaje final | 20 | 4.200 € | 1.200 € de horas extra, sin nada de colchón |
+| Decir que sí y ya se verá | 21 | 3.000 € | Incumplir sin avisar |
+
+: Las opciones ante la petición. {#tbl-electrona-opciones}
+
+Las tres primeras son defendibles, y cuál conviene depende del cliente. Lo que no conviene es pagar el cambio con el colchón. **El colchón era para los imprevistos del proyecto, no para las peticiones.** Quien cambia el alcance debe pagar el plazo y el coste que añade.
+
+La recomendación al cliente podría ser: el ensayo cuesta 3.000 € y la entrega pasa al 21; si es imprescindible el 20, cuesta 4.200 €. La decisión es suya, y la toma sabiendo lo que implica.
+
+::: {.callout-tip .ejemplo #ejemplo-electrona-dia10 title="Ejemplo reproducible · Aprobar el ensayo"}
+**Datos.** El cambio aprobado, con entrega el día 21.
+
+**Predice.** ¿Cuánto valen el nuevo presupuesto, la nueva duración del plan y el CPI?
+
+[Abrir: el ensayo de calidad](https://josemagalan.github.io/project-control-lab/#v=decide&lang=es&d=1&s=0&xat=4&cp=electrona&h=approved){.abrir target="_blank"}
+
+Está en el apartado 2.
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+BAC = 59.000 € y duración, 19 días. El CPI sigue en 0,93 y el SPI(t), en 0,77. El coste final previsto pasa de 58.697 a 61.697 €. El retraso anterior y el cambio nuevo quedan separados: los dos días de retraso son nuestros; los dos del ensayo, del cambio.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-electrona-dia10 title="Ejercicio · Una rama que se acerca"}
+La fabricación de X, a su propio ritmo, terminará el día 13. Va cuatro días tarde. ¿Hay que hacer algo antes de aceptar el cambio?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+No es urgente. X se transporta el día 14 y el ensamblaje final empieza después del 15, así que le queda un día de margen. Pero si para recuperar tiempo se acortara la rama de Y en un día, X se volvería crítica, y acortar un segundo día ya no serviría sin acortar también X. Por eso es mejor acortar el ensamblaje final, que está después de las dos.
+</details>
+::::
+
+## Día 14: la recta final [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-electrona-dia14}
+
+El cliente ha oído las condiciones y prefiere **dejar el ensayo** para el siguiente pedido. El proyecto sigue con el plan original, y así lo recoge el portal.
+
+PV = 49.500 €, EV = 46.500 € y AC = 50.871 €. CPI = 0,91, SPI(t) = 0,86. Todo lo fabricado está listo y faltan transportar YZ, el ensamblaje final y el envasado: 9.500 € de trabajo.
+
+¿Qué factor usar para el coste? Las causas del sobrecoste eran la fabricación de X y de Y, y las dos han terminado. No hay razones para esperar que un transporte y un ensamblaje se encarezcan igual. Factor 1: 50.871 + 9.500 = **60.371 €**. Al ritmo del CPI saldrían 61.264 €.
+
+¿Y el plazo? La red mantiene el día 19. Se ha gastado 2/3 del colchón con el 83 % del trabajo hecho.
+
+**Decidir.** Nada que corregir. Se confirma la entrega y se comunica el sobrecoste, unos 4.400 €, un 8 %.
+
+El proyecto terminó el día 19 y costó 60.371 €. Entregó **un día antes de lo prometido y dos después de lo planificado**. Las dos cosas son ciertas, y el SPI(t) final, 17/19 = 0,89, solo cuenta la segunda.
+
+::: {.callout-tip .ejemplo #ejemplo-electrona-dia14 title="Ejemplo reproducible · Mirar atrás"}
+**Datos.** Electrona con todas sus previsiones de duración.
+
+**Predice.** De media, ¿qué supuesto se equivocó menos: que lo que falta iría según el plan o al ritmo actual?
+
+[Abrir: las previsiones de Electrona](https://josemagalan.github.io/project-control-lab/#v=forecast&lang=es&ex=electrona&at=14&f=plan&me=es&err=abs){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Según el plan: 3,4 % de error medio con la programación ganada, frente al 7,4 % al ritmo actual. Los retrasos se concentraron en la primera parte y el final se hizo como estaba previsto. En la reforma ocurría lo contrario.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-electrona-dia14 title="Ejercicio · Para la próxima vez"}
+¿Qué tres datos de este proyecto guardarías para presupuestar el siguiente?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Por ejemplo: que fabricar X costó un 30 % más y duró nueve días en lugar de seis; que fabricar Y costó un 15 % más y duró ocho en lugar de siete; y que los materiales tardaron cuatro días en lugar de tres. Cerrar el proyecto sin anotarlo es pagar dos veces por la misma lección.
+</details>
+::::
+
+## El informe [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-electrona-informe}
+
+Todo lo anterior cabe en una página. Quien dirige la empresa no necesita el SPI(t). Necesita saber **qué va a pasar, por qué y qué se le pide**. Este es el del día 10:
+
+> **Electrona · Control del día 10**
+>
+> **Situación.** Entregaremos el día 19, dentro de lo prometido (20). Costará entre 58.700 y 60.400 €, sobre 56.000 presupuestados.
+>
+> **Por qué.** Los materiales tardaron un día más. Fabricar X e Y está costando más de lo previsto, y esa causa sigue: explica 3.400 € de sobrecoste hasta hoy, compensados en parte con ahorros de unos 700 € en Z.
+>
+> **Qué vigilamos.** Queda un día de colchón. Si Y no termina el día 12, la fecha peligra.
+>
+> **Qué se pide.** El cliente quiere un ensayo de calidad: 3.000 € y entrega el 21, o 4.200 € y entrega el 20. Hay que contestarle antes del día 13.
+>
+> **Anexo.** CPI 0,93 · SPI(t) 0,77 · avance 62 % · detalle por actividades.
+
+Los índices están, pero en el anexo. El informe empieza por el final, separa causas de síntomas y termina con una decisión y una fecha.
+
+::: {.callout-tip .ejemplo #ejemplo-electrona-informe title="Ejemplo reproducible · De dónde sale cada cifra"}
+**Datos.** El informe anterior.
+
+**Predice.** ¿En qué módulo del portal encontrarías cada una de sus cifras?
+
+[Abrir: Electrona, día 10](https://josemagalan.github.io/project-control-lab/#v=evm&lang=es&p=electrona&at=10){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+El coste final y el CPI, en «Valor ganado». La fecha y el margen de cada actividad, en «Localizar el problema». El SPI(t), en «Programación ganada». El efecto del ensayo, en «Decidir». Ningún módulo basta por sí solo.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-electrona-informe title="Ejercicio · Tu informe"}
+Escribe el informe del día 5 con el mismo formato y en menos de 120 palabras. Incluye la previsión de coste detallada.
+
+<details>
+<summary>**Ver una solución posible**</summary>
+
+> **Situación.** Prevemos entregar el día 19, dentro de lo prometido (20). El coste estará entre 56.100 y 60.100 €, sobre 56.000.
+>
+> **Por qué.** Los materiales de X e Y tardaron un día más. Fabricar X e Y va más lento y más caro de lo previsto, pero solo llevamos un día. El total aún no lo refleja, porque hubo ahorros en Z.
+>
+> **Qué vigilamos.** Hemos gastado dos de los tres días de colchón. Si la previsión pasa del día 20, acortaremos el ensamblaje final.
+>
+> **Qué se pide.** Nada por ahora. El día 7 confirmaremos el coste de X e Y.
+</details>
+::::
+
+## Lo que nos llevamos {.unnumbered #resumen}
+
+- El control empieza antes que el proyecto: sin una línea base única y unas reglas de medición acordadas no hay con qué comparar.
+- Los índices dicen que algo pasa. La red y el detalle por actividades dicen dónde. La causa hay que preguntarla.
+- Una previsión es un supuesto sobre lo que falta. Se da con su intervalo y su condición.
+- Un índice agregado puede tapar un problema (la nave con la cimentación tarde) o exagerarlo (Electrona, día 10).
+- Alcance, plazo y coste cambian juntos. Quien decide sobre uno debe ver el efecto en los otros.
+- La línea base se cambia cuando cambia el proyecto, no cuando molesta.
+- Un informe termina con una decisión.
+
+## Referencias del capítulo {.unnumbered #referencias}
+
+Este capítulo no cita fuentes nuevas. Aplica lo visto en los anteriores.

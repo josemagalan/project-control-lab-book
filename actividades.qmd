@@ -1,0 +1,336 @@
+# Índice de actividades {.unnumbered #sec-actividades}
+
+<!-- Archivo generado por filtros/indices.py en cada «quarto render» (pre-render). No lo edites a mano: los cambios se perderían. Para cambiar el contenido, cambia los capítulos; para cambiar el formato, cambia el script. -->
+
+Aquí están todas las cajas de trabajo del libro. Los **ejemplos reproducibles** abren el portal en un estado fijado, de modo que el resultado coincide con el del libro; las cajas **En el portal** proponen explorar sin resultados fijados; los **ejercicios** se resuelven con papel y lápiz. La primera parte las ordena por módulo del portal, para preparar una sesión con un módulo concreto; la segunda, por capítulo. La columna de nivel es la de la sección en la que está la caja.
+
+## Por módulo del portal {.unnumbered #por-pestana}
+
+### ¿Cómo va el proyecto? {.unnumbered #h-start}
+
+3 ejemplos reproducibles, 1 caja «En el portal» y 1 ejercicio.
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 1.1](01-como-va.qmd#ejemplo-como-informe) | El informe de gastos | [1.1](01-como-va.qmd#sec-como-informe) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 1.2](01-como-va.qmd#ejemplo-como-dato) | La obra 3 | [1.2](01-como-va.qmd#sec-como-dato) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 1.2](01-como-va.qmd#ejercicio-como-dato) | Una cuarta obra | [1.2](01-como-va.qmd#sec-como-dato) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](01-como-va.qmd#sec-como-dato) | «Un número, dos causas» | [1.2](01-como-va.qmd#sec-como-dato) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 3.3](03-medir.qmd#ejemplo-medir-gasto) | La factura que no ha llegado | [3.3](03-medir.qmd#sec-medir-gasto) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+
+### Línea base {.unnumbered #h-plan}
+
+6 ejemplos reproducibles y 1 caja «En el portal».
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 2.1](02-un-solo-plan.qmd#ejemplo-plan-referencia) | De la tabla al plan | [2.1](02-un-solo-plan.qmd#sec-plan-referencia) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 2.2](02-un-solo-plan.qmd#ejemplo-plan-edt) | Un paquete demasiado grande | [2.2](02-un-solo-plan.qmd#sec-plan-edt) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 2.3](02-un-solo-plan.qmd#ejemplo-plan-curva) | Dos líneas base para una obra | [2.3](02-un-solo-plan.qmd#sec-plan-curva) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](02-un-solo-plan.qmd#sec-plan-curva) | Exploración libre | [2.3](02-un-solo-plan.qmd#sec-plan-curva) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 2.4](02-un-solo-plan.qmd#ejemplo-plan-reservas) | Cuánto dinero hay de verdad | [2.4](02-un-solo-plan.qmd#sec-plan-reservas) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 2.5](02-un-solo-plan.qmd#ejemplo-plan-listo) | Presupuesto adelantado | [2.5](02-un-solo-plan.qmd#sec-plan-listo) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 9.1](09-electrona.qmd#ejemplo-electrona-plan) | La línea base | [9.1](09-electrona.qmd#sec-electrona-plan) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+
+### Medir {.unnumbered #h-measure}
+
+4 ejemplos reproducibles y 1 caja «En el portal».
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 3.1](03-medir.qmd#ejemplo-medir-problema) | Veinte puntos de optimismo | [3.1](03-medir.qmd#sec-medir-problema) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 3.2](03-medir.qmd#ejemplo-medir-reglas) | Un trabajo, varios diagnósticos | [3.2](03-medir.qmd#sec-medir-reglas) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](03-medir.qmd#sec-medir-reglas) | Exploración libre | [3.2](03-medir.qmd#sec-medir-reglas) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 3.4](03-medir.qmd#ejemplo-medir-continuo) | Un retraso diluido | [3.4](03-medir.qmd#sec-medir-continuo) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 3.5](03-medir.qmd#ejemplo-medir-incentivos) | Empezar no es avanzar | [3.5](03-medir.qmd#sec-medir-incentivos) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+### De los datos a los índices {.unnumbered #h-data}
+
+2 ejemplos reproducibles y 1 caja «En el portal».
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 4.5](04-valor-ganado.qmd#ejemplo-valor-datos) | Tres apuntes sospechosos | [4.5](04-valor-ganado.qmd#sec-valor-datos) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](04-valor-ganado.qmd#sec-valor-datos) | Exploración libre | [4.5](04-valor-ganado.qmd#sec-valor-datos) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 5.5](05-tiempo.qmd#ejemplo-tiempo-datos) | Los sensores del parque | [5.5](05-tiempo.qmd#sec-tiempo-datos) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+
+### Valor ganado {.unnumbered #h-evm}
+
+8 ejemplos reproducibles y 2 cajas «En el portal».
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 4.1](04-valor-ganado.qmd#ejemplo-valor-variaciones) | La nave en la semana 6 | [4.1](04-valor-ganado.qmd#sec-valor-variaciones) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 4.2](04-valor-ganado.qmd#ejemplo-valor-indices) | Un proyecto que va bien | [4.2](04-valor-ganado.qmd#sec-valor-indices) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](04-valor-ganado.qmd#sec-valor-indices) | Exploración libre | [4.2](04-valor-ganado.qmd#sec-valor-indices) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 4.3](04-valor-ganado.qmd#ejemplo-valor-tcpi) | La reforma, a mitad de camino | [4.3](04-valor-ganado.qmd#sec-valor-tcpi) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 4.4](04-valor-ganado.qmd#ejemplo-valor-defecto) | Un SPI que mejora solo | [4.4](04-valor-ganado.qmd#sec-valor-defecto) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 4.6](04-valor-ganado.qmd#ejemplo-valor-informe) | Dónde está el sobrecoste | [4.6](04-valor-ganado.qmd#sec-valor-informe) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 8.1](08-decidir.qmd#ejemplo-decidir-senal) | La nave, semana 4 | [8.1](08-decidir.qmd#sec-decidir-senal) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 9.2](09-electrona.qmd#ejemplo-electrona-dia5) | El CPI que no avisa | [9.2](09-electrona.qmd#sec-electrona-dia5) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 9.5](09-electrona.qmd#ejemplo-electrona-informe) | De dónde sale cada cifra | [9.5](09-electrona.qmd#sec-electrona-informe) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](10-situaciones.qmd#sec-situaciones-decision) | Exploración libre | [10.5](10-situaciones.qmd#sec-situaciones-decision) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+
+### Programación ganada {.unnumbered #h-es}
+
+5 ejemplos reproducibles.
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 5.1](05-tiempo.qmd#ejemplo-tiempo-es) | Un proyecto adelantado | [5.1](05-tiempo.qmd#sec-tiempo-es) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 5.2](05-tiempo.qmd#ejemplo-tiempo-arregla) | El final de la nave | [5.2](05-tiempo.qmd#sec-tiempo-arregla) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 5.3](05-tiempo.qmd#ejemplo-tiempo-coste) | Un 0,97 tranquilizador | [5.3](05-tiempo.qmd#sec-tiempo-coste) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 5.6](05-tiempo.qmd#ejemplo-tiempo-eleccion) | Cuando los dos discrepan | [5.6](05-tiempo.qmd#sec-tiempo-eleccion) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 7.5](07-localizar.qmd#ejemplo-localizar-limites) | El semáforo fijo | [7.5](07-localizar.qmd#sec-localizar-limites) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+### Duración ganada {.unnumbered #h-edm}
+
+1 ejemplo reproducible.
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 5.4](05-tiempo.qmd#ejemplo-tiempo-edm) | La misma semana, sin dinero | [5.4](05-tiempo.qmd#sec-tiempo-edm) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+
+### Comparativa {.unnumbered #h-compare}
+
+2 ejemplos reproducibles, 1 caja «En el portal» y 1 ejercicio.
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [En el portal](05-tiempo.qmd#sec-tiempo-edm) | Exploración libre | [5.4](05-tiempo.qmd#sec-tiempo-edm) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 10.1](10-situaciones.qmd#ejemplo-situaciones-orden) | Un salto en el SPI | [10.1](10-situaciones.qmd#sec-situaciones-orden) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 10.2](10-situaciones.qmd#ejemplo-situaciones-tres) | Tres plazos para un proyecto | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.14](10-situaciones.qmd#ejercicio-situaciones-comite) | Cien palabras para el comité | [10.5](10-situaciones.qmd#sec-situaciones-decision) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+
+### Proyectar {.unnumbered #h-forecast}
+
+5 ejemplos reproducibles y 1 caja «En el portal».
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 6.1](06-proyectar.qmd#ejemplo-proyectar-coste) | ¿Cuál acertó? | [6.1](06-proyectar.qmd#sec-proyectar-coste) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 6.2](06-proyectar.qmd#ejemplo-proyectar-plazo) | Un retraso general | [6.2](06-proyectar.qmd#sec-proyectar-plazo) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 6.3](06-proyectar.qmd#ejemplo-proyectar-abanico) | Fuera del abanico | [6.3](06-proyectar.qmd#sec-proyectar-abanico) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](06-proyectar.qmd#sec-proyectar-abanico) | Exploración libre | [6.3](06-proyectar.qmd#sec-proyectar-abanico) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 6.4](06-proyectar.qmd#ejemplo-proyectar-evidencia) | El sentido del error | [6.4](06-proyectar.qmd#sec-proyectar-evidencia) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 9.4](09-electrona.qmd#ejemplo-electrona-dia14) | Mirar atrás | [9.4](09-electrona.qmd#sec-electrona-dia14) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+
+### Localizar el problema {.unnumbered #h-path}
+
+4 ejemplos reproducibles y 1 caja «En el portal».
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 7.1](07-localizar.qmd#ejemplo-localizar-ceguera) | ¿Cuándo salta la alarma? | [7.1](07-localizar.qmd#sec-localizar-ceguera) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 7.2](07-localizar.qmd#ejemplo-localizar-red) | Dos retrasos en Electrona | [7.2](07-localizar.qmd#sec-localizar-red) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](07-localizar.qmd#sec-localizar-red) | Exploración libre | [7.2](07-localizar.qmd#sec-localizar-red) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 7.3](07-localizar.qmd#ejemplo-localizar-colchon) | El colchón, día a día | [7.3](07-localizar.qmd#sec-localizar-colchon) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 7.4](07-localizar.qmd#ejemplo-localizar-p) | Trabajo adelantado y pendiente | [7.4](07-localizar.qmd#sec-localizar-p) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+### Decidir {.unnumbered #h-decide}
+
+5 ejemplos reproducibles y 1 caja «En el portal».
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 1.4](01-como-va.qmd#ejemplo-como-integrado) | Dónde poner el dinero | [1.4](01-como-va.qmd#sec-como-integrado) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 8.2](08-decidir.qmd#ejemplo-decidir-acortar) | El laboratorio | [8.2](08-decidir.qmd#sec-decidir-acortar) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](08-decidir.qmd#sec-decidir-acortar) | Exploración libre | [8.2](08-decidir.qmd#sec-decidir-acortar) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 8.3](08-decidir.qmd#ejemplo-decidir-cambio) | Una puerta de carga | [8.3](08-decidir.qmd#sec-decidir-cambio) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 8.4](08-decidir.qmd#ejemplo-decidir-rehacer) | Todo en verde | [8.4](08-decidir.qmd#sec-decidir-rehacer) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 9.3](09-electrona.qmd#ejemplo-electrona-dia10) | Aprobar el ensayo | [9.3](09-electrona.qmd#sec-electrona-dia10) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+
+### Control con incertidumbre {.unnumbered #h-risk}
+
+5 ejemplos reproducibles y 1 caja «En el portal».
+
+| Actividad | Título | Sección | Nivel |
+|---|---|:-:|:-:|
+| [Ejemplo 11.1](11-incertidumbre.qmd#ejemplo-incertidumbre-plan) | Si llueve, llueve para todas | [11.1](11-incertidumbre.qmd#sec-incertidumbre-plan) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 11.2](11-incertidumbre.qmd#ejemplo-incertidumbre-banda) | La reforma: ¿qué hay que investigar? | [11.2](11-incertidumbre.qmd#sec-incertidumbre-banda) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 11.3](11-incertidumbre.qmd#ejemplo-incertidumbre-anomalia) | El punto 2 de la figura | [11.3](11-incertidumbre.qmd#sec-incertidumbre-anomalia) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 11.4](11-incertidumbre.qmd#ejemplo-incertidumbre-probabilidad) | Cuando el modelo debe callar | [11.4](11-incertidumbre.qmd#sec-incertidumbre-probabilidad) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 11.5](11-incertidumbre.qmd#ejemplo-incertidumbre-causas) | Electrona, antes de empezar | [11.5](11-incertidumbre.qmd#sec-incertidumbre-causas) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [En el portal](11-incertidumbre.qmd#sec-incertidumbre-limites) | Exploración libre | [11.6](11-incertidumbre.qmd#sec-incertidumbre-limites) | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+## Por capítulo {.unnumbered #por-capitulo}
+
+### 1. ¿Cómo va el proyecto? {.unnumbered #a-cap-1}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 1.1](01-como-va.qmd#ejemplo-como-informe) | El informe de gastos | [1.1](01-como-va.qmd#sec-como-informe) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 1.2](01-como-va.qmd#ejemplo-como-dato) | La obra 3 | [1.2](01-como-va.qmd#sec-como-dato) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 1.2](01-como-va.qmd#ejercicio-como-dato) | Una cuarta obra | [1.2](01-como-va.qmd#sec-como-dato) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](01-como-va.qmd#sec-como-dato) | «Un número, dos causas» | [1.2](01-como-va.qmd#sec-como-dato) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 1.3](01-como-va.qmd#ejercicio-como-fabrica) | ¿Proyecto u operación? | [1.3](01-como-va.qmd#sec-como-fabrica) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 1.4](01-como-va.qmd#ejemplo-como-integrado) | Dónde poner el dinero | [1.4](01-como-va.qmd#sec-como-integrado) | Decidir | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 1.4](01-como-va.qmd#ejercicio-como-integrado) | Dos obras, una fecha | [1.4](01-como-va.qmd#sec-como-integrado) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 1.5](01-como-va.qmd#ejercicio-como-ciclo) | ¿Qué paso falta? | [1.5](01-como-va.qmd#sec-como-ciclo) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+
+### 2. Un solo plan {.unnumbered #a-cap-2}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 2.1](02-un-solo-plan.qmd#ejemplo-plan-referencia) | De la tabla al plan | [2.1](02-un-solo-plan.qmd#sec-plan-referencia) | Línea base | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 2.1](02-un-solo-plan.qmd#ejercicio-plan-referencia) | Dos hojas que no encajan | [2.1](02-un-solo-plan.qmd#sec-plan-referencia) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 2.2](02-un-solo-plan.qmd#ejemplo-plan-edt) | Un paquete demasiado grande | [2.2](02-un-solo-plan.qmd#sec-plan-edt) | Línea base | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 2.2](02-un-solo-plan.qmd#ejercicio-plan-edt) | Encuentra los fallos | [2.2](02-un-solo-plan.qmd#sec-plan-edt) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 2.3](02-un-solo-plan.qmd#ejemplo-plan-curva) | Dos líneas base para una obra | [2.3](02-un-solo-plan.qmd#sec-plan-curva) | Línea base | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 2.3](02-un-solo-plan.qmd#ejercicio-plan-curva) | Un plan intermedio | [2.3](02-un-solo-plan.qmd#sec-plan-curva) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](02-un-solo-plan.qmd#sec-plan-curva) | Exploración libre | [2.3](02-un-solo-plan.qmd#sec-plan-curva) | Línea base | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 2.4](02-un-solo-plan.qmd#ejemplo-plan-reservas) | Cuánto dinero hay de verdad | [2.4](02-un-solo-plan.qmd#sec-plan-reservas) | Línea base | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 2.4](02-un-solo-plan.qmd#ejercicio-plan-reservas) | ¿De qué bolsillo? | [2.4](02-un-solo-plan.qmd#sec-plan-reservas) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 2.5](02-un-solo-plan.qmd#ejemplo-plan-listo) | Presupuesto adelantado | [2.5](02-un-solo-plan.qmd#sec-plan-listo) | Línea base | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 2.5](02-un-solo-plan.qmd#ejercicio-plan-listo) | Revisa este plan | [2.5](02-un-solo-plan.qmd#sec-plan-listo) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+### 3. Medir lo hecho {.unnumbered #a-cap-3}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 3.1](03-medir.qmd#ejemplo-medir-problema) | Veinte puntos de optimismo | [3.1](03-medir.qmd#sec-medir-problema) | Medir | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 3.1](03-medir.qmd#ejercicio-medir-problema) | La cuenta sale más tarde | [3.1](03-medir.qmd#sec-medir-problema) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 3.2](03-medir.qmd#ejemplo-medir-reglas) | Un trabajo, varios diagnósticos | [3.2](03-medir.qmd#sec-medir-reglas) | Medir | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 3.2](03-medir.qmd#ejercicio-medir-reglas) | Elige la regla | [3.2](03-medir.qmd#sec-medir-reglas) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](03-medir.qmd#sec-medir-reglas) | Exploración libre | [3.2](03-medir.qmd#sec-medir-reglas) | Medir | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 3.3](03-medir.qmd#ejemplo-medir-gasto) | La factura que no ha llegado | [3.3](03-medir.qmd#sec-medir-gasto) | ¿Cómo va el proyecto? | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 3.3](03-medir.qmd#ejercicio-medir-gasto) | Un anticipo | [3.3](03-medir.qmd#sec-medir-gasto) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 3.4](03-medir.qmd#ejemplo-medir-continuo) | Un retraso diluido | [3.4](03-medir.qmd#sec-medir-continuo) | Medir | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 3.4](03-medir.qmd#ejercicio-medir-continuo) | ¿Es esfuerzo continuo? | [3.4](03-medir.qmd#sec-medir-continuo) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 3.5](03-medir.qmd#ejemplo-medir-incentivos) | Empezar no es avanzar | [3.5](03-medir.qmd#sec-medir-incentivos) | Medir | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 3.5](03-medir.qmd#ejercicio-medir-incentivos) | Diseña una regla | [3.5](03-medir.qmd#sec-medir-incentivos) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+### 4. Valor ganado {.unnumbered #a-cap-4}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 4.1](04-valor-ganado.qmd#ejemplo-valor-variaciones) | La nave en la semana 6 | [4.1](04-valor-ganado.qmd#sec-valor-variaciones) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 4.1](04-valor-ganado.qmd#ejercicio-valor-variaciones) | Signos | [4.1](04-valor-ganado.qmd#sec-valor-variaciones) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 4.2](04-valor-ganado.qmd#ejemplo-valor-indices) | Un proyecto que va bien | [4.2](04-valor-ganado.qmd#sec-valor-indices) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 4.2](04-valor-ganado.qmd#ejercicio-valor-indices) | Reconstruye los datos | [4.2](04-valor-ganado.qmd#sec-valor-indices) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](04-valor-ganado.qmd#sec-valor-indices) | Exploración libre | [4.2](04-valor-ganado.qmd#sec-valor-indices) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 4.3](04-valor-ganado.qmd#ejemplo-valor-tcpi) | La reforma, a mitad de camino | [4.3](04-valor-ganado.qmd#sec-valor-tcpi) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 4.3](04-valor-ganado.qmd#ejercicio-valor-tcpi) | Un TCPI cómodo | [4.3](04-valor-ganado.qmd#sec-valor-tcpi) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 4.4](04-valor-ganado.qmd#ejemplo-valor-defecto) | Un SPI que mejora solo | [4.4](04-valor-ganado.qmd#sec-valor-defecto) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 4.4](04-valor-ganado.qmd#ejercicio-valor-defecto) | Adivina el final | [4.4](04-valor-ganado.qmd#sec-valor-defecto) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 4.5](04-valor-ganado.qmd#ejemplo-valor-datos) | Tres apuntes sospechosos | [4.5](04-valor-ganado.qmd#sec-valor-datos) | De los datos a los índices | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 4.5](04-valor-ganado.qmd#ejercicio-valor-datos) | Pintar un hotel | [4.5](04-valor-ganado.qmd#sec-valor-datos) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](04-valor-ganado.qmd#sec-valor-datos) | Exploración libre | [4.5](04-valor-ganado.qmd#sec-valor-datos) | De los datos a los índices | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 4.6](04-valor-ganado.qmd#ejemplo-valor-informe) | Dónde está el sobrecoste | [4.6](04-valor-ganado.qmd#sec-valor-informe) | Valor ganado | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 4.6](04-valor-ganado.qmd#ejercicio-valor-informe) | Escribe el informe | [4.6](04-valor-ganado.qmd#sec-valor-informe) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+### 5. El plazo, en tiempo {.unnumbered #a-cap-5}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 5.1](05-tiempo.qmd#ejemplo-tiempo-es) | Un proyecto adelantado | [5.1](05-tiempo.qmd#sec-tiempo-es) | Programación ganada | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 5.1](05-tiempo.qmd#ejercicio-tiempo-es) | Electrona, día 5 | [5.1](05-tiempo.qmd#sec-tiempo-es) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 5.2](05-tiempo.qmd#ejemplo-tiempo-arregla) | El final de la nave | [5.2](05-tiempo.qmd#sec-tiempo-arregla) | Programación ganada | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 5.2](05-tiempo.qmd#ejercicio-tiempo-arregla) | Dos informes finales | [5.2](05-tiempo.qmd#sec-tiempo-arregla) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 5.3](05-tiempo.qmd#ejemplo-tiempo-coste) | Un 0,97 tranquilizador | [5.3](05-tiempo.qmd#sec-tiempo-coste) | Programación ganada | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 5.3](05-tiempo.qmd#ejercicio-tiempo-coste) | Cambia los precios | [5.3](05-tiempo.qmd#sec-tiempo-coste) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 5.4](05-tiempo.qmd#ejemplo-tiempo-edm) | La misma semana, sin dinero | [5.4](05-tiempo.qmd#sec-tiempo-edm) | Duración ganada | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 5.4](05-tiempo.qmd#ejercicio-tiempo-edm) | La nave pequeña | [5.4](05-tiempo.qmd#sec-tiempo-edm) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](05-tiempo.qmd#sec-tiempo-edm) | Exploración libre | [5.4](05-tiempo.qmd#sec-tiempo-edm) | Comparativa | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 5.5](05-tiempo.qmd#ejemplo-tiempo-datos) | Los sensores del parque | [5.5](05-tiempo.qmd#sec-tiempo-datos) | De los datos a los índices | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 5.5](05-tiempo.qmd#ejercicio-tiempo-datos) | La exposición, por duración | [5.5](05-tiempo.qmd#sec-tiempo-datos) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 5.6](05-tiempo.qmd#ejemplo-tiempo-eleccion) | Cuando los dos discrepan | [5.6](05-tiempo.qmd#sec-tiempo-eleccion) | Programación ganada | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 5.6](05-tiempo.qmd#ejercicio-tiempo-eleccion) | Interpreta la diferencia | [5.6](05-tiempo.qmd#sec-tiempo-eleccion) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+### 6. Proyectar {.unnumbered #a-cap-6}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 6.1](06-proyectar.qmd#ejemplo-proyectar-coste) | ¿Cuál acertó? | [6.1](06-proyectar.qmd#sec-proyectar-coste) | Proyectar | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 6.1](06-proyectar.qmd#ejercicio-proyectar-coste) | Tres historias | [6.1](06-proyectar.qmd#sec-proyectar-coste) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 6.2](06-proyectar.qmd#ejemplo-proyectar-plazo) | Un retraso general | [6.2](06-proyectar.qmd#sec-proyectar-plazo) | Proyectar | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 6.2](06-proyectar.qmd#ejercicio-proyectar-plazo) | La causa manda | [6.2](06-proyectar.qmd#sec-proyectar-plazo) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 6.3](06-proyectar.qmd#ejemplo-proyectar-abanico) | Fuera del abanico | [6.3](06-proyectar.qmd#sec-proyectar-abanico) | Proyectar | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 6.3](06-proyectar.qmd#ejercicio-proyectar-abanico) | Reescribe la frase | [6.3](06-proyectar.qmd#sec-proyectar-abanico) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](06-proyectar.qmd#sec-proyectar-abanico) | Exploración libre | [6.3](06-proyectar.qmd#sec-proyectar-abanico) | Proyectar | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 6.4](06-proyectar.qmd#ejemplo-proyectar-evidencia) | El sentido del error | [6.4](06-proyectar.qmd#sec-proyectar-evidencia) | Proyectar | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 6.4](06-proyectar.qmd#ejercicio-proyectar-evidencia) | ¿Es estable? | [6.4](06-proyectar.qmd#sec-proyectar-evidencia) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+### 7. Lo que los índices no ven {.unnumbered #a-cap-7}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 7.1](07-localizar.qmd#ejemplo-localizar-ceguera) | ¿Cuándo salta la alarma? | [7.1](07-localizar.qmd#sec-localizar-ceguera) | Localizar el problema | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 7.1](07-localizar.qmd#ejercicio-localizar-ceguera) | Fabrica un índice engañoso | [7.1](07-localizar.qmd#sec-localizar-ceguera) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 7.2](07-localizar.qmd#ejemplo-localizar-red) | Dos retrasos en Electrona | [7.2](07-localizar.qmd#sec-localizar-red) | Localizar el problema | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 7.2](07-localizar.qmd#ejercicio-localizar-red) | Prioriza | [7.2](07-localizar.qmd#sec-localizar-red) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](07-localizar.qmd#sec-localizar-red) | Exploración libre | [7.2](07-localizar.qmd#sec-localizar-red) | Localizar el problema | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 7.3](07-localizar.qmd#ejemplo-localizar-colchon) | El colchón, día a día | [7.3](07-localizar.qmd#sec-localizar-colchon) | Localizar el problema | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 7.3](07-localizar.qmd#ejercicio-localizar-colchon) | Tres luces | [7.3](07-localizar.qmd#sec-localizar-colchon) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 7.4](07-localizar.qmd#ejemplo-localizar-p) | Trabajo adelantado y pendiente | [7.4](07-localizar.qmd#sec-localizar-p) | Localizar el problema | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 7.4](07-localizar.qmd#ejercicio-localizar-p) | Cuando P = 1 no tranquiliza | [7.4](07-localizar.qmd#sec-localizar-p) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 7.5](07-localizar.qmd#ejemplo-localizar-limites) | El semáforo fijo | [7.5](07-localizar.qmd#sec-localizar-limites) | Programación ganada | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 7.5](07-localizar.qmd#ejercicio-localizar-limites) | Dos errores | [7.5](07-localizar.qmd#sec-localizar-limites) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+### 8. Decidir y cambiar {.unnumbered #a-cap-8}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 8.1](08-decidir.qmd#ejemplo-decidir-senal) | La nave, semana 4 | [8.1](08-decidir.qmd#sec-decidir-senal) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 8.1](08-decidir.qmd#ejercicio-decidir-senal) | ¿Qué salida corresponde? | [8.1](08-decidir.qmd#sec-decidir-senal) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 8.2](08-decidir.qmd#ejemplo-decidir-acortar) | El laboratorio | [8.2](08-decidir.qmd#sec-decidir-acortar) | Decidir | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 8.2](08-decidir.qmd#ejercicio-decidir-acortar) | Dos semanas | [8.2](08-decidir.qmd#sec-decidir-acortar) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](08-decidir.qmd#sec-decidir-acortar) | Exploración libre | [8.2](08-decidir.qmd#sec-decidir-acortar) | Decidir | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 8.3](08-decidir.qmd#ejemplo-decidir-cambio) | Una puerta de carga | [8.3](08-decidir.qmd#sec-decidir-cambio) | Decidir | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 8.3](08-decidir.qmd#ejercicio-decidir-cambio) | Un cambio que quita | [8.3](08-decidir.qmd#sec-decidir-cambio) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 8.4](08-decidir.qmd#ejemplo-decidir-rehacer) | Todo en verde | [8.4](08-decidir.qmd#sec-decidir-rehacer) | Decidir | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 8.4](08-decidir.qmd#ejercicio-decidir-rehacer) | Detecta la goma | [8.4](08-decidir.qmd#sec-decidir-rehacer) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+
+### 9. Un caso completo: Electrona {.unnumbered #a-cap-9}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 9.1](09-electrona.qmd#ejemplo-electrona-plan) | La línea base | [9.1](09-electrona.qmd#sec-electrona-plan) | Línea base | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 9.1](09-electrona.qmd#ejercicio-electrona-plan) | Lo que falta por acordar | [9.1](09-electrona.qmd#sec-electrona-plan) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 9.2](09-electrona.qmd#ejemplo-electrona-dia5) | El CPI que no avisa | [9.2](09-electrona.qmd#sec-electrona-dia5) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 9.2](09-electrona.qmd#ejercicio-electrona-dia5) | ¿Tan pronto? | [9.2](09-electrona.qmd#sec-electrona-dia5) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 9.3](09-electrona.qmd#ejemplo-electrona-dia10) | Aprobar el ensayo | [9.3](09-electrona.qmd#sec-electrona-dia10) | Decidir | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 9.3](09-electrona.qmd#ejercicio-electrona-dia10) | Una rama que se acerca | [9.3](09-electrona.qmd#sec-electrona-dia10) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 9.4](09-electrona.qmd#ejemplo-electrona-dia14) | Mirar atrás | [9.4](09-electrona.qmd#sec-electrona-dia14) | Proyectar | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 9.4](09-electrona.qmd#ejercicio-electrona-dia14) | Para la próxima vez | [9.4](09-electrona.qmd#sec-electrona-dia14) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 9.5](09-electrona.qmd#ejemplo-electrona-informe) | De dónde sale cada cifra | [9.5](09-electrona.qmd#sec-electrona-informe) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 9.5](09-electrona.qmd#ejercicio-electrona-informe) | Tu informe | [9.5](09-electrona.qmd#sec-electrona-informe) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+
+### 10. Interpretar situaciones {.unnumbered #a-cap-10}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 10.1](10-situaciones.qmd#ejemplo-situaciones-orden) | Un salto en el SPI | [10.1](10-situaciones.qmd#sec-situaciones-orden) | Comparativa | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.1](10-situaciones.qmd#ejercicio-situaciones-mapa) | Dos ahorros distintos | [10.2](10-situaciones.qmd#sec-situaciones-mapa) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.2](10-situaciones.qmd#ejercicio-situaciones-gasto) | El gasto cuadra | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.3](10-situaciones.qmd#ejercicio-situaciones-caida) | La caída de un mes | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.4](10-situaciones.qmd#ejercicio-situaciones-noventa) | Casi terminado | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.5](10-situaciones.qmd#ejercicio-situaciones-arranque) | Un arranque espléndido | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.6](10-situaciones.qmd#ejercicio-situaciones-meseta) | Trabajo gratis | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.7](10-situaciones.qmd#ejercicio-situaciones-linea) | El milagro de abril | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejemplo 10.2](10-situaciones.qmd#ejemplo-situaciones-tres) | Tres plazos para un proyecto | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | Comparativa | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.8](10-situaciones.qmd#ejercicio-situaciones-suma) | Un 1,00 que esconde dos cosas | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.9](10-situaciones.qmd#ejercicio-situaciones-holgura) | Retraso sin consecuencias, o casi | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.10](10-situaciones.qmd#ejercicio-situaciones-barato) | Barato y tarde | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.11](10-situaciones.qmd#ejercicio-situaciones-iguales) | Mismo CPI, distinta urgencia | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.12](10-situaciones.qmd#ejercicio-situaciones-tres-eac) | Tres previsiones, una historia | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.13](10-situaciones.qmd#ejercicio-situaciones-informe) | El informe completo | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.14](10-situaciones.qmd#ejercicio-situaciones-comite) | Cien palabras para el comité | [10.5](10-situaciones.qmd#sec-situaciones-decision) | Comparativa | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [En el portal](10-situaciones.qmd#sec-situaciones-decision) | Exploración libre | [10.5](10-situaciones.qmd#sec-situaciones-decision) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
+
+### 11. Control con incertidumbre {.unnumbered #a-cap-11}
+
+| Actividad | Título | Sección | Módulo | Nivel |
+|---|---|:-:|---|:-:|
+| [Ejemplo 11.1](11-incertidumbre.qmd#ejemplo-incertidumbre-plan) | Si llueve, llueve para todas | [11.1](11-incertidumbre.qmd#sec-incertidumbre-plan) | Control con incertidumbre | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 11.1](11-incertidumbre.qmd#ejercicio-incertidumbre-plan) | ¿Qué fecha prometes? | [11.1](11-incertidumbre.qmd#sec-incertidumbre-plan) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 11.2](11-incertidumbre.qmd#ejemplo-incertidumbre-banda) | La reforma: ¿qué hay que investigar? | [11.2](11-incertidumbre.qmd#sec-incertidumbre-banda) | Control con incertidumbre | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 11.2](11-incertidumbre.qmd#ejercicio-incertidumbre-banda) | Dos bandas | [11.2](11-incertidumbre.qmd#sec-incertidumbre-banda) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 11.3](11-incertidumbre.qmd#ejemplo-incertidumbre-anomalia) | El punto 2 de la figura | [11.3](11-incertidumbre.qmd#sec-incertidumbre-anomalia) | Control con incertidumbre | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 11.3](11-incertidumbre.qmd#ejercicio-incertidumbre-anomalia) | El caso contrario | [11.3](11-incertidumbre.qmd#sec-incertidumbre-anomalia) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 11.4](11-incertidumbre.qmd#ejemplo-incertidumbre-probabilidad) | Cuando el modelo debe callar | [11.4](11-incertidumbre.qmd#sec-incertidumbre-probabilidad) | Control con incertidumbre | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 11.4](11-incertidumbre.qmd#ejercicio-incertidumbre-probabilidad) | Un 55 % no es una fecha | [11.4](11-incertidumbre.qmd#sec-incertidumbre-probabilidad) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejemplo 11.5](11-incertidumbre.qmd#ejemplo-incertidumbre-causas) | Electrona, antes de empezar | [11.5](11-incertidumbre.qmd#sec-incertidumbre-causas) | Control con incertidumbre | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 11.5](11-incertidumbre.qmd#ejercicio-incertidumbre-causas) | La actividad que nadie mira | [11.5](11-incertidumbre.qmd#sec-incertidumbre-causas) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 11.6](11-incertidumbre.qmd#ejercicio-incertidumbre-limites) | Llueve para todas | [11.6](11-incertidumbre.qmd#sec-incertidumbre-limites) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [En el portal](11-incertidumbre.qmd#sec-incertidumbre-limites) | Exploración libre | [11.6](11-incertidumbre.qmd#sec-incertidumbre-limites) | Control con incertidumbre | [[A]{.corto}]{.nivel .avanzado .solo-corto} |

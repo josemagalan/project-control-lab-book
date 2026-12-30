@@ -1,0 +1,302 @@
+# Control con incertidumbre {#sec-incertidumbre}
+
+**Portal:** módulo avanzado [Control con incertidumbre](https://josemagalan.github.io/project-control-lab/#v=risk&lang=es&ex=nave&at=4){target="_blank"}
+
+::: {.callout-warning .objetivos title="Objetivos del capítulo"}
+Este capítulo es avanzado y no hace falta para seguir el recorrido básico. Al terminarlo podrás:
+
+- explicar por qué un plan con duraciones únicas suele ser optimista;
+- distinguir una desviación esperable de una que pide investigar;
+- entender por qué hay que mirar el tiempo y el coste a la vez;
+- interpretar una probabilidad de cumplir y decir de qué supuestos depende;
+- separar lo que mueve el plazo de lo que mueve el coste.
+:::
+
+Hasta aquí hemos comparado el proyecto con **un** plan. Pero nadie espera que una actividad prevista en cinco semanas dure exactamente cinco. Si el plan tiene margen de variación, la pregunta deja de ser «¿nos hemos desviado?», porque la respuesta es siempre sí. Pasa a ser **«¿nos hemos desviado más de lo que cabía esperar?»**.
+
+Todo el capítulo usa la nave pequeña y un modelo inventado de su incertidumbre:
+
+- cada actividad dura entre un 15 % menos y un 40 % más de lo previsto, y lo más probable es lo previsto;
+- su coste varía en la misma proporción que su duración, porque casi todo es mano de obra, con un ±5 % adicional;
+- las actividades varían cada una por su cuenta.
+
+Con esas reglas se ejecuta el proyecto miles de veces en el ordenador. Es una **simulación de Monte Carlo**. Las figuras usan 40.000 ejecuciones y el módulo del portal, 10.000, así que alguna cifra puede cambiar un punto o dos. Todas dependen de estos supuestos y no describen ninguna obra real.
+
+## El plan era optimista [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-incertidumbre-plan}
+
+El plan de la nave dura 9 semanas y cuesta 28.000 €. En la simulación (figura -@fig-incertidumbre-duracion):
+
+| | Plan | Media | Cumple el plan | 8 de cada 10 no pasan de |
+|:---|--:|--:|--:|--:|
+| Duración | 9 semanas | 9,8 semanas | 12 % | 10,3 semanas |
+| Coste | 28.000 € | 30.300 € | 12 % | 32.100 € |
+
+: El plan de la nave frente a 40.000 ejecuciones simuladas. {#tbl-incertidumbre-plan}
+
+![Duración de la nave en 40.000 ejecuciones simuladas. Las barras oscuras son las que cumplen el plan. Figura propia, generada con `figuras/11-figuras.py`.](figuras/11-duracion.svg){#fig-incertidumbre-duracion fig-alt="Histograma de la duración simulada, de 8 a 12 semanas, con el máximo cerca de 9,6. Solo queda a la izquierda del plan, 9 semanas, una parte pequeña. Una línea en 10,3 semanas marca el valor que no superan ocho de cada diez ejecuciones."}
+
+Ninguna actividad está mal estimada: cada una dura *lo más probable*. El problema es que hay más sitio para retrasarse que para adelantarse. Al encadenar tres actividades, esos retrasos se suman.
+
+Hay un segundo efecto, que aquí casi no aparece: cuando varios caminos llegan a la vez a una actividad, esta espera al **último**. Con muchas ramas parecidas, algún camino saldrá mal casi siempre. Por eso el cálculo clásico de PERT, que solo mira el camino crítico, tiende a dar fechas optimistas. En los casos que simulan @acebes2014, la probabilidad de terminar en la fecha que da PERT es del 22 %, del 19 % y del 6 %, según la distribución que se suponga.
+
+La consecuencia para el control es práctica. Si se comprometen 9 semanas, lo normal será incumplir, y todos los índices de plazo saldrán en rojo sin que nadie trabaje mal. El colchón y las reservas del capítulo [](#sec-plan){.capitulo} sirven para esto, y la simulación da una forma de calcular su tamaño.
+
+::: {.callout-tip .ejemplo #ejemplo-incertidumbre-plan title="Ejemplo reproducible · Si llueve, llueve para todas"}
+**Datos.** La nave, con «suerte compartida» al 100 %: todas las actividades van bien o mal a la vez.
+
+**Predice.** La media de la duración no cambia. ¿Será más fácil o más difícil cumplir las 9 semanas? ¿Y la fecha que cumplen 8 de cada 10?
+
+[Abrir: la nave, con suerte compartida](https://josemagalan.github.io/project-control-lab/#v=risk&lang=es&ex=nave&at=4&rho=100){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Las dos cosas a la vez. Cumplir el plan pasa del 12 % al 28 %, porque cuando todo va bien, va bien de verdad. Pero la fecha que cumplen 8 de cada 10 empeora: de 10,3 a 10,7 semanas. El proyecto es más incierto, para bien y para mal.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-incertidumbre-plan title="Ejercicio · ¿Qué fecha prometes?"}
+Con los datos de la tabla, el cliente pide una fecha. ¿Qué dirías si llegar tarde cuesta muy poco? ¿Y si hay una penalización alta? ¿Por qué no hay una respuesta técnica única?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Si llegar tarde cuesta poco, puede bastar una fecha cercana a la media, 10 semanas, que se cumple en dos de cada tres simulaciones. Con una penalización alta conviene acercarse a 11, que se cumple en 97 de cada 100. El modelo da la probabilidad de cada fecha. Qué riesgo se acepta lo decide quien paga las consecuencias.
+</details>
+::::
+
+## ¿Nos hemos desviado más de lo esperable? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-incertidumbre-banda}
+
+En el capítulo [](#sec-localizar){.capitulo} pusimos una banda alrededor del SPI(t). Se puede hacer algo mejor: seguir el tiempo y el coste **en función del trabajo hecho**. @acebes2014 describen el proyecto en cada momento con tres números: la parte del trabajo hecha (EV/BAC), el tiempo que ha costado llegar ahí y el dinero que ha costado.
+
+De cada simulación se anota cuándo y con qué coste se llegó al 5 %, al 10 %, al 15 %… Para cada nivel de trabajo queda una banda, y sobre ella se dibuja el proyecto real (figura -@fig-incertidumbre-triadas).
+
+![Tiempo y coste de la nave según el trabajo hecho, frente al 80 % central de las ejecuciones simuladas. Figura propia, generada con `figuras/11-figuras.py`.](figuras/11-triadas.svg){#fig-incertidumbre-triadas fig-alt="Dos gráficas con el trabajo hecho en el eje horizontal. En la del tiempo, la línea de la nave va por encima de la banda casi todo el recorrido. En la del coste va por el borde superior de la banda y termina dentro."}
+
+En la semana 4, la nave tenía hecho el 43 % del trabajo:
+
+| | La nave | 80 % central | Simulaciones por debajo |
+|:---|--:|--:|--:|
+| Semanas para llegar al 43 % | 4,0 | de 2,9 a 3,6 | 99,9 % |
+| Coste para llegar al 43 % | 15.000 € | de 11.600 a 14.500 € | 96 % |
+
+: El estado de la nave en la semana 4, comparado con lo esperable. {#tbl-incertidumbre-banda}
+
+Los índices decían CPI = 0,80 y SPI(t) = 0,75: mal los dos. Las bandas añaden cuánto. El tiempo está fuera de todo lo razonable. El coste es alto, pero algo así ocurre en 4 de cada 100 ejecuciones sin que pase nada especial. Si solo se puede investigar una cosa, que sea el plazo.
+
+Hay otras formas de poner límites. @colin2014 los calculan con cuantiles de la simulación y los usan como un gráfico de control de calidad; en su estudio, también con proyectos simulados, detectan mejor los problemas que los umbrales fijos. @vanhoucke2019 ordena las opciones en tres familias, de menos a más trabajo: umbrales fijos, límites que se calculan a partir del plan y límites estadísticos. Las dos últimas comparten la idea: **el umbral sale del proyecto, no de una tabla**.
+
+La propuesta de @pajares2011 conecta con los colchones del capítulo [](#sec-plan){.capitulo}. Se simula el plan y se toma como colchón la diferencia entre un valor prudente, por ejemplo el que no superan 9 de cada 10 ejecuciones, y la media. Después se reparte a lo largo del plan: cada periodo recibe una parte proporcional al riesgo que desaparece en él. Con el colchón acumulado hasta hoy se calculan dos **índices de control**:
+
+$$
+\begin{aligned}
+SCoI &= \text{colchón de plazo} + SV(t) \\
+CCoI &= \text{colchón de coste, en } ES + CV
+\end{aligned}
+$$
+
+Mientras sean positivos, la desviación cabe en lo que el riesgo justifica. Si son negativos, no. En la semana 4 de la nave, el colchón de plazo acumulado es de 0,48 semanas y SV(t) = −1, así que SCoI = −0,52. El colchón de coste acumulado es de unos 1.900 € y CV = −3.000, así que CCoI ronda los −1.100 €. Los dos avisan. La banda del coste, en cambio, se superaba por poco. La diferencia tiene explicación: aquí la variación se mide desde un plan optimista y el colchón, desde la media. En el ejemplo del artículo el plan usa duraciones medias y esa diferencia no aparece.
+
+::: {.callout-tip .ejemplo #ejemplo-incertidumbre-banda title="Ejemplo reproducible · La reforma: ¿qué hay que investigar?"}
+**Datos.** La reforma de la oficina en la semana 8. CPI = 0,91 y SPI(t) = 0,78.
+
+**Predice.** Los dos índices están por debajo de 1. ¿Cuál de las dos desviaciones es corriente con el modelo del capítulo?
+
+[Abrir: la reforma, semana 8](https://josemagalan.github.io/project-control-lab/#v=risk&lang=es&ex=late&at=8){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+La del coste. Haber gastado 21.793 € para hacer el 66 % del trabajo es un valor del centro de la banda, que va de unos 19.800 a 23.100 €: el 62 % de las simulaciones gastó menos. El tiempo no es corriente: 8 semanas, cuando la banda termina en 7,3 y más del 99 % tardó menos. Un semáforo con el umbral en 0,90 habría puesto el coste en amarillo y el plazo en rojo, sin decir que el primero era previsible.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-incertidumbre-banda title="Ejercicio · Dos bandas"}
+Un proyecto muy repetido tiene una banda del 80 % para el CPI entre 0,97 y 1,03. Uno de investigación la tiene entre 0,75 y 1,20. Los dos llevan CPI = 0,92. ¿Qué haces en cada uno? ¿Qué haría un semáforo con el umbral en 0,90?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+En el repetido, investigar: está fuera de lo esperable. En el de investigación, seguir observando: 0,92 es un valor corriente. El semáforo trataría igual a los dos y no daría la alarma en ninguno, tampoco en el que la necesita.
+</details>
+::::
+
+## Dos valores normales, un conjunto anómalo [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-incertidumbre-anomalia}
+
+Mirar el tiempo por un lado y el coste por otro tiene un punto ciego. En nuestro modelo, quien tarda más gasta más. Son dos magnitudes ligadas, y esa relación también informa.
+
+La figura -@fig-incertidumbre-anomalia muestra cuánto tiempo y cuánto dinero costó hacer la mitad del trabajo en 1.500 simulaciones. Los puntos 1 y 2 son dos proyectos posibles. Los dos han gastado 15.650 €. Los dos están dentro del 80 % central en tiempo y también en coste.
+
+![Tiempo y coste necesarios para hacer la mitad del trabajo. El punto 2 está dentro de los dos intervalos y fuera de la nube. Figura propia, generada con `figuras/11-figuras.py`.](figuras/11-anomalia.svg){#fig-incertidumbre-anomalia fig-alt="Nube de puntos alargada y ascendente: a más semanas, más coste. Unas líneas discontinuas marcan el 80 por ciento central de cada magnitud. El punto 1 está en el centro de la nube. El punto 2, con el mismo coste y menos tiempo, queda dentro del rectángulo de las líneas pero lejos de la nube."}
+
+El 1 es un proyecto corriente: algo lento y, por eso, algo caro. El 2 ha ido **rápido y caro**, y eso casi nunca ocurre en el modelo: de 20.000 simulaciones, solo un par caen cerca. Quizá se han pagado horas extra. Quizá hay un error en los costes. En los dos casos merece una llamada.
+
+@acebes2015 desarrollan esta idea: estiman dónde se concentran los puntos y tratan como anomalía lo que cae en zonas casi vacías. Es la versión estadística de lo que dice todo este libro. **El control es integrado porque el plazo y el coste no son dos informes.**
+
+::: {.callout-tip .ejemplo #ejemplo-incertidumbre-anomalia title="Ejemplo reproducible · El punto 2 de la figura"}
+**Datos.** La nave con la mitad del trabajo hecho en 3,5 semanas y con 15.650 € gastados.
+
+**Predice.** El tiempo y el coste están dentro de sus intervalos. ¿Qué dirá el portal del conjunto? Después, sube solo el tiempo hasta que el estado sea corriente.
+
+[Abrir: rápido y caro](https://josemagalan.github.io/project-control-lab/#v=risk&lang=es&ex=nave&at=4&m=own&ox=50&ot=3.5&oc=15650){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Que casi nunca ocurre, aunque los dos valores estén dentro del 80 % central. Al subir el tiempo hasta unas 3,8 semanas, el punto entra en la nube y el aviso desaparece. Tardar más hace que el gasto parezca normal: el coste no se juzga solo.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-incertidumbre-anomalia title="Ejercicio · El caso contrario"}
+Un tercer proyecto llegó a la mitad del trabajo en 4,0 semanas con un coste de 13.900 €. El 80 % central va de 3,4 a 4,1 semanas y de 13.500 a 16.900 €. ¿Está dentro de los intervalos? ¿Es corriente? Propón dos explicaciones.
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Está dentro de los dos, y es raro: lento y barato. En la figura cae por debajo de la nube. Puede que haya trabajado menos gente de la prevista o que falten facturas. La primera explicación afecta al plazo que falta. La segunda, al coste que se está informando.
+</details>
+::::
+
+## ¿Qué probabilidad hay de cumplir? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-incertidumbre-probabilidad}
+
+Las previsiones del capítulo [](#sec-proyectar){.capitulo} daban una cifra. Con las simulaciones se puede responder a otra pregunta: **de todas las ejecuciones que a estas alturas estaban como nosotros, ¿cuántas acabaron bien?**
+
+| Estado con la mitad del trabajo hecho | Acaba en 10 semanas | No pasa de 30.000 € |
+|:---|--:|--:|
+| 3,4 semanas y 14.000 € | 76 % | 93 % |
+| 3,6 semanas y 14.600 € | 69 % | 73 % |
+| 3,95 semanas y 15.650 € (punto 1) | 55 % | 9 % |
+
+: Qué ocurrió con las simulaciones que pasaron cerca de cada estado. {#tbl-incertidumbre-probabilidad}
+
+La información llega a distinta velocidad. El coste cambia mucho: del 93 % al 9 %. El plazo, menos: del 76 % al 55 %. La razón está en la red. Al hacer la mitad del trabajo se ha avanzado sobre todo en la fabricación, que es cara y tiene holgura. La estructura y el montaje, que marcan la entrega, están casi por hacer. **Media obra hecha en euros no es media incertidumbre resuelta en plazo.**
+
+Con pocas simulaciones cercanas, esta cuenta directa falla. @acebes2015 la sustituyen por modelos de aprendizaje estadístico: unos clasifican (¿a tiempo o tarde?) y otros predicen el coste y la duración finales. @acebes2022 hacen lo mismo con la duración ganada en lugar del valor ganado.
+
+Un aviso: el modelo solo sabe de lo que ha simulado. En la semana 4 la nave ya estaba fuera de la banda del tiempo. Casi ninguna simulación pasó por ahí, así que cualquier probabilidad sería inventada. **Un proyecto fuera de lo esperable no necesita una previsión del mismo modelo. Necesita que alguien averigüe qué ha cambiado y rehaga el modelo.**
+
+::: {.callout-tip .ejemplo #ejemplo-incertidumbre-probabilidad title="Ejemplo reproducible · Cuando el modelo debe callar"}
+**Datos.** La nave real en la semana 4, con un plazo de 10 semanas y un presupuesto de 31.000 €.
+
+**Predice.** ¿Qué probabilidad de cumplir dará el portal?
+
+[Abrir: la nave, semana 4](https://josemagalan.github.io/project-control-lab/#v=risk&lang=es&ex=nave&at=4){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+Ninguna. Casi ninguna ejecución pasó cerca de ese estado y el portal se niega a contestar. Cambia a «Uno que elijas» y prueba los tres estados de la tabla, con 10 semanas y 30.000 €: ahí sí hay cientos de casos parecidos.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-incertidumbre-probabilidad title="Ejercicio · Un 55 % no es una fecha"}
+Le dices al cliente: «Hay un 55 % de probabilidad de acabar en 10 semanas». Contesta: «Entonces, ¿acabaremos en 10?». ¿Qué le respondes? ¿Qué supuestos hay detrás del 55?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Que es poco más que lanzar una moneda, y que si necesita seguridad hay que hablar de 11 semanas o de reforzar la estructura. El 55 % supone que las actividades que faltan variarán como dice el modelo, cada una por su cuenta, y que nadie hará nada distinto. Si se decide actuar, cambia.
+</details>
+::::
+
+## ¿Qué actividad lo explica? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-incertidumbre-causas}
+
+Si una actividad varía mucho pero el resultado no se entera, vigilarla cuesta y no sirve. Una primera medida es la correlación entre lo que varía cada actividad y lo que varía el proyecto entero. Vale 1 si van siempre juntas y 0 si no tienen que ver.
+
+| Actividad | Con la duración total | Con el coste total |
+|:---|--:|--:|
+| Cimentación | 0,56 | 0,18 |
+| Estructura | **0,74** | 0,36 |
+| Fabricación | 0,01 | **0,89** |
+| Montaje | 0,37 | 0,24 |
+
+: Cuánto acompaña cada actividad al resultado del proyecto en la simulación. {#tbl-incertidumbre-causas}
+
+La fabricación decide el coste y no toca el plazo. La estructura decide el plazo y pesa poco en el coste. Si solo hay tiempo para una reunión semanal, la pregunta es para qué: para la fecha, con la estructura; para el dinero, con el taller.
+
+Esto se sabe **antes** de empezar. Durante la ejecución interesa además lo contrario: dado el retraso de hoy, ¿quién lo ha causado? @santos2023 responden a las dos preguntas con técnicas de explicabilidad. Entrenan un modelo con las simulaciones y reparten cada previsión entre las actividades, con los llamados valores SHAP. En uno de sus ejemplos, el retraso de una actividad temprana empuja a otra a una época del año en la que cuesta mucho más avanzar. La previsión salta de 15,6 a 23,1 unidades de tiempo y el método atribuye el salto a la primera, no a la que se ve ir despacio.
+
+La explicación es del **modelo**. Si la relación con la época del año no se hubiera incluido en la simulación, el método no la habría encontrado.
+
+::: {.callout-tip .ejemplo #ejemplo-incertidumbre-causas title="Ejemplo reproducible · Electrona, antes de empezar"}
+**Datos.** Las once actividades de Electrona, con el mismo modelo de incertidumbre.
+
+**Predice.** Fabricar Y dura 7 días y Fabricar X, 6. Se hacen a la vez. ¿Cuál pesará en el plazo? ¿Y en el coste?
+
+[Abrir: Electrona](https://josemagalan.github.io/project-control-lab/#v=risk&lang=es&ex=electrona&at=8){.abrir target="_blank"}
+
+<details>
+<summary>**Ver el resultado**</summary>
+
+En el plazo, Fabricar Y, con una correlación de alrededor de 0,8. La de Fabricar X es casi nula: tiene margen. En el coste pesan las dos, alrededor de 0,65 y 0,4. Un retraso en X se nota en la factura y no en la entrega.
+</details>
+:::
+
+:::: {.callout-note .ejercicio #ejercicio-incertidumbre-causas title="Ejercicio · La actividad que nadie mira"}
+En un proyecto, una actividad barata y corta tiene una correlación de 0,8 con la duración total y de 0,02 con el coste. ¿La detectaría un informe de valor ganado? ¿Qué harías con ella?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Difícilmente: al ser barata, casi no mueve ni el SPI(t) ni el CPI. Es crítica y muy variable. Conviene prepararla antes de que empiece, tener a mano a quien la hace y seguirla por su nombre en el informe, fuera de los índices.
+</details>
+::::
+
+## Qué hace falta y qué puede fallar [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-incertidumbre-limites}
+
+| Hace falta | Si no se tiene |
+|:---|---|
+| Una red con precedencias correctas | La simulación encadena mal los retrasos |
+| Una idea razonable de cuánto varía cada actividad | Las bandas salen demasiado anchas o demasiado estrechas |
+| Decir qué actividades varían juntas | Se subestima el riesgo: si llueve, llueve para todas |
+| Suponer cómo se reacciona a los retrasos | El modelo supone que nadie hace nada |
+
+: Lo que pide el control con incertidumbre. {#tbl-incertidumbre-limites}
+
+El tercer punto es el que más se olvida. Nuestro modelo trata cada actividad por separado. En una obra, el mal tiempo, un equipo sin experiencia o un proveedor común retrasan varias a la vez. Los extremos son entonces más frecuentes de lo que dice la simulación.
+
+Casi todos los estudios citados se han hecho con proyectos simulados o con pocos casos reales. Son buenas razones para usar estas ideas, no una garantía de que mejoren los resultados en una empresa concreta.
+
+¿Y si no se puede simular? Quedan tres costumbres que no necesitan ordenador: dar las previsiones como intervalo, fijar los umbrales según lo variable que sea cada proyecto y preguntarse siempre si el tiempo y el coste cuentan la misma historia.
+
+:::: {.callout-note .ejercicio #ejercicio-incertidumbre-limites title="Ejercicio · Llueve para todas"}
+Un proyecto tiene tres actividades seguidas al aire libre. El modelo las hace variar por separado. ¿La banda de la duración total será demasiado ancha o demasiado estrecha? ¿Qué error provocará en el control?
+
+<details>
+<summary>**Ver la solución**</summary>
+
+Demasiado estrecha. Por separado, un retraso en una se compensa a menudo con un adelanto en otra. Si las tres dependen del tiempo, se retrasan juntas. Con una banda estrecha habrá alarmas por algo que era previsible, y la fecha prometida será demasiado optimista.
+</details>
+::::
+
+::: {.callout-note .en-app title="En el portal · Cambia el modelo"}
+[Explorar en el portal](https://josemagalan.github.io/project-control-lab/#v=risk&lang=es&ex=nave&at=4){.explorar target="_blank"}
+
+- ¿Cuánto tendría que poder alargarse cada actividad para que la nave de la semana 4 fuera un caso corriente? ¿Es creíble?
+- Haz que el coste varíe por su cuenta, sin seguir a la duración. ¿Qué le pasa a la nube? ¿Sigue siendo raro ir rápido y caro?
+- Busca un estado con buena probabilidad de cumplir el presupuesto y mala de cumplir el plazo.
+:::
+
+## Resumen {.unnumbered #resumen}
+
+- Un plan hecho con las duraciones más probables suele ser optimista.
+- La pregunta útil no es si hay desviación, sino si es mayor de lo esperable en ese proyecto.
+- El tiempo y el coste pueden ser normales por separado y anómalos juntos.
+- Una probabilidad de cumplir resume lo que pasó en las simulaciones parecidas. Fuera de lo simulado no vale.
+- Lo que mueve el plazo y lo que mueve el coste pueden ser actividades distintas.
+- Todo depende del modelo de incertidumbre. Los supuestos se escriben al lado del resultado.
+
+## Ampliaciones [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas} {#sec-incertidumbre-ampliaciones}
+
+**Comparar límites.** @vanhoucke2019 repasa las tres familias de límites y sus variantes. Advierte de una dificultad que este capítulo comparte: quien dirige el proyecto no suele saber qué distribuciones son realistas.
+
+**El recorrido de una idea.** @acebes2014, @acebes2015, @acebes2022 y @santos2023 pueden leerse como una serie: primero las bandas, después las anomalías y las probabilidades, luego la duración ganada y por último las explicaciones.
+
+**Dónde mirar primero.** @vanhoucke2010 y @vanhoucke2011 estudian cuándo compensa vigilar las actividades más sensibles y cuándo basta con los índices del proyecto. En las simulaciones del segundo trabajo, los índices funcionan bien si las actividades van casi en fila y la vigilancia por actividades, si hay muchas en paralelo.
+
+**Simular tu propia red.** MCSimulRisk es una aplicación en MATLAB para enseñar análisis cuantitativo de riesgos con simulación de Monte Carlo en redes de proyectos [@acebes2024]. Calcula también SCoI, CCoI y las tríadas de este capítulo.
+
+## Referencias del capítulo {.unnumbered #referencias}
+
+::: {.referencias-capitulo #refs}
+:::
