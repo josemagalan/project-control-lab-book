@@ -177,7 +177,7 @@ La entrega no se mueve: quedan dos semanas de holgura. Conviene avisar a quien t
 ::::
 
 :::: {.callout-note .ejercicio #ejercicio-situaciones-barato title="Ejercicio · Barato y tarde"}
-Electrona, día 4: CPI = 1,03 y SPI(t) = 0,82. La previsión de coste con el CPI es de 54.100 €, por debajo de los 56.000 del presupuesto. El proyecto acabó costando 60.371 €. ¿Se podía haber sospechado?
+Electrona, día 4: CPI = 1,03 y SPI(t) = 0,83. La previsión de coste con el CPI es de 54.100 €, por debajo de los 56.000 del presupuesto. El proyecto acabó costando 60.371 €. ¿Se podía haber sospechado?
 
 <details>
 <summary>**Ver la solución**</summary>

@@ -37,7 +37,7 @@ Se elige qué calcular: valor ganado, programación ganada, duración ganada o l
 <details>
 <summary>**Ver el resultado**</summary>
 
-Siete: SV, CV, CPI, SPI, EAC, ETC y TCPI usan el EV, directamente o a través del CPI. También la VAC, que sale del EAC. Son ocho, si no la has olvidado. Prueba a escribir un EV equivocado y mira qué dice la corrección en cada una.
+Ocho: SV, CV, CPI, SPI, EAC, ETC, VAC y TCPI. Todas usan el EV, directamente o a través del CPI. La más fácil de olvidar es la VAC, que sale del EAC. Prueba a escribir un EV equivocado y mira qué dice la corrección en cada una.
 </details>
 :::
 

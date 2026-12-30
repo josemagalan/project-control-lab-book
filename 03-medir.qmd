@@ -166,7 +166,7 @@ Se anotan 2.850 €, el coste del trabajo hecho. El valor ganado es 15.000 · 1
 
 ## El trabajo que siempre va al día [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-medir-continuo}
 
-Dirigir la obra, vigilarla o atender al cliente no produce una entrega. Dura lo que dura el proyecto. Se llama **esfuerzo continuo** (*level of effort*) y gana valor por el simple paso del tiempo: si se planificaron 500 € semanales de dirección, cada semana se ganan 500 €.
+Dirigir la obra, vigilarla o atender al cliente no produce una entrega. Dura lo que dura el proyecto. Se llama **esfuerzo continuo** (*level of effort*) y gana valor por el simple paso del tiempo: si se planificaron 500 € semanales de dirección, cada semana se ganan 500 €. Cuando se cumple el plazo previsto, ese presupuesto se agota: si el proyecto se alarga, la dirección sigue costando y ya no gana nada.
 
 Por definición, su valor ganado es siempre igual al planificado. **Nunca va tarde**, aunque el proyecto esté parado. El problema aparece cuando se suma al resto: tira de los índices hacia 1 (figura -@fig-medir-continuo).
 

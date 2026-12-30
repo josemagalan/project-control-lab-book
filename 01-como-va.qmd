@@ -147,7 +147,7 @@ Una línea que envasa yogures también se controla: se mide, se compara y se cor
 
 Un proyecto es una iniciativa temporal, en un contexto único, que se emprende para crear valor [@pmi2025, estándar, p. 5]. Las dos palabras, *único* y *temporal*, cambian el control.
 
-Hay dos extremos. En una cadena de montaje como la de la figura -@fig-como-ford, el coche siguiente es igual que el anterior. La Ópera de Sídney no tenía anterior: en 1957 se destinaron a la obra 7 millones de dólares y se fijó el final para diciembre de 1963. Se inauguró en octubre de 1973 y costó 102 millones [@nma].
+Hay dos extremos. En una cadena de montaje como la de la figura -@fig-como-ford, el coche siguiente es igual que el anterior. La Ópera de Sídney no tenía anterior: en 1957 se destinaron a la obra 7 millones de dólares australianos y se fijó el final para diciembre de 1963. Se inauguró en octubre de 1973 y costó 102 millones [@nma].
 
 ![La cadena de montaje de Ford en Highland Park (Míchigan), 1913. Fotografía de la Library of Congress, [LCCN 2011661021](https://www.loc.gov/pictures/item/2011661021/){target="_blank"}, de dominio público, vía Wikimedia Commons; [procedencia](avisos.qmd#imagenes).](figuras/01-ford-1913.jpg){#fig-como-ford .foto fig-alt="Fotografía en blanco y negro de una nave con una cinta transportadora sobre la que avanzan en fila varios chasis de automóvil iguales, con ruedas, volante y depósito."}
 

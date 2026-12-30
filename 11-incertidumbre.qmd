@@ -37,7 +37,7 @@ El plan de la nave dura 9 semanas y cuesta 28.000 €. En la simulación (figura
 
 Ninguna actividad está mal estimada: cada una dura *lo más probable*. El problema es que hay más sitio para retrasarse que para adelantarse. Al encadenar tres actividades, esos retrasos se suman.
 
-Hay un segundo efecto, que aquí casi no aparece: cuando varios caminos llegan a la vez a una actividad, esta espera al **último**. Con muchas ramas parecidas, algún camino saldrá mal casi siempre. Por eso el cálculo clásico de PERT, que solo mira el camino crítico, tiende a dar fechas optimistas. En los casos que simulan @acebes2014, la probabilidad de terminar en la fecha que da PERT es del 22 %, del 19 % y del 6 %, según la distribución que se suponga.
+Hay un segundo efecto, que aquí casi no aparece: cuando varios caminos llegan a la vez a una actividad, esta espera al **último**. Con muchas ramas parecidas, algún camino saldrá mal casi siempre. Por eso el cálculo clásico de PERT, que solo mira el camino crítico, tiende a dar fechas optimistas. En los casos que simulan @acebes2014, la probabilidad de terminar en la fecha que da PERT es del 22 %, del 19 % y del 6 %, según la red y la distribución que se supongan.
 
 La consecuencia para el control es práctica. Si se comprometen 9 semanas, lo normal será incumplir, y todos los índices de plazo saldrán en rojo sin que nadie trabaje mal. El colchón y las reservas del capítulo [](#sec-plan){.capitulo} sirven para esto, y la simulación da una forma de calcular su tamaño.
 

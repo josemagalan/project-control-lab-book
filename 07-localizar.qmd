@@ -161,13 +161,13 @@ Una posibilidad: verde si se ha gastado menos colchón que trabajo hecho; ámbar
 
 ## ¿Se trabaja en el orden previsto? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-localizar-p}
 
-Hay una pista del problema sin necesidad de la red. Lipke propone comparar, actividad por actividad, el trabajo hecho con el que el plan preveía en el momento ES. Si coinciden, se está siguiendo el orden del plan. Si no, hay trabajo adelantado en unas actividades y pendiente en otras. El **factor P** es la parte que coincide [@lipke2013]. La figura -@fig-localizar-orden lo dibuja.
+Hay una pista del problema sin necesidad de la red. Lipke propone comparar, actividad por actividad, el trabajo hecho con el que el plan preveía en el momento ES. Si coinciden, se está siguiendo el orden del plan. Si no, hay trabajo adelantado en unas actividades y pendiente en otras. El **factor P** es la parte que coincide [@lipke2004]. La figura -@fig-localizar-orden lo dibuja.
 
 ![Trabajo hecho en orden y fuera de orden. El momento ES es la fecha en la que el plan preveía el valor ganado de hoy. Es un esquema, sin datos. Figura propia, generada con `figuras/07-figuras.py`.](figuras/07-orden.svg){#fig-localizar-orden fig-alt="Tres actividades en un calendario cortado por el momento ES. La primera está hecha, como pedía el plan. A la segunda le falta trabajo que el plan ya pedía. La tercera tiene hecho todo lo que se pedía y además trabajo que todavía no tocaba. Solo cuenta para P lo hecho a la izquierda del momento ES."}
 
 En el escenario de la figura -@fig-localizar-red, en la semana 4, P = 0,86: un 14 % del valor ganado corresponde a trabajo que no tocaba todavía, mientras falta otro tanto que sí tocaba. El SPI(t) decía 1,05 y no avisaba de nada.
 
-P siempre acaba en 1, y un valor bajo no dice si el desorden afecta a la entrega. Es una señal para mirar la red, no un sustituto. El propio Lipke ha llamado conjetura a la relación entre trabajar en orden y obtener mejores resultados.
+P siempre acaba en 1, y un valor bajo no dice si el desorden afecta a la entrega. Es una señal para mirar la red, no un sustituto. El propio Lipke [-@lipke2009] presenta como una conjetura, pendiente de más estudios, que trabajar en orden dé mejores resultados.
 
 ::: {.callout-tip .ejemplo #ejemplo-localizar-p title="Ejemplo reproducible · Trabajo adelantado y pendiente"}
 **Datos.** El escenario del retraso oculto, en la semana 4.

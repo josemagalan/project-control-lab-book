@@ -67,7 +67,7 @@ CV = +2.000 € y SV = +4.000 €: va adelantado y ha costado menos de lo pres
 
 ## Índices [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-valor-indices}
 
-Una variación de −3.000 € es enorme en una obra de 28.000 € y casi nada en una de 30 millones. Para comparar proyectos, o el mismo proyecto en dos fechas, se divide en lugar de restar:
+Una variación de −3.000 € es enorme en una obra de 28.000 € y casi nada en una de 30 millones. Para comparar proyectos, o el mismo proyecto en dos fechas, se divide en lugar de restar. El libro redondea los índices a dos decimales; en el portal, algunas pantallas muestran tres.
 
 $$
 CPI = \frac{EV}{AC} = \frac{12.000}{15.000} = 0{,}80 \qquad\qquad SPI = \frac{EV}{PV} = \frac{12.000}{16.500} = 0{,}73
@@ -337,7 +337,7 @@ La cimentación tiene SV = 0 y, sin embargo, es la causa del retraso más grave.
 :::
 
 :::: {.callout-note .ejercicio #ejercicio-valor-informe title="Ejercicio · Escribe el informe"}
-Redacta hecho, explicación y consecuencia para la reforma en la semana 7 con los datos del ejemplo [](#ejemplo-valor-tcpi). Añade que las instalaciones y la tabiquería empezaron una semana tarde y avanzan más despacio de lo previsto. PV = 21.000 €.
+Redacta hecho, explicación y consecuencia para la reforma en la semana 7 con los datos del ejemplo [](#ejemplo-valor-tcpi). Añade que el diseño se alargó una semana, que por eso las instalaciones y la tabiquería empezaron una semana tarde y que avanzan más despacio de lo previsto. PV = 21.000 €.
 
 <details>
 <summary>**Ver la solución**</summary>

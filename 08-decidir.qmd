@@ -102,7 +102,7 @@ En la semana 4, el proyecto acabará en la 10 y hay que entregar en la 8. ¿Bast
 <details>
 <summary>**Ver la solución**</summary>
 
-La estructura terminaría en la semana 7 en lugar de la 8, y el montaje, de una semana, en la 8. Se llega, por 4.500 €. La fabricación sigue teniendo margen, porque el montaje no empieza hasta la semana 7. Cada vez que se acorta una rama, hay que comprobar que otra no se haya vuelto crítica.
+La estructura terminaría en la semana 7 en lugar de la 8, y el montaje, de una semana, en la 8. Se llega, por 4.500 €. La fabricación sigue teniendo margen, porque el montaje no empieza hasta que acaba la semana 7. Cada vez que se acorta una rama, hay que comprobar que otra no se haya vuelto crítica.
 </details>
 ::::
 

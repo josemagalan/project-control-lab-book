@@ -220,7 +220,7 @@ Una línea base mala produce alarmas falsas o las esconde. Antes de aprobarla, c
 - **¿Es medible?** ¿Se sabe, para cada paquete, cómo se decidirá cuánto está hecho?
 - **¿Tiene dueño?** ¿Alguien responde de cada cuenta de control?
 
-Hay dos formas de hacer trampa que no parecen trampas. Una es **adelantar presupuesto**: poner mucho valor en las primeras actividades para que el proyecto gane valor deprisa. Si la cimentación de la nave llevara 8.000 € y el montaje se quedara sin ellos, al terminarla se habría «ganado» un valor que no corresponde al trabajo. La otra es **detallar solo el principio** y dejar el resto en un bloque grande. Es razonable planificar en detalle lo cercano y a grandes rasgos lo lejano, siempre que el bloque se detalle antes de empezarlo y sin cambiar su presupuesto total.
+Hay dos formas de hacer trampa que no parecen trampas. Una es **adelantar presupuesto**: poner mucho valor en las primeras actividades para que el proyecto gane valor deprisa. Si la cimentación de la nave se llevara buena parte del presupuesto de la estructura, al terminarla se habría «ganado» un valor que no corresponde al trabajo. La otra es **detallar solo el principio** y dejar el resto en un bloque grande. Es razonable planificar en detalle lo cercano y a grandes rasgos lo lejano, siempre que el bloque se detalle antes de empezarlo y sin cambiar su presupuesto total.
 
 ::: {.callout-tip .ejemplo #ejemplo-plan-listo title="Ejemplo reproducible · Presupuesto adelantado"}
 **Datos.** La nave con 7.000 € en la cimentación y 2.000 € en la estructura. El total no cambia.

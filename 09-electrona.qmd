@@ -72,8 +72,8 @@ Los materiales de X e Y han tardado un día más. PV = 22.000 €, EV = 17.750�
 | A y B, terminadas | 7.500 € | 7.500 € | 0 € |
 | C, terminada | 3.000 € | 2.700 € | +300 € |
 | E · Fabricar Z, 60 % | 4.500 € | 4.275 € | +225 € |
-| D · Fabricar Y, 13 % | 1.750 € | 2.012 € | **−262 €** |
-| F · Fabricar X, 11 % | 1.000 € | 1.300 € | **−300 €** |
+| D · Fabricar Y, 12,5 % | 1.750 € | 2.012 € | **−262 €** |
+| F · Fabricar X, 11,1 % | 1.000 € | 1.300 € | **−300 €** |
 | **Total** | **17.750 €** | **17.787 €** | **−37 €** |
 
 : El coste por actividades, día 5. {#tbl-electrona-dia5}
@@ -122,7 +122,7 @@ PV = 41.500 €, EV = 34.500 € y AC = 37.197 €. CPI = 0,93, SPI(t) = 0,77
 
 : Tres previsiones el día 10. {#tbl-electrona-plazo}
 
-El SPI(t) de 0,77 mezcla el retraso de Y, que importa, con el de X, que va tres días tarde y aún tiene margen. Por eso promete un final mucho peor que la red. Esta vez el índice agregado no oculta el problema: lo **exagera**.
+El SPI(t) de 0,77 mezcla el retraso de Y, que importa, con el de X, que a su propio ritmo acabará cuatro días tarde y aún tiene margen. Por eso promete un final mucho peor que la red. Esta vez el índice agregado no oculta el problema: lo **exagera**.
 
 Y entonces llama el cliente. Quiere un **ensayo de calidad** antes de envasar: 2 días y 3.000 €.
 

@@ -155,7 +155,7 @@ El procedimiento es el mismo, con semanas de actividad en lugar de euros:
 Para la nave industrial en la semana 6, el plan preveía 19 semanas de actividad. Se han ganado:
 
 $$
-TED = 8 \cdot 75\,\% + 3 \cdot 100\,\% + 5 \cdot 57\,\% + 4 \cdot 20\,\% = 12{,}66
+TED = 8 \cdot 75\,\% + 3 \cdot 100\,\% + 5 \cdot 57{,}1\,\% + 4 \cdot 20\,\% = 12{,}66
 $$
 
 El plan preveía 11 en la semana 4 y 15 en la 5, así que
@@ -312,7 +312,7 @@ Para seguir el recorrido básico, continúa en el capítulo [](#sec-proyectar){.
 
 **Otra «duración ganada».** Antes de la EDM ya existía un método llamado *earned duration*, el de Jacob, que multiplica AT por el SPI. Hereda los problemas del SPI. El portal lo incluye en el módulo de duración ganada para compararlo.
 
-**El avance en la propuesta original.** @khamooshi2014 miden el avance de una actividad con tiempo: lo que lleva entre lo que lleva más lo que se estima que falta. Una actividad que lleva 3 semanas y necesita otras 2 va al 60 %. Aquí, como en el portal, se usa el mismo porcentaje de avance que en el valor ganado, para que las diferencias entre los métodos no vengan del dato. Los autores distinguen además dos índices: EDI = TED / TPD, que compara cantidades de trabajo como el SPI y también acaba en 1, y DPI, que no.
+**El avance en la propuesta original.** @khamooshi2014 admiten dos formas de medir el avance de una actividad. Una es la del valor ganado. La otra usa solo tiempo: lo que lleva entre lo que lleva más lo que se estima que falta. Una actividad que lleva 3 semanas y necesita otras 2 va al 60 %. Aquí, como en el portal, se usa la primera, para que las diferencias entre los métodos no vengan del dato. Los autores distinguen además dos índices: EDI = TED / TPD, que compara cantidades de trabajo como el SPI y también acaba en 1, y DPI, que no.
 
 **Dos significados de ES.** En los libros de redes, ES suele ser *earliest start*, el comienzo temprano de una actividad. Aquí ES es siempre la programación ganada, y el comienzo temprano se escribe con palabras.
 
