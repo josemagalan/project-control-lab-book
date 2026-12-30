@@ -100,7 +100,7 @@ Aquí están todas las cajas de trabajo del libro. Los **ejemplos reproducibles*
 | [En el portal](05-tiempo.qmd#sec-tiempo-edm) | Exploración libre | [5.4](05-tiempo.qmd#sec-tiempo-edm) | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejemplo 10.1](10-situaciones.qmd#ejemplo-situaciones-orden) | Un salto en el SPI | [10.1](10-situaciones.qmd#sec-situaciones-orden) | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejemplo 10.2](10-situaciones.qmd#ejemplo-situaciones-tres) | Tres plazos para un proyecto | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.14](10-situaciones.qmd#ejercicio-situaciones-comite) | Cien palabras para el comité | [10.5](10-situaciones.qmd#sec-situaciones-decision) | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.15](10-situaciones.qmd#ejercicio-situaciones-comite) | Cien palabras para el comité | [10.5](10-situaciones.qmd#sec-situaciones-decision) | [[B]{.corto}]{.nivel .basico .solo-corto} |
 
 ### Proyectar {.unnumbered #h-forecast}
 
@@ -216,16 +216,17 @@ Aquí están todas las cajas de trabajo del libro. Los **ejemplos reproducibles*
 | [Ejercicio 4.1](04-valor-ganado.qmd#ejercicio-valor-variaciones) | Signos | [4.1](04-valor-ganado.qmd#sec-valor-variaciones) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejemplo 4.2](04-valor-ganado.qmd#ejemplo-valor-indices) | Un proyecto que va bien | [4.2](04-valor-ganado.qmd#sec-valor-indices) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejercicio 4.2](04-valor-ganado.qmd#ejercicio-valor-indices) | Reconstruye los datos | [4.2](04-valor-ganado.qmd#sec-valor-indices) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 4.3](04-valor-ganado.qmd#ejercicio-valor-adelanto) | Una tarea antes de tiempo | [4.2](04-valor-ganado.qmd#sec-valor-indices) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [En el portal](04-valor-ganado.qmd#sec-valor-indices) | Exploración libre | [4.2](04-valor-ganado.qmd#sec-valor-indices) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejemplo 4.3](04-valor-ganado.qmd#ejemplo-valor-tcpi) | La reforma, a mitad de camino | [4.3](04-valor-ganado.qmd#sec-valor-tcpi) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 4.3](04-valor-ganado.qmd#ejercicio-valor-tcpi) | Un TCPI cómodo | [4.3](04-valor-ganado.qmd#sec-valor-tcpi) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 4.4](04-valor-ganado.qmd#ejercicio-valor-tcpi) | Un TCPI cómodo | [4.3](04-valor-ganado.qmd#sec-valor-tcpi) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejemplo 4.4](04-valor-ganado.qmd#ejemplo-valor-defecto) | Un SPI que mejora solo | [4.4](04-valor-ganado.qmd#sec-valor-defecto) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 4.4](04-valor-ganado.qmd#ejercicio-valor-defecto) | Adivina el final | [4.4](04-valor-ganado.qmd#sec-valor-defecto) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 4.5](04-valor-ganado.qmd#ejercicio-valor-defecto) | Adivina el final | [4.4](04-valor-ganado.qmd#sec-valor-defecto) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejemplo 4.5](04-valor-ganado.qmd#ejemplo-valor-datos) | Tres apuntes sospechosos | [4.5](04-valor-ganado.qmd#sec-valor-datos) | De los datos a los índices | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 4.5](04-valor-ganado.qmd#ejercicio-valor-datos) | Pintar un hotel | [4.5](04-valor-ganado.qmd#sec-valor-datos) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 4.6](04-valor-ganado.qmd#ejercicio-valor-datos) | Pintar un hotel | [4.5](04-valor-ganado.qmd#sec-valor-datos) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [En el portal](04-valor-ganado.qmd#sec-valor-datos) | Exploración libre | [4.5](04-valor-ganado.qmd#sec-valor-datos) | De los datos a los índices | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejemplo 4.6](04-valor-ganado.qmd#ejemplo-valor-informe) | Dónde está el sobrecoste | [4.6](04-valor-ganado.qmd#sec-valor-informe) | Valor ganado | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
-| [Ejercicio 4.6](04-valor-ganado.qmd#ejercicio-valor-informe) | Escribe el informe | [4.6](04-valor-ganado.qmd#sec-valor-informe) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
+| [Ejercicio 4.7](04-valor-ganado.qmd#ejercicio-valor-informe) | Escribe el informe | [4.6](04-valor-ganado.qmd#sec-valor-informe) | — | [[A]{.corto}]{.nivel .avanzado .solo-corto} |
 
 ### 5. El plazo, en tiempo {.unnumbered #a-cap-5}
 
@@ -309,22 +310,23 @@ Aquí están todas las cajas de trabajo del libro. Los **ejemplos reproducibles*
 | Actividad | Título | Sección | Módulo | Nivel |
 |---|---|:-:|---|:-:|
 | [Ejemplo 10.1](10-situaciones.qmd#ejemplo-situaciones-orden) | Un salto en el SPI | [10.1](10-situaciones.qmd#sec-situaciones-orden) | Comparativa | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.1](10-situaciones.qmd#ejercicio-situaciones-mapa) | Dos ahorros distintos | [10.2](10-situaciones.qmd#sec-situaciones-mapa) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.2](10-situaciones.qmd#ejercicio-situaciones-gasto) | El gasto cuadra | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.3](10-situaciones.qmd#ejercicio-situaciones-caida) | La caída de un mes | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.4](10-situaciones.qmd#ejercicio-situaciones-noventa) | Casi terminado | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.5](10-situaciones.qmd#ejercicio-situaciones-arranque) | Un arranque espléndido | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.6](10-situaciones.qmd#ejercicio-situaciones-meseta) | Trabajo gratis | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.7](10-situaciones.qmd#ejercicio-situaciones-linea) | El milagro de abril | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.1](10-situaciones.qmd#ejercicio-situaciones-grafica) | Solo tienes la gráfica | [10.2](10-situaciones.qmd#sec-situaciones-mapa) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.2](10-situaciones.qmd#ejercicio-situaciones-mapa) | Dos ahorros distintos | [10.2](10-situaciones.qmd#sec-situaciones-mapa) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.3](10-situaciones.qmd#ejercicio-situaciones-gasto) | El gasto cuadra | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.4](10-situaciones.qmd#ejercicio-situaciones-caida) | La caída de un mes | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.5](10-situaciones.qmd#ejercicio-situaciones-noventa) | Casi terminado | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.6](10-situaciones.qmd#ejercicio-situaciones-arranque) | Un arranque espléndido | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.7](10-situaciones.qmd#ejercicio-situaciones-meseta) | Trabajo gratis | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.8](10-situaciones.qmd#ejercicio-situaciones-linea) | El milagro de abril | [10.3](10-situaciones.qmd#sec-situaciones-dato) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [Ejemplo 10.2](10-situaciones.qmd#ejemplo-situaciones-tres) | Tres plazos para un proyecto | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | Comparativa | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.8](10-situaciones.qmd#ejercicio-situaciones-suma) | Un 1,00 que esconde dos cosas | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.9](10-situaciones.qmd#ejercicio-situaciones-holgura) | Retraso sin consecuencias, o casi | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.10](10-situaciones.qmd#ejercicio-situaciones-barato) | Barato y tarde | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.11](10-situaciones.qmd#ejercicio-situaciones-iguales) | Mismo CPI, distinta urgencia | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.12](10-situaciones.qmd#ejercicio-situaciones-tres-eac) | Tres previsiones, una historia | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.13](10-situaciones.qmd#ejercicio-situaciones-informe) | El informe completo | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.14](10-situaciones.qmd#ejercicio-situaciones-comite) | Cien palabras para el comité | [10.5](10-situaciones.qmd#sec-situaciones-decision) | Comparativa | [[B]{.corto}]{.nivel .basico .solo-corto} |
-| [Ejercicio 10.15](10-situaciones.qmd#ejercicio-situaciones-nada) | ¿Y si no hacemos nada? | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.9](10-situaciones.qmd#ejercicio-situaciones-suma) | Un 1,00 que esconde dos cosas | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.10](10-situaciones.qmd#ejercicio-situaciones-holgura) | Retraso sin consecuencias, o casi | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.11](10-situaciones.qmd#ejercicio-situaciones-barato) | Barato y tarde | [10.4](10-situaciones.qmd#sec-situaciones-discrepan) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.12](10-situaciones.qmd#ejercicio-situaciones-iguales) | Mismo CPI, distinta urgencia | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.13](10-situaciones.qmd#ejercicio-situaciones-tres-eac) | Tres previsiones, una historia | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.14](10-situaciones.qmd#ejercicio-situaciones-informe) | El informe completo | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.15](10-situaciones.qmd#ejercicio-situaciones-comite) | Cien palabras para el comité | [10.5](10-situaciones.qmd#sec-situaciones-decision) | Comparativa | [[B]{.corto}]{.nivel .basico .solo-corto} |
+| [Ejercicio 10.16](10-situaciones.qmd#ejercicio-situaciones-nada) | ¿Y si no hacemos nada? | [10.5](10-situaciones.qmd#sec-situaciones-decision) | — | [[B]{.corto}]{.nivel .basico .solo-corto} |
 | [En el portal](10-situaciones.qmd#sec-situaciones-decision) | Exploración libre | [10.5](10-situaciones.qmd#sec-situaciones-decision) | Valor ganado | [[B]{.corto}]{.nivel .basico .solo-corto} |
 
 ### 11. Control con incertidumbre {.unnumbered #a-cap-11}

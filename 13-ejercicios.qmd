@@ -14,7 +14,7 @@ Las tres páginas usan el mismo generador. Inventa un proyecto pequeño, comprue
 
 ## Un ejercicio nuevo para cada estudiante {#sec-ejercicios-practica}
 
-Cada ejercicio de la práctica tiene un **número**, del 1 al 99.999. El mismo número, con el mismo nivel, da siempre el mismo ejercicio. Basta decir «el 31, nivel medio» para que toda la clase tenga los mismos datos.
+«El 31, nivel medio.» Con eso basta para que toda la clase tenga los mismos datos. Cada ejercicio de la práctica tiene un **número**, del 1 al 99.999, y el mismo número, con el mismo nivel, da siempre el mismo ejercicio.
 
 | Nivel | Actividades | Avance, en múltiplos de | Fecha de control |
 |:--|:-:|:-:|:----|
@@ -72,9 +72,9 @@ Para prepararlo:
 
 ![Las opciones del examen y el comienzo de un modelo. Captura generada con `figuras/12-capturas.cjs`.](figuras/13-examen.png){#fig-ejercicios-examen fig-alt="Página Examen imprimible: selectores de dificultad, modelos y preguntas de interpretación, número del examen, casillas de los métodos y botones para imprimir enunciados y soluciones; debajo empieza la vista previa del modelo A."}
 
-La **rúbrica** reparte los puntos del problema por igual entre las casillas y da por buena una casilla si el único error viene de un resultado anterior. En las preguntas, las respuestas erróneas no restan. En el informe se valora que no confunda el plazo con el coste, que dé una previsión con su cifra y que diga qué supone.
+En la **rúbrica**, todas las casillas del problema valen lo mismo. Si el único fallo de una casilla viene de una cuenta anterior, se da por buena: el mismo error se penaliza una sola vez. En las preguntas, las respuestas erróneas no restan. En el informe se valora que no confunda el plazo con el coste, que dé una previsión con su cifra y que diga qué supone.
 
-**Guarda el número del examen y no compartas la dirección.** Con ella se vuelve a generar el mismo examen, y también sus soluciones.
+**Guarda el número del examen y no compartas la dirección.** Quien tenga el enlace tiene también las soluciones.
 
 ## Un banco para Moodle {#sec-ejercicios-moodle}
 

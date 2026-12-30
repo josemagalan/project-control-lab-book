@@ -203,7 +203,7 @@ Hay una forma de averiguarlo **antes de empezar**: simular muchas veces el plan 
 
 ![El SPI(t) de la nave comparado con lo que cabía esperar. La franja contiene el 80 % central de 5.000 ejecuciones simuladas, con duraciones entre un 15 % más cortas y un 40 % más largas que las previstas. Son supuestos inventados. Figura propia, generada con `figuras/07-figuras.py`.](figuras/07-banda.svg){#fig-localizar-banda fig-alt="Franja de valores esperables del SPI(t) por semana, entre la 1 y la 9. La línea del SPI(t) de la nave, en torno a 0,75 y 0,80, queda por debajo de la franja."}
 
-En el ejemplo, la nave se sale desde la primera semana. No es mala suerte: algo distinto de la variabilidad prevista está ocurriendo. Con un umbral fijo de 0,90 habríamos tenido la misma alarma en este caso, pero también muchas falsas en otros.
+En el ejemplo, la nave se sale desde la primera semana. Una sola semana fuera podría ser mala suerte: por construcción, una de cada cinco ejecuciones normales queda fuera de la franja en cada fecha. Es un motivo para investigar, no una prueba, y pesa más cuanto más se repite. Con un umbral fijo de 0,90 habríamos tenido la misma alarma en este caso, pero también muchas falsas en otros.
 
 El precio es que hace falta un modelo de la incertidumbre, y si es malo, la franja también. El capítulo [](#sec-incertidumbre){.capitulo} continúa por ahí. @acebes2014 y @colin2014 desarrollan límites de este tipo para el valor ganado, y @pajares2011 combinan el valor ganado con el análisis de riesgos en dos índices de control.
 
@@ -229,7 +229,7 @@ Un umbral puede fallar de dos maneras: avisar cuando no pasa nada o callar cuand
 <details>
 <summary>**Ver la solución**</summary>
 
-Las falsas alarmas cuestan tiempo y, con el tiempo, hacen que nadie haga caso. Las alarmas que no suenan cuestan margen de reacción. Al subir el umbral aumentan las primeras y disminuyen las segundas. No hay un umbral que elimine las dos: depende de cuánto cueste cada error.
+Cada falsa alarma cuesta una reunión. Después de unas cuantas, puede que nadie haga caso el día que haya un problema de verdad. Las alarmas que no suenan cuestan margen de reacción. Al subir el umbral aumentan las falsas alarmas y disminuyen los silencios. No hay un umbral que elimine las dos: depende de cuánto cueste cada error.
 </details>
 ::::
 

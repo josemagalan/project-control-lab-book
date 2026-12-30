@@ -14,7 +14,7 @@ Al terminar el recorrido básico de este capítulo podrás:
 
 ## De la señal a la acción [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-decidir-senal}
 
-Un CPI de 0,80 es una señal, no un diagnóstico. No dice si el taller trabaja mal, si se presupuestó de menos o si alguien ha imputado una factura donde no era. Cada causa pide una acción distinta, y aplicar la equivocada cuesta dinero.
+Un CPI de 0,80 es una señal, no un diagnóstico. No dice si el taller trabaja mal, si se presupuestó de menos o si alguien ha imputado una factura donde no era. Si alguien ha imputado mal una factura, ¿de qué sirve apretar al taller?
 
 La figura -@fig-decidir-flujo resume las preguntas que conviene hacerse, en este orden. Las primeras son las más baratas de responder.
 
@@ -132,7 +132,7 @@ Hay tres maneras de tratarlo:
 
 : La misma petición, tratada de tres formas. {#tbl-decidir-cambio}
 
-- **Hacerlo sin decirlo.** Es lo más cómodo hoy. Pero esos 3.000 € costarán dinero sin ganar valor, y en los informes parecerá que el equipo trabaja mal. Muchos cambios pequeños tratados así hunden un proyecto. Se conoce como *scope creep*, la corrupción gradual del alcance.
+- **Hacerlo sin decirlo.** Es lo más cómodo hoy. Pero los 3.000 € de la puerta aparecerán en el gasto y en el plan no habrá ninguna puerta. En los informes parecerá que el equipo trabaja mal. Muchos cambios pequeños tratados así hunden un proyecto. Se conoce como *scope creep*, la corrupción gradual del alcance.
 - **Aprobar el cambio.** El plan incluye el trabajo nuevo **desde hoy**. El presupuesto sube 3.000 € y la duración, una semana. El CPI y el SPI(t) no se mueven, porque lo ya hecho se sigue comparando con lo que se había prometido.
 - **Copiar la realidad en el plan.** Aprovechando el cambio, se pone como presupuesto lo que se cree que va a costar todo. Los índices valen 1. El proyecto costará y durará lo mismo. Es la **línea base de goma** del capítulo [](#sec-como){.capitulo}.
 

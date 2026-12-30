@@ -15,7 +15,7 @@ Al terminar el recorrido básico de este capítulo podrás:
 - reconocer cuándo el problema está en el dato y no en el proyecto.
 :::
 
-Calcular un índice es mecánico. Interpretarlo, no. Este capítulo es una colección de situaciones para practicar. En casi todas hay más de una explicación posible. Lo que se pide no es acertar, sino **decir qué se sabe, qué no se sabe y qué se preguntaría**.
+Calcular un índice es mecánico. Interpretarlo, no. En casi todas estas situaciones caben varias explicaciones. Lo que se pide no es acertar, sino **decir qué sabes, qué te falta por saber y a quién se lo preguntarías**.
 
 Salvo cuando se indica un proyecto del portal, los datos son inventados para cada situación.
 
@@ -71,6 +71,22 @@ La figura -@fig-situaciones-mapa y la tabla -@tbl-situaciones-mapa cruzan el cos
 | CPI ≈ 1 | SPI(t) ≈ 1 | En conjunto, como el plan | Va bien; un problema tapa a otro; avance calculado a partir del gasto |
 
 : Qué dicen y qué no dicen los dos índices juntos. {#tbl-situaciones-mapa}
+
+:::: {.callout-note .ejercicio #ejercicio-situaciones-grafica title="Ejercicio · Solo tienes la gráfica"}
+Un ayuntamiento cambia las farolas de un barrio. El informe de la semana 5 trae solo la figura -@fig-situaciones-lectura. ¿Cómo va de coste y de plazo? ¿Cuánto costará y cuánto durará si nada cambia? ¿En qué casilla del mapa está y qué preguntarías?
+
+![El informe de las farolas. Datos inventados. Figura propia, generada con `figuras/10-figuras.py`.](figuras/10-lectura.svg){#fig-situaciones-lectura fig-alt="Curva del plan de diez semanas y 60.000 euros. Pasa por 27.000 euros en la semana 5 y por 34.000 en la semana 6. En la semana 5 el valor ganado es de 34.000 euros y el coste real, de 40.000. Los dos quedan por encima del plan."}
+
+<details>
+<summary>**Ver la solución**</summary>
+
+En vertical, en la semana 5: PV = 27.000 €, EV = 34.000 € y AC = 40.000 €. CV = −6.000 € y CPI = 0,85: lo hecho ha salido caro. Quien reste el gasto y el plan verá 13.000 € de exceso, más del doble.
+
+En horizontal, el plan llega a 34.000 € en la semana 6. ES = 6: va una semana adelantado y SPI(t) = 1,20.
+
+Al ritmo actual costaría 60.000 / 0,85, unos 70.600 €, y duraría 10 / 1,20 = 8,3 semanas. Está en la casilla «caro y adelantado». Preguntaría si se han pagado horas extra o hay más gente de la prevista, y sobre todo si alguien necesita las farolas antes. Si nadie las necesita, se está comprando una prisa que no hace falta.
+</details>
+::::
 
 :::: {.callout-note .ejercicio #ejercicio-situaciones-mapa title="Ejercicio · Dos ahorros distintos"}
 Dos proyectos tienen CPI = 1,12 y SPI(t) = 0,85. En el primero faltan dos personas desde el principio. En el segundo, el proveedor principal no ha enviado sus tres últimas facturas. ¿Qué previsión de coste harías en cada uno?
@@ -156,7 +172,7 @@ No. El PV acumulado ha bajado de un mes a otro y el BAC ha subido 30.000 €. Es
 ::: {.callout-tip .ejemplo #ejemplo-situaciones-tres title="Ejemplo reproducible · Tres plazos para un proyecto"}
 **Datos.** La nave industrial, semana 9. SPI = 0,97, SPI(t) = 0,88 y DPI = 0,76.
 
-**Predice.** ¿Qué dice cada uno? ¿Cuál enseñarías a quien espera la nave?
+**Predice.** ¿Qué dice cada uno? Te llaman y preguntan: «¿Cuándo me dais la nave?». ¿Con cuál contestas?
 
 [Abrir: la nave industrial, semana 9](https://josemagalan.github.io/project-control-lab/#v=compare&lang=es&p=decoupled&at=9){.abrir target="_blank"}
 
@@ -173,7 +189,7 @@ Un proyecto tiene CPI = 1,00. Por dentro, el diseño tiene EV = 30.000 € y AC 
 <details>
 <summary>**Ver la solución**</summary>
 
-El diseño rindió a 1,25 y la obra va a 0,77. El 1,00 es una casualidad de la suma. Lo que falta es obra, así que el ritmo que importa es 0,77. Proyectar con el CPI total llevaría a un sobrecoste que hoy nadie anuncia. Los índices agregados se proyectan bien solo si lo que falta se parece a lo hecho.
+El diseño rindió a 1,25 y la obra va a 0,77. El 1,00 es una casualidad de la suma. Lo que falta es obra, así que el ritmo que importa es 0,77. Proyectar con el CPI total diría que se cumplirá el presupuesto y escondería el sobrecoste que viene si la obra sigue igual. Los índices agregados se proyectan bien solo si lo que falta se parece a lo hecho.
 </details>
 ::::
 
@@ -230,7 +246,7 @@ CPI = 0,88, ES = 5, SPI(t) = 0,83. Una posibilidad: «**Hecho.** Vamos un mes po
 ::::
 
 :::: {.callout-note .ejercicio #ejercicio-situaciones-comite title="Ejercicio · Cien palabras para el comité"}
-Elige un proyecto del módulo [Comparativa](https://josemagalan.github.io/project-control-lab/#v=compare&lang=es&p=late&at=7){target="_blank"} y una fecha de control. Primero, resume su salud en una frase. Después, escribe un informe de cien palabras para un comité que no conoce las siglas. Intercámbialo con otra persona: ¿puede decidir algo con lo que has escrito?
+Elige un proyecto del módulo [Comparativa](https://josemagalan.github.io/project-control-lab/#v=compare&lang=es&p=late&at=7){target="_blank"} y una fecha de control. Primero, resume su salud en una frase. Después, escribe un informe de cien palabras para un comité que no conoce las siglas. Pásaselo a otra persona sin explicarle nada. ¿Qué decisión cree que le estás pidiendo?
 
 <details>
 <summary>**Ver la solución**</summary>

@@ -10,7 +10,7 @@ Para saber en diez minutos qué hay en el portal y cómo llevarlo a clase. Al te
 - preparar un enlace que abra exactamente lo que quieres enseñar.
 :::
 
-La primera parte del libro usa el portal ejemplo a ejemplo. Esta segunda parte es para quien da la asignatura. No repite la teoría.
+Hasta aquí, el portal ha servido para resolver ejemplos. Esta segunda parte es para quien da la asignatura y quiere llevar alguno a clase. No repite la teoría.
 
 ## Doce módulos y uno más {#sec-portal-modulos}
 
@@ -46,7 +46,7 @@ El botón **Proyectar**, arriba a la derecha en cada módulo, lo pone a pantalla
 
 Dos costumbres ayudan:
 
-- **Preguntar antes de mover.** Con la reforma en la semana 7, pregunta qué pasará con el SPI en la 12. Después mueve la fecha.
+- **Preguntar antes de mover.** Con la reforma en la semana 7, pregunta si el SPI habrá subido o bajado en la 12. Espera a que se mojen antes de mover la fecha.
 - **Dejar que falte un dato.** El primer módulo enseña el gasto y el plan, y esconde el trabajo hecho hasta que alguien lo pide.
 
 ## Los gráficos, en tus apuntes {#sec-portal-graficos}
@@ -74,7 +74,7 @@ También se puede escribir a mano. Este abre la reforma en la semana 7:
 
 : Los parámetros más útiles de la dirección. {#tbl-portal-parametros}
 
-Si escribes tu propio proyecto, viaja entero en la dirección, en el parámetro `c`. Quien reciba el enlace lo verá todo, también los nombres y los importes. No pongas datos reales que no quieras compartir.
+Si escribes tu propio proyecto, viaja entero en la dirección, en el parámetro `c`. Quien reciba el enlace lo verá todo, también los nombres y los importes. Antes de enviarlo, pregúntate si enseñarías en clase esos nombres y esos importes. Si no, cámbialos.
 
 **Sin conexión.** El portal es una carpeta de archivos. Se puede descargar del [repositorio](https://github.com/josemagalan/project-control-lab) y abrir `index.html`. Los enlaces copiados desde esa copia solo funcionan en tu equipo.
 

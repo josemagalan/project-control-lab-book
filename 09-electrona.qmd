@@ -94,7 +94,7 @@ Con el plazo pasa algo parecido. La red dice que el proyecto acabará el día 19
 <details>
 <summary>**Ver el resultado**</summary>
 
-D se pasaría en 2.096 € y F, en 2.700. Con el ahorro de C (300 €) y el de E, que sería de 375 €, el total es 56.000 + 4.796 − 675 = **60.121 €**. El proyecto costó 60.371 €. La previsión global se queda 4.200 € corta y la detallada, 250. Era posible saberlo el quinto día, con los mismos datos.
+D se pasaría en 2.096 € y F, en 2.700. Con el ahorro de C (300 €) y el de E, que sería de 375 €, el total es 56.000 + 4.796 − 675 = **60.121 €**. El proyecto costó 60.371 €. La previsión global se queda unos 4.300 € corta y la detallada, 250. El quinto día ya había motivos para preguntar por D y F. Bastaba con mirar los mismos datos por separado.
 </details>
 :::
 
@@ -128,7 +128,7 @@ Y entonces llama el cliente. Quiere un **ensayo de calidad** antes de envasar: 2
 
 El ensayo va entre el ensamblaje final y el envasado, en pleno camino crítico. El final previsto pasa del 19 al **21**. La fecha prometida es el 20. El colchón que quedaba era de un día, y el ensayo pide dos.
 
-Hay varias respuestas posibles:
+¿Qué opciones le ofrecerías? Estas son cuatro:
 
 | Opción | Final | Coste añadido | Qué supone |
 |:---|:-:|--:|:---|
@@ -217,7 +217,7 @@ Todo lo anterior cabe en una página. Quien dirige la empresa no necesita el SPI
 >
 > **Situación.** Sin el ensayo, prevemos entregar el día 19. Prometimos el 20. Si lo que falta cuesta lo presupuestado, cerraremos en unos 58.700 €; si se mantiene la eficiencia de hoy, en unos 60.400. El presupuesto era de 56.000.
 >
-> **Por qué.** Los materiales tardaron un día más. Fabricar X e Y está costando más de lo previsto, y falta confirmar el motivo: explica 3.400 € de sobrecoste hasta hoy, compensados en parte con ahorros de unos 700 € en Z.
+> **Por qué.** Los materiales tardaron un día más. Fabricar X e Y nos ha costado hasta hoy 3.400 € más de lo previsto. En Z llevamos ahorrados unos 700 €. Falta averiguar por qué se han encarecido X e Y.
 >
 > **Qué vigilamos.** Queda un día de colchón. Si Y no termina el día 12, la fecha peligra.
 >

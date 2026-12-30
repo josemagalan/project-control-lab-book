@@ -8,7 +8,7 @@ aliases:
 **Portal:** la página [Para el profesorado](https://josemagalan.github.io/project-control-lab/#v=teach&lang=es){target="_blank"}, que abre cada tramo de las dos clases de este capítulo.
 
 ::: {.callout-important .objetivos title="Para qué sirve este capítulo"}
-Para decidir cuántas sesiones dedicar al control de proyectos y qué hacer en cada una. Hay un plan de ocho sesiones, otro de cuatro y el guion de dos clases. Son propuestas que no hemos probado en el aula.
+Para decidir cuántas sesiones dedicar al control de proyectos y qué hacer en cada una. Hay un plan de ocho sesiones, otro de cuatro y el guion de dos clases. Parten de la experiencia de dar esta materia, pero las sesiones, tal como están aquí, todavía no las hemos llevado al aula.
 :::
 
 ## Ocho sesiones, o cuatro {#sec-asignatura-sesiones}
@@ -63,11 +63,11 @@ La pregunta que abre la segunda clase tiene trampa. No recupera plazo: el SPI(t)
 
 ## Lo que cuesta entender {#sec-asignatura-errores}
 
-**Tres ideas que suelen resistirse.** Son una hipótesis nuestra, no un dato medido.
+**Tres ideas que suelen resistirse.** Las vemos al dar la materia, en clase y en línea. No salen de un estudio que las haya medido.
 
-- Comparar el gasto con el plan y llamarlo sobrecoste. La sesión 1 va contra ella.
+- Comparar el gasto con el plan y llamarlo sobrecoste. La sesión 1 está pensada para que esa comparación falle a la vista de toda la clase.
 - Creer que SPI = 1 significa «a tiempo». Funciona bien enseñar el final de la reforma antes de explicar ES.
-- Tomar una previsión por un resultado. Pide siempre qué tendría que ser cierto para que se cumpliera.
+- Tomar una previsión por un resultado. Cuando te den una fecha, pregunta: «¿Qué tendría que pasar para que llegáramos ese día?».
 
 La corrección de la práctica nombra otros errores: la división al revés, la resta cambiada de orden o usar ES sin sus decimales. La página [Para el profesorado](https://josemagalan.github.io/project-control-lab/#v=teach&lang=es){target="_blank"} dice en qué módulo se ve cada uno.
 
@@ -134,7 +134,7 @@ Es la negociación del día 10 de Electrona (capítulo [](#sec-electrona){.capit
 - ¿Presenta las dos previsiones de coste como supuestos o como una horquilla segura?
 - ¿Dice quién tiene que decidir y antes de cuándo?
 
-Al terminar, cuenta qué hizo el cliente en el libro: oyó las condiciones y dejó el ensayo para el siguiente pedido.
+Antes de contar el final, pregunta a quienes hacían de cliente qué han elegido y por qué. El cliente del libro oyó las condiciones y dejó el ensayo para el siguiente pedido. ¿Habrían hecho lo mismo?
 
 ## Otros recursos para enseñar control {#sec-asignatura-recursos}
 

@@ -22,3 +22,17 @@ s += f'<circle cx="{cx}" cy="{cy}" r="62" fill="#fff" stroke="{TINTA}" stroke-wi
 s += linea(60, 410, 736, 410, SUAVE, 1.5, 'marker-end="url(#f)"') + texto(cx, 430, 'SPI(t) = 1', 13, SUAVE, 'middle') + texto(60, 430, 'tarde', 13, SUAVE) + texto(740, 430, 'adelantado', 13, SUAVE, 'end')
 s += linea(44, 390, 44, 22, SUAVE, 1.5, 'marker-end="url(#f)"') + f'<text x="30" y="{cy}" font-size="13" fill="{SUAVE}" text-anchor="middle" transform="rotate(-90 30 {cy})">CPI = 1</text>\n<text x="30" y="390" font-size="13" fill="{SUAVE}" transform="rotate(-90 30 390)">caro</text>\n<text x="30" y="22" font-size="13" fill="{SUAVE}" text-anchor="end" transform="rotate(-90 30 22)">barato</text>\n'
 guarda('10-mapa', s)
+
+# El informe de las farolas: solo la gráfica, para leerla en vertical y en horizontal. Datos inventados.
+pv = [0, 3000, 7500, 13500, 20000, 27000, 34000, 41000, 48000, 54500, 60000]; ev = [0, 3500, 9000, 16500, 25000, 34000]; ac = [0, 4000, 10500, 19000, 29000, 40000]
+x0, x1, y0, y1 = 80, 690, 330, 30
+X = lambda t: x0 + (x1 - x0) * t / 10
+Y = lambda v: y0 - (y0 - y1) * v / 60000
+s = cab(760, 390) + ejes(X, Y, range(11), range(0, 60001, 10000), str, num, 'Semana', 'Euros acumulados', x0, x1, y0, y1)
+s += linea(X(5), y0, X(5), y1, SUAVE, 1.2, 'stroke-dasharray="4 4"') + texto(X(5) + 6, y1 + 12, 'hoy', 13, SUAVE)
+s += linea(x0, Y(34000), x1, Y(34000), AZUL, 1.2, 'stroke-dasharray="4 4"')
+s += poli([(X(i), Y(v)) for i, v in enumerate(pv)], GRIS) + poli([(X(i), Y(v)) for i, v in enumerate(ac)], ROJO, 2.5, 'stroke-dasharray="9 5"') + poli([(X(i), Y(v)) for i, v in enumerate(ev)], AZUL)
+s += punto(X(5), Y(40000), ROJO) + punto(X(5), Y(34000), AZUL) + punto(X(5), Y(27000), GRIS)
+s += texto(X(5) - 10, Y(40000) - 8, 'AC = 40.000 €', 14, ROJO, 'end', 600) + texto(X(5) - 44, Y(34000) - 7, 'EV = 34.000 €', 14, AZUL, 'end', 600) + texto(X(5) + 10, Y(27000) + 18, 'PV = 27.000 €', 14, SUAVE, peso=600)
+s += texto(X(8.9), Y(56500), 'Plan (PV)', 14, SUAVE, 'end', 600)
+guarda('10-lectura', s)

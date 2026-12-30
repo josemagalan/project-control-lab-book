@@ -42,6 +42,7 @@ ED(t) se calcula igual, con TED y TPD en lugar de EV y PV.
 | | EAC = AC + (BAC − EV) / (CPI · SPI) | además paga el retraso |
 | Duración final | AT + (PD − ES) | va según el plan |
 | | PD / SPI(t) | va al ritmo actual |
+| | PD / SPI | lo mismo, medido en dinero; falla al final si el proyecto se alarga |
 | | AT + (PD − ED(t)) y PD / DPI | lo mismo, con la duración ganada |
 | Falta por gastar | ETC = EAC − AC | |
 | Desviación al final | VAC = BAC − EAC | |

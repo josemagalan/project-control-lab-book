@@ -23,7 +23,7 @@ Diriges la construcción de una nave pequeña. El plan dura 9 semanas y cuesta 2
 
 ¿Cómo va la obra?
 
-La respuesta tentadora es que va bien, porque se han gastado 1.500 € menos de lo previsto. Pero hay otra explicación: quizá se ha gastado menos porque se ha trabajado menos. Si el hormigón no ha llegado, tampoco se ha pagado.
+«Vamos bien. Nos hemos ahorrado 1.500 €.» Antes de dar la buena noticia, ¿ha llegado el hormigón? Si no ha llegado, tampoco se ha pagado.
 
 Para decidir hay que ir a la obra. Este es el plan, con cuatro actividades:
 
@@ -264,7 +264,7 @@ Cada paso responde a una pregunta:
 
 : El ciclo de control aplicado a la obra 2. {#tbl-como-ciclo}
 
-La distinción entre las dos flechas que salen de «Decidir» es importante. Si cada desviación se arregla cambiando el plan, el proyecto siempre irá según el plan y el control no servirá para nada. La guía de costes de la oficina de control del Congreso de Estados Unidos (GAO) llama *rubber baseline*, línea base de goma, a la que se mueve para ocultar las variaciones de coste, y pide registrar todos los cambios [@gao2020]. El capítulo [](#sec-decidir){.capitulo} trata de cuándo está justificado cambiarla.
+Fíjate en las dos flechas que salen de «Decidir»: una cambia lo que hacemos y la otra, el plan. Si cada desviación se arregla cambiando el plan, el proyecto siempre irá según el plan y el control no servirá para nada. La guía de costes de la oficina de control del Congreso de Estados Unidos (GAO) llama *rubber baseline*, línea base de goma, a la que se mueve para ocultar las variaciones de coste, y pide registrar todos los cambios [@gao2020]. El capítulo [](#sec-decidir){.capitulo} trata de cuándo está justificado cambiarla.
 
 :::: {.callout-note .ejercicio #ejercicio-como-ciclo title="Ejercicio · ¿Qué paso falta?"}
 ¿Qué paso del ciclo se han saltado en cada caso?

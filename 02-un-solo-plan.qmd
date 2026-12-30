@@ -108,7 +108,7 @@ Con la tabla completa, la línea base es una suma. Se reparte el presupuesto de 
 
 Ahí están los 16.500 € de la semana 4. El último valor, 28.000 €, es el **presupuesto hasta la conclusión** (*budget at completion*, BAC), y la semana en la que se alcanza, la 9, es la **duración planificada** (PD).
 
-La línea que une los acumulados se llama **curva S** porque en muchos proyectos el ritmo es lento al principio, rápido en el centro y lento al final. La de la nave no tiene esa forma: es más empinada al principio, porque la fabricación es cara y empieza el primer día. Lo que importa de la curva es su pendiente, que dice cuánto trabajo toca cada semana.
+La línea que une los acumulados se llama **curva S** porque en muchos proyectos el ritmo es lento al principio, rápido en el centro y lento al final. ¿Y dónde está la S de la nave? Cuesta encontrarla: la fabricación es cara y empieza el primer día, así que la curva arranca con mucha pendiente. Lo que importa de la curva es su pendiente, que dice cuánto trabajo toca cada semana.
 
 Hay dos simplificaciones que conviene tener presentes. La primera: hemos repartido el presupuesto por igual, pero una actividad que compra el material al principio debería llevar más presupuesto en sus primeras semanas. La segunda: la curva S mide **trabajo, no pagos**. Si el taller cobra a 60 días, la caja irá por otro lado.
 
@@ -188,7 +188,7 @@ En los cálculos de este libro, BAC es la suma de los presupuestos de las activi
 <details>
 <summary>**Ver el resultado**</summary>
 
-El presupuesto con las dos reservas es de 28.000 + 2.800 + 1.400 = 32.200 €. Con 32.400 € se ha pasado, por 200 €, incluso contando las reservas. Frente al trabajo planificado, el exceso es de 4.400 €. Las dos frases son ciertas y describen cosas distintas: un informe debe decir de cuál habla.
+El presupuesto con las dos reservas es de 28.000 + 2.800 + 1.400 = 32.200 €. Con 32.400 € se ha pasado, por 200 €, incluso contando las reservas. Frente al trabajo planificado, el exceso es de 4.400 €. Las dos frases son ciertas. Antes de discutir un sobrecoste, pregunta con qué presupuesto se ha comparado.
 </details>
 :::
 
@@ -215,7 +215,7 @@ El presupuesto con las dos reservas es de 28.000 + 2.800 + 1.400 = 32.200 €. 
 Una línea base mala produce alarmas falsas o las esconde. Antes de aprobarla, conviene pasarle estas preguntas:
 
 - **¿Es completa?** ¿Hay algún trabajo que se vaya a pagar y no esté?
-- **¿Es ejecutable?** ¿Hay personas y máquinas para hacer a la vez lo que el plan pone a la vez? Un calendario calculado solo con precedencias no lo comprueba.
+- **¿Es ejecutable?** ¿Hay trabajos que coinciden y necesitan la misma máquina o a las mismas personas? Un calendario calculado solo con precedencias no lo comprueba.
 - **¿Es creíble?** ¿Quien hará el trabajo ha dado o aceptado las duraciones?
 - **¿Es medible?** ¿Se sabe, para cada paquete, cómo se decidirá cuánto está hecho?
 - **¿Tiene dueño?** ¿Alguien responde de cada cuenta de control?

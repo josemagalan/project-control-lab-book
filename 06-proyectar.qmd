@@ -91,6 +91,8 @@ Aquí hay dos decisiones, y a menudo se confunden. Una es el **método**: ¿mido
 
 : Seis previsiones de duración, en semanas. {#tbl-proyectar-plazo}
 
+La primera fila es la que se calcula solo con el valor ganado. Al ritmo actual es PD / SPI: como SPI = 12.000/16.500, salen 9 · 16.500/12.000 = 12,4 semanas. Aquí se parece a las otras, pero hereda el defecto del SPI: en un proyecto que se alarga, cerca del final promete de más.
+
 ::: {.callout-tip .ejemplo #ejemplo-proyectar-plazo title="Ejemplo reproducible · Un retraso general"}
 **Datos.** La reforma en la semana 5. El plan era de 10 semanas. Hasta ahora, todo ha ido más despacio de lo previsto.
 
@@ -114,7 +116,7 @@ En la semana 10 de un proyecto de 30, ES = 8. Calcula la duración prevista si: 
 - a) La causa ya pasó: 10 + (30 − 8) = 32 semanas.
 - b) La causa sigue: SPI(t) = 0,8 y 30 / 0,8 = 37,5 semanas.
 
-Entre una y otra hay más de cinco semanas, y los índices son idénticos.
+El permiso ya llegó. La persona que falta seguirá faltando. De ahí salen las más de cinco semanas de diferencia, con los mismos índices.
 </details>
 ::::
 
@@ -142,7 +144,7 @@ Se abre en el apartado 3. Cambia después a duración ganada.
 <details>
 <summary>**Ver el resultado**</summary>
 
-No. Con la programación ganada, las dos previsiones dan alrededor de 9,2 semanas: son muy parecidas y las dos están equivocadas. Un abanico estrecho no significa que la previsión sea buena. Significa que los dos supuestos coinciden. Con la duración ganada, el abanico va de 10,6 a 12,2 y sí contiene la duración real.
+No. Con la programación ganada, las dos previsiones dan alrededor de 9,2 semanas. Pueden quedar muy cerca una de otra y muy lejos de la fecha de entrega: un abanico estrecho solo dice que los dos supuestos coinciden. Con la duración ganada, el abanico va de 10,6 a 12,2 y sí contiene la duración real.
 </details>
 :::
 
@@ -178,7 +180,7 @@ En los ejemplos conocemos el final y podemos medir cuánto falló cada previsió
 
 : Error absoluto medio de la programación ganada en los cinco ejemplos. {#tbl-proyectar-errores}
 
-No hay un ganador. Y cinco ejemplos inventados no demuestran nada. ¿Qué dicen los estudios?
+No hay un ganador, y cinco ejemplos inventados no bastan para elegir un método. ¿Qué dicen los estudios?
 
 - **Método.** @vanhoucke2009 simularon 4.100 redes y la programación ganada superó a los métodos basados en el SPI en proyectos adelantados y retrasados. Los tres métodos fallan más cuanto más ramas paralelas tiene la red.
 - **Factor.** @barrientos2021 compararon 27 métodos sobre otras 4.100 redes simuladas, y destacan uno que supone que lo que falta va según el plan, con una variante de la programación ganada. También avisan de que casi todos fallan mucho hasta la mitad del proyecto. Simular no es ejecutar: en una simulación, las causas de los retrasos suelen ser independientes entre actividades, y en un proyecto real pueden ser las mismas.

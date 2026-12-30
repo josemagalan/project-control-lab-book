@@ -32,7 +32,7 @@ $$
 
 La lectura es directa: **vamos una semana por detrás**, y cada semana de trabajo ha rendido como 0,75 semanas del plan.
 
-Casi nunca el valor ganado coincide con el final exacto de una semana del plan. Entonces se interpola. En la semana 5, EV = 16.200 €. El plan preveía 12.000 € en la semana 3 y 16.500 € en la 4, así que ES está entre las dos:
+¿Y si el plan alcanzaba ese valor a mitad de semana? Es lo habitual, y entonces se interpola. En la semana 5, EV = 16.200 €. El plan preveía 12.000 € en la semana 3 y 16.500 € en la 4, así que ES está entre las dos:
 
 $$
 ES = 3 + \frac{16.200 - 12.000}{16.500 - 12.000} = 3 + 0{,}93 = 3{,}93
@@ -64,7 +64,7 @@ ES = 4 + (17.750 − 17.000) / 5.000 = 4,15 días. SV(t) = −0,85 días. SPI(t)
 
 ## Lo que arregla [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-tiempo-arregla}
 
-La reforma terminó tres semanas tarde con SPI = 1. Con la programación ganada, el final es otro:
+La reforma terminó tres semanas tarde con SPI = 1. La programación ganada sí refleja el retraso:
 
 | Semana | 4 | 6 | 8 | 10 | 12 | 13 |
 |:---|--:|--:|--:|--:|--:|--:|
@@ -152,7 +152,7 @@ El procedimiento es el mismo, con semanas de actividad en lugar de euros:
 3. **ED(t)**: el momento en el que el plan preveía esa duración ganada. Se busca en la curva, igual que ES.
 4. **DPI** = ED(t) / AT, el índice de rendimiento de la duración.
 
-Para la nave industrial en la semana 6, el plan preveía 19 semanas de actividad. Se han ganado:
+Para la nave industrial en la semana 6, el plan preveía 19 semanas de actividad. ¿Cómo caben 19 en seis? Hay varios trabajos en marcha a la vez, y se suman las semanas de todos ellos. Se han ganado:
 
 $$
 TED = 8 \cdot 75\,\% + 3 \cdot 100\,\% + 5 \cdot 57{,}1\,\% + 4 \cdot 20\,\% = 12{,}66
@@ -266,7 +266,7 @@ TED = 1,4 + 1,6 + 2,8 + 0 + 2 = 7,8. ED(t) = 3 + (7,8 − 5) / 3 = 3,93 y DPI = 
 
 : Una guía rápida. {#tbl-tiempo-eleccion}
 
-Lo más informativo no es elegir uno, sino **comparar**. Si SPI(t) y DPI coinciden, el retraso está repartido. Si SPI(t) es bueno y DPI malo, van tarde las actividades baratas. Si ocurre lo contrario, van tarde las caras y cortas. Una diferencia grande es una razón para bajar al detalle.
+Lo más informativo no es elegir uno, sino **comparar**. Si SPI(t) y DPI se parecen, pesar por dinero o por duración da la misma lectura, pero eso no dice qué actividades van tarde. Si SPI(t) es bueno y DPI malo, el retraso suele estar en actividades largas y baratas. Si ocurre lo contrario, en actividades caras y cortas. Son pistas, no pruebas: una diferencia grande es una razón para bajar al detalle.
 
 Los tres comparten un límite: dependen de cómo se midió el avance (capítulo [](#sec-medir){.capitulo}) y de la línea base (capítulo [](#sec-plan){.capitulo}). Un cálculo más elaborado no arregla un dato malo.
 
@@ -285,12 +285,12 @@ Ha bajado a 0,80. El DPI es 0,76 y casi no se ha movido desde el principio. El S
 :::
 
 :::: {.callout-note .ejercicio #ejercicio-tiempo-eleccion title="Ejercicio · Interpreta la diferencia"}
-En la semana 8 de un proyecto, SPI(t) = 0,82 y DPI = 0,98. ¿Qué tipo de actividades van tarde? ¿Qué mirarías después?
+En la semana 8 de un proyecto, SPI(t) = 0,82 y DPI = 0,98. ¿Qué tipo de actividades irán tarde? ¿Qué mirarías después?
 
 <details>
 <summary>**Ver la solución**</summary>
 
-Van tarde actividades caras que pesan poco en duración, es decir, caras y cortas: por ejemplo, el montaje de un equipo. Lo siguiente es ver si están en el camino crítico y si el dinero no ganado se debe a que no se han hecho o a que falta aceptarlas.
+Lo más probable es que vayan tarde actividades caras que pesan poco en duración, es decir, caras y cortas: por ejemplo, el montaje de un equipo. Se confirma en la tabla de actividades. Lo siguiente es ver si están en el camino crítico y si el dinero no ganado se debe a que no se han hecho o a que falta aceptarlas.
 </details>
 ::::
 
