@@ -10,7 +10,8 @@ El código del repositorio (guiones de `figuras/`, `filtros/`, `comprobaciones/`
 
 Quedan fuera de estas licencias y conservan la suya:
 
+- las fotografías de otros autores, de dominio público, con su autoría y su licencia en `figuras/imagenes.md`;
 - KaTeX (MIT, `vendor/katex/LICENSE`) y el estilo APA de CSL (CC BY-SA 3.0, `vendor/csl/LEEME.md`);
 - el portal de control integrado de proyectos, que indica su licencia y autoría en su repositorio.
 
-The book's text, original figures and exercises are licensed under CC BY 4.0; the repository's code, under the MIT license. KaTeX, the CSL style and the linked portal keep their own licenses.
+The book's text, original figures and exercises are licensed under CC BY 4.0; the repository's code, under the MIT license. Third-party photographs (see `figuras/imagenes.md`), KaTeX, the CSL style and the linked portal keep their own licenses.

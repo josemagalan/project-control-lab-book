@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="390" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<line x1="190.0" y1="40.0" x2="190.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<line x1="217.0" y1="40.0" x2="217.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="203.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">1</text>
+<line x1="244.0" y1="40.0" x2="244.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="230.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">2</text>
+<line x1="271.0" y1="40.0" x2="271.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="257.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">3</text>
+<line x1="298.0" y1="40.0" x2="298.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="284.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">4</text>
+<line x1="325.0" y1="40.0" x2="325.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="311.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">5</text>
+<line x1="352.0" y1="40.0" x2="352.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="338.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">6</text>
+<line x1="379.0" y1="40.0" x2="379.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="365.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">7</text>
+<line x1="406.0" y1="40.0" x2="406.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="392.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">8</text>
+<line x1="433.0" y1="40.0" x2="433.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="419.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">9</text>
+<line x1="460.0" y1="40.0" x2="460.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="446.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">10</text>
+<line x1="487.0" y1="40.0" x2="487.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="473.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">11</text>
+<line x1="514.0" y1="40.0" x2="514.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="500.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">12</text>
+<line x1="541.0" y1="40.0" x2="541.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="527.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">13</text>
+<line x1="568.0" y1="40.0" x2="568.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="554.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">14</text>
+<line x1="595.0" y1="40.0" x2="595.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="581.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">15</text>
+<line x1="622.0" y1="40.0" x2="622.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="608.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">16</text>
+<line x1="649.0" y1="40.0" x2="649.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="635.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">17</text>
+<line x1="676.0" y1="40.0" x2="676.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="662.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">18</text>
+<line x1="703.0" y1="40.0" x2="703.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="689.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">19</text>
+<line x1="730.0" y1="40.0" x2="730.0" y2="341.0" stroke="#e6e4de" stroke-width="1" />
+<text x="716.5" y="358.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">20</text>
+<text x="180.0" y="358.0" font-size="12.5" fill="#5c5c63" text-anchor="end" font-weight="400">Día</text>
+<text x="180.0" y="61.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="600">A · Materiales de X e Y</text>
+<rect x="190" y="46" width="81" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<rect x="190.0" y="56.0" width="108.0" height="11.0" fill="#c23b36" />
+<text x="180.0" y="88.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="400">B · Puesta a punto</text>
+<rect x="190" y="73" width="27" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<rect x="190.0" y="83.0" width="27.0" height="11.0" fill="#7d8ea3" />
+<text x="180.0" y="115.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="400">C · Materiales de Z</text>
+<rect x="190" y="100" width="54" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<rect x="190.0" y="110.0" width="54.0" height="11.0" fill="#7d8ea3" />
+<text x="180.0" y="142.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="600">D · Fabricar Y</text>
+<rect x="271" y="127" width="189" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<rect x="298.0" y="137.0" width="216.0" height="11.0" fill="#c23b36" />
+<text x="180.0" y="169.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="400">E · Fabricar Z</text>
+<rect x="244" y="154" width="135" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<rect x="244.0" y="164.0" width="135.0" height="11.0" fill="#7d8ea3" />
+<text x="180.0" y="196.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="400">F · Fabricar X</text>
+<rect x="271" y="181" width="162" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<rect x="298.0" y="191.0" width="243.0" height="11.0" fill="#7d8ea3" />
+<text x="180.0" y="223.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="400">G · Transportar X</text>
+<rect x="433" y="208" width="27" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<rect x="541.0" y="218.0" width="27.0" height="11.0" fill="#7d8ea3" />
+<text x="180.0" y="250.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="600">H · Ensamblar YZ</text>
+<rect x="460" y="235" width="54" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<rect x="514.0" y="245.0" width="54.0" height="11.0" fill="#c23b36" />
+<text x="180.0" y="277.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="600">I · Transportar YZ</text>
+<rect x="514" y="262" width="27" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<rect x="568.0" y="272.0" width="27.0" height="11.0" fill="#c23b36" />
+<text x="180.0" y="304.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="600">J · Ensamblar XYZ</text>
+<rect x="541" y="289" width="81" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<rect x="595.0" y="299.0" width="81.0" height="11.0" fill="#c23b36" />
+<text x="180.0" y="331.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="600">K · Envasar</text>
+<rect x="622" y="316" width="27" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<rect x="676.0" y="326.0" width="27.0" height="11.0" fill="#c23b36" />
+<line x1="325.0" y1="34.0" x2="325.0" y2="341.0" stroke="#2a78d6" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="325.0" y="28.0" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="700">día 5</text>
+<line x1="460.0" y1="34.0" x2="460.0" y2="341.0" stroke="#2a78d6" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="460.0" y="28.0" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="700">día 10</text>
+<line x1="568.0" y1="34.0" x2="568.0" y2="341.0" stroke="#2a78d6" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="568.0" y="28.0" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="700">día 14</text>
+<line x1="703.0" y1="36.0" x2="703.0" y2="341.0" stroke="#1c1c1f" stroke-width="2" />
+<line x1="730.0" y1="20.0" x2="730.0" y2="341.0" stroke="#1f8a5b" stroke-width="2.5" />
+<text x="705.0" y="30.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="700">fin: 19</text>
+<text x="754.0" y="14.0" font-size="13" fill="#1f8a5b" text-anchor="end" font-weight="700">prometido: 20</text>
+<rect x="190" y="370" width="26" height="8" fill="#fff" stroke="#5c5c63" stroke-width="1.2"/>
+<text x="224.0" y="379.0" font-size="13" fill="#1c1c1f" text-anchor="start" font-weight="400">plan</text>
+<rect x="280.0" y="368.0" width="26.0" height="11.0" fill="#c23b36" />
+<rect x="308.0" y="368.0" width="26.0" height="11.0" fill="#7d8ea3" />
+<text x="342.0" y="379.0" font-size="13" fill="#1c1c1f" text-anchor="start" font-weight="400">lo que ocurrió (en rojo, el camino crítico del plan)</text>
+</svg>

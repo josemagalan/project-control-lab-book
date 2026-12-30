@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="330" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<text x="330.0" y="26.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Para qué es</text>
+<text x="500.0" y="26.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">Quién lo usa</text>
+<rect x="190.0" y="40.0" width="280.0" height="56.0" fill="#e3b04b" rx="4"/>
+<text x="330.0" y="65.0" font-size="15" fill="#1c1c1f" text-anchor="middle" font-weight="700">Reserva de gestión</text>
+<text x="330.0" y="84.0" font-size="13" fill="#1c1c1f" text-anchor="middle" font-weight="400">lo que nadie previó</text>
+<text x="500.0" y="65.0" font-size="13.5" fill="#1c1c1f" text-anchor="start" font-weight="400">La dirección, con</text>
+<text x="500.0" y="83.0" font-size="13.5" fill="#1c1c1f" text-anchor="start" font-weight="400">autorización expresa</text>
+<rect x="190.0" y="100.0" width="280.0" height="56.0" fill="#8dbbea" rx="4"/>
+<text x="330.0" y="125.0" font-size="15" fill="#1c1c1f" text-anchor="middle" font-weight="700">Reserva para contingencias</text>
+<text x="330.0" y="144.0" font-size="13" fill="#1c1c1f" text-anchor="middle" font-weight="400">riesgos identificados</text>
+<text x="500.0" y="125.0" font-size="13.5" fill="#1c1c1f" text-anchor="start" font-weight="400">Quien dirige</text>
+<text x="500.0" y="143.0" font-size="13.5" fill="#1c1c1f" text-anchor="start" font-weight="400">el proyecto</text>
+<rect x="190.0" y="160.0" width="280.0" height="130.0" fill="#2a78d6" rx="4"/>
+<text x="330.0" y="222.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Trabajo planificado</text>
+<text x="330.0" y="241.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="400">la suma de las actividades</text>
+<text x="500.0" y="222.0" font-size="13.5" fill="#1c1c1f" text-anchor="start" font-weight="400">Quien responde de</text>
+<text x="500.0" y="240.0" font-size="13.5" fill="#1c1c1f" text-anchor="start" font-weight="400">cada cuenta de control</text>
+<path d="M178 162H168V288H178" fill="none" stroke="#2a78d6" stroke-width="2" />
+<text x="160.0" y="220.0" font-size="13" fill="#2a78d6" text-anchor="end" font-weight="600">BAC en</text>
+<text x="160.0" y="238.0" font-size="13" fill="#2a78d6" text-anchor="end" font-weight="600">este libro</text>
+<path d="M98 102H88V288H98" fill="none" stroke="#1c1c1f" stroke-width="2" />
+<text x="80.0" y="181.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="600">Línea base</text>
+<text x="80.0" y="199.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="600">según</text>
+<text x="80.0" y="217.0" font-size="13" fill="#1c1c1f" text-anchor="end" font-weight="600">el PMI</text>
+<text x="330.0" y="316.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Una petición nueva del cliente no sale de aquí: cambia el alcance y el presupuesto.</text>
+</svg>

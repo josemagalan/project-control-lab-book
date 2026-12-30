@@ -147,6 +147,10 @@ Una línea que envasa yogures también se controla: se mide, se compara y se cor
 
 Un proyecto es una iniciativa temporal, en un contexto único, que se emprende para crear valor [@pmi2025, estándar, p. 5]. Las dos palabras, *único* y *temporal*, cambian el control.
 
+Hay dos extremos. En una cadena de montaje como la de la figura -@fig-como-ford, el coche siguiente es igual que el anterior. La Ópera de Sídney no tenía anterior: en 1957 se destinaron a la obra 7 millones de dólares y se fijó el final para diciembre de 1963. Se inauguró en octubre de 1973 y costó 102 millones [@nma].
+
+![La cadena de montaje de Ford en Highland Park (Míchigan), 1913. Fotografía de la Library of Congress, [LCCN 2011661021](https://www.loc.gov/pictures/item/2011661021/){target="_blank"}, de dominio público, vía Wikimedia Commons; [procedencia](avisos.qmd#imagenes).](figuras/01-ford-1913.jpg){#fig-como-ford .foto fig-alt="Fotografía en blanco y negro de una nave con una cinta transportadora sobre la que avanzan en fila varios chasis de automóvil iguales, con ruedas, volante y depósito."}
+
 | Aspecto | Operación repetitiva | Proyecto |
 |:---|:---|:---|
 | Con qué se compara | Con miles de unidades iguales | Con un plan hecho antes de empezar |
@@ -156,6 +160,10 @@ Un proyecto es una iniciativa temporal, en un contexto único, que se emprende p
 | Qué pasa con la referencia | Es estable | Cambia si cambia el alcance |
 
 : Controlar una operación y controlar un proyecto. Es una comparación entre extremos: muchas actividades reales están en medio. {#tbl-como-fabrica}
+
+La figura -@fig-como-fabrica resume la diferencia que más pesa: en la fábrica siempre hay una unidad siguiente; en el proyecto, el margen se gasta.
+
+![Dónde se puede corregir. En la fábrica, en la unidad siguiente; en el proyecto, solo en el trabajo que falta. Figura propia, generada con `figuras/01-figuras.py`.](figuras/01-fabrica.svg){#fig-como-fabrica fig-alt="Arriba, doce unidades iguales en fila; la octava sale mal y se corrige en la novena. Abajo, tres barras del mismo proyecto: pronto, a mitad y al final. La parte hecha, que ya no se cambia, crece, y la parte en la que se puede recuperar se reduce hasta casi desaparecer."}
 
 De ahí salen tres dificultades que recorren el libro:
 
@@ -190,7 +198,9 @@ Lo primero que se pierde ya lo hemos visto: **el diagnóstico**. Ni el gasto ni 
 
 : Cuatro respuestas a un mismo retraso. Los costes de acortar son supuestos. {#tbl-como-decisiones}
 
-Ninguna recupera la semana gratis. Quien solo mira el calendario elegirá la segunda sin ver los 2.000 €. Quien solo mira el gasto elegirá la primera, o recortará el alcance sin preguntar qué pierde el cliente. Y la tercera, la más barata de las que aceleran, no sirve: la fabricación tenía holgura, así que terminarla antes no adelanta el montaje, que espera a la estructura. Para verlo hacen falta a la vez el coste, el plazo y la red de precedencias.
+![Las tres primeras respuestas, sobre el calendario. Acortar la fabricación solo alarga la espera hasta el montaje. Figura propia, generada con `figuras/01-figuras.py`.](figuras/01-decisiones.svg){#fig-como-decisiones fig-alt="Tres calendarios de la obra 2, con la cimentación terminada en la semana 4. Si se acepta el retraso, se entrega en la semana 10. Si se acorta la estructura una semana, por 2.000 euros, en la 9. Si se acorta la fabricación, por 800 euros, en la 10, porque el montaje sigue esperando a la estructura."}
+
+Ninguna recupera la semana gratis. Quien solo mira el calendario elegirá la segunda sin ver los 2.000 €. Quien solo mira el gasto elegirá la primera, o recortará el alcance sin preguntar qué pierde el cliente. Y la tercera, la más barata de las que aceleran, no sirve (figura -@fig-como-decisiones): la fabricación tenía holgura, así que terminarla antes no adelanta el montaje, que espera a la estructura. Para verlo hacen falta a la vez el coste, el plazo y la red de precedencias.
 
 **El detalle y el total cuentan historias distintas.** Un proyecto puede ir bien en conjunto y tener dentro un problema grave. Rozenes [-@rozenes2004, cap. 3] lo ilustra con un subconjunto formado por dos compras y un trabajo de integración (en miles de dólares):
 
@@ -287,7 +297,9 @@ Para seguir el recorrido básico, continúa en el capítulo [](#sec-plan){.capit
 
 ## Ampliaciones [[Para saber más]{.largo}[+]{.corto}]{.nivel .saber-mas} {#sec-como-ampliaciones}
 
-**De la fábrica al proyecto, y vuelta.** Hemos separado la fábrica del proyecto, pero la idea del valor ganado viene, según Fleming y Koppelman, de la ingeniería industrial en las fábricas, y de allí pasó a trabajos únicos, como el programa de misiles Minuteman [@fleming1994]. Sitúan su primera aparición en los proyectos en el PERT/Cost, en 1962, y la publicación por el Departamento de Defensa de los 35 criterios C/SCSC en diciembre de 1967. No todos cuentan igual el origen: Fostel [-@fostel2011] cree que el valor ganado ya se usaba en varias empresas a principios de los años cincuenta y que el PERT/Cost tuvo poco que ver, aunque reconoce que no puede probarlo.
+**De la fábrica al proyecto, y vuelta.** Hemos separado la fábrica del proyecto, pero la idea del valor ganado viene, según Fleming y Koppelman, de la ingeniería industrial en las fábricas, y de allí pasó a trabajos únicos, como el programa de misiles Minuteman [@fleming1994] (figura -@fig-como-minuteman). Sitúan su primera aparición en los proyectos en el PERT/Cost, en 1962, y la publicación por el Departamento de Defensa de los 35 criterios C/SCSC en diciembre de 1967. No todos cuentan igual el origen: Fostel [-@fostel2011] cree que el valor ganado ya se usaba en varias empresas a principios de los años cincuenta y que el PERT/Cost tuvo poco que ver, aunque reconoce que no puede probarlo.
+
+![Un misil Minuteman I en la rampa de lanzamiento, sin fecha. El programa Minuteman está en los orígenes del valor ganado, según Fleming y Koppelman. Fotografía de la Fuerza Aérea de los Estados Unidos, de dominio público, vía Wikimedia Commons; [procedencia](avisos.qmd#imagenes).](figuras/01-minuteman.jpg){#fig-como-minuteman .foto fig-alt="Fotografía en blanco y negro de un misil Minuteman I de pie junto a una torre de servicio de varios pisos; a sus pies camina una persona con casco."}
 
 **El ciclo, en detalle.** La guía de la GAO divide el proceso en trece pasos, desde definir el alcance con una estructura de desglose del trabajo hasta actualizar la línea base cuando hay cambios [@gao2020]. Es gratuita, y sus ejemplos vienen de grandes programas públicos. El ciclo de seis pasos de este capítulo es una simplificación nuestra.
 

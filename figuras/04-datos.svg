@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="360" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<rect x="40" y="16" width="180" height="84" rx="9" fill="#fff" stroke="#5c5c63" stroke-width="1.5"/>
+<text x="130.0" y="42.0" font-size="16" fill="#1c1c1f" text-anchor="middle" font-weight="700">El plan</text>
+<text x="130.0" y="64.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">qué debía</text>
+<text x="130.0" y="82.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">estar hecho</text>
+<line x1="130.0" y1="100.0" x2="130.0" y2="142.0" stroke="#5c5c63" stroke-width="2" marker-end="url(#f)"/>
+<rect x="60" y="146" width="140" height="60" rx="9" fill="#f3f2ee" stroke="#5c5c63" stroke-width="2"/>
+<text x="130.0" y="171.0" font-size="18" fill="#5c5c63" text-anchor="middle" font-weight="700">PV</text>
+<text x="130.0" y="194.0" font-size="14.5" fill="#1c1c1f" text-anchor="middle" font-weight="400">6.600 €</text>
+<rect x="290" y="16" width="180" height="84" rx="9" fill="#fff" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="380.0" y="42.0" font-size="16" fill="#1c1c1f" text-anchor="middle" font-weight="700">Los partes</text>
+<text x="380.0" y="64.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">qué está hecho,</text>
+<text x="380.0" y="82.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">valorado con el plan</text>
+<line x1="380.0" y1="100.0" x2="380.0" y2="142.0" stroke="#5c5c63" stroke-width="2" marker-end="url(#f)"/>
+<rect x="310" y="146" width="140" height="60" rx="9" fill="#e7f0fa" stroke="#2a78d6" stroke-width="2"/>
+<text x="380.0" y="171.0" font-size="18" fill="#2a78d6" text-anchor="middle" font-weight="700">EV</text>
+<text x="380.0" y="194.0" font-size="14.5" fill="#1c1c1f" text-anchor="middle" font-weight="400">3.900 €</text>
+<rect x="540" y="16" width="180" height="84" rx="9" fill="#fff" stroke="#e34948" stroke-width="1.5"/>
+<text x="630.0" y="42.0" font-size="16" fill="#1c1c1f" text-anchor="middle" font-weight="700">Los apuntes</text>
+<text x="630.0" y="64.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">qué ha costado</text>
+<text x="630.0" y="82.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">ese mismo trabajo</text>
+<line x1="630.0" y1="100.0" x2="630.0" y2="142.0" stroke="#5c5c63" stroke-width="2" marker-end="url(#f)"/>
+<rect x="560" y="146" width="140" height="60" rx="9" fill="#fdecec" stroke="#e34948" stroke-width="2"/>
+<text x="630.0" y="171.0" font-size="18" fill="#e34948" text-anchor="middle" font-weight="700">AC</text>
+<text x="630.0" y="194.0" font-size="14.5" fill="#1c1c1f" text-anchor="middle" font-weight="400">4.550 €</text>
+<path d="M130 206V256H160" fill="none" stroke="#5c5c63" stroke-width="2" marker-end="url(#f)"/>
+<path d="M380 206V256H300" fill="none" stroke="#2a78d6" stroke-width="2" marker-end="url(#fa)"/>
+<path d="M400 206V256H460" fill="none" stroke="#2a78d6" stroke-width="2" marker-end="url(#fa)"/>
+<path d="M630 206V256H602" fill="none" stroke="#5c5c63" stroke-width="2" marker-end="url(#f)"/>
+<rect x="164" y="230" width="134" height="60" rx="9" fill="#fff" stroke="#1c1c1f" stroke-width="1.5"/>
+<text x="231.0" y="254.0" font-size="13.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">SPI = EV / PV</text>
+<text x="231.0" y="279.0" font-size="18" fill="#1c1c1f" text-anchor="middle" font-weight="700">0,59</text>
+<text x="231.0" y="312.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">mucho menos de lo previsto</text>
+<rect x="464" y="230" width="134" height="60" rx="9" fill="#fff" stroke="#1c1c1f" stroke-width="1.5"/>
+<text x="531.0" y="254.0" font-size="13.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">CPI = EV / AC</text>
+<text x="531.0" y="279.0" font-size="18" fill="#1c1c1f" text-anchor="middle" font-weight="700">0,86</text>
+<text x="531.0" y="312.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">cada euro rinde 86 céntimos</text>
+<text x="380.0" y="346.0" font-size="13.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">El EV está en los dos índices: si el avance está mal medido, fallan los dos.</text>
+</svg>

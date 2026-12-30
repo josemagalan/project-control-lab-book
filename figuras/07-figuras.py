@@ -36,3 +36,35 @@ s += poli([(X(r['t']), Y(r['SPIt'])) for r in d['nave'][:9]], ROJO, 3)
 s += texto(x1 + 10, Y(sum(q[9]) / 2) + 5, 'Lo esperable', 14, AZUL, peso=600) + texto(x1 + 10, Y(d['nave'][8]['SPIt']) + 5, 'La nave', 14, ROJO, peso=600)
 guarda('07-banda', s)
 print({t: (round(a, 2), round(b, 2), round(d['nave'][t - 1]['SPIt'], 2)) for t, (a, b) in q.items()})
+
+# El colchón de Electrona: gastado frente a trabajo hecho.
+x0, x1, y0, y1 = 80, 560, 330, 40
+X = lambda v: x0 + (x1 - x0) * v / 100
+Y = lambda v: y0 - (y0 - y1) * v / 100
+s = cab(760, 390)
+s += f'<polygon points="{X(0)},{Y(0)} {X(0)},{Y(100)} {X(100)},{Y(100)}" fill="#fdecec"/>\n<polygon points="{X(0)},{Y(0)} {X(100)},{Y(0)} {X(100)},{Y(100)}" fill="#e6f4ec"/>\n'
+s += ejes(X, Y, range(0, 101, 25), range(0, 101, 25), lambda v: f'{v} %', lambda v: f'{v} %', 'Trabajo hecho', 'Colchón gastado', x0, x1, y0, y1)
+s += linea(X(0), Y(0), X(100), Y(100), SUAVE, 1.5, 'stroke-dasharray="6 4"')
+s += parrafo(X(4), Y(91), ('El colchón se gasta más', 'deprisa que se avanza'), 13.5, ROJO, peso=600) + parrafo(X(96), Y(16), ('Sobra colchón para', 'lo que queda'), 13.5, VERDE, 'end', 600)
+pts = ((24, 33.3, 'día 4', -10, -8, 'end'), (32, 66.7, 'día 5', -10, -8, 'end'), (62, 66.7, 'día 10', 0, -14, 'middle'), (83, 66.7, 'día 14', 4, 24, 'middle'))
+s += poli([(X(0), Y(0))] + [(X(a), Y(b)) for a, b, *_ in pts], TINTA, 2)
+for a, b, t, dx, dy, an in pts:
+    s += punto(X(a), Y(b), TINTA, 6) + texto(X(a) + dx, Y(b) + dy, t, 14, ancla=an, peso=700)
+s += parrafo(580, 120, ('La misma altura,', '2 días de 3, es una', 'alarma el día 5', 'y una situación', 'cómoda el 14.'), 14, TINTA)
+guarda('07-colchon', s)
+
+# Trabajar en orden: hecho frente a lo previsto en ES. Esquema sin datos.
+s = cab(760, 300); xe = 400
+s += texto(xe, 24, 'momento ES', 14, AZUL, 'middle', 700) + linea(xe, 32, xe, 238, AZUL, 2.5)
+s += texto(xe - 14, 48, 'el plan ya lo pedía', 13, SUAVE, 'end') + texto(xe + 14, 48, 'todavía no tocaba', 13, SUAVE)
+for i, (a, b, h, t, c) in enumerate(((130, 340, 340, 'hecha', SUAVE), (240, 560, 310, 'falta trabajo que tocaba', ROJO), (280, 620, 510, 'trabajo adelantado', '#b8791b'))):
+    y = 64 + i * 58
+    s += texto(20, y + 24, 'Actividad ' + str(i + 1), 14, peso=700)
+    s += rect(a, y, min(h, xe) - a, 36, '#9fc3ec')
+    if h < xe and b > xe: s += rect(h, y, xe - h, 36, '#f3a9a8')
+    if h > xe: s += rect(xe, y, h - xe, 36, '#e3b04b')
+    s += f'<rect x="{a}" y="{y}" width="{b - a}" height="36" fill="none" stroke="{TINTA}" stroke-width="1.5"/>\n'
+    s += linea(xe, y, xe, y + 36, AZUL, 2.5) + (texto(b + 10, y + 23, t, 13, c, peso=600) if i != 2 else texto(b + 10, y + 16, 'trabajo', 13, c, peso=600) + texto(b + 10, y + 32, 'adelantado', 13, c, peso=600))
+for x, c, t in ((20, '#9fc3ec', 'hecho y tocaba: esto cuenta para P'), (300, '#f3a9a8', 'tocaba y falta'), (450, '#e3b04b', 'hecho antes de tiempo')):
+    s += rect(x, 262, 16, 16, c) + texto(x + 23, 275, t, 13)
+guarda('07-orden', s)

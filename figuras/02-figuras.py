@@ -25,3 +25,19 @@ s += punto(X(4), Y(12000), ROJO, 6) + linea(X(2.65), Y(12000), X(3.93), Y(12000)
 for v in (d['early'][4], d['tarde'][4]):
     s += punto(X(4), Y(v), TINTA, 3.5) + texto(X(4) + 9, Y(v) + (14 if v < 12000 else 15), num(v) + ' €', 13)
 guarda('02-curvas', s)
+
+# Las reservas: qué cubre cada capa y quién la usa. Sin escala.
+s = cab(760, 330)
+capas = ((40, 56, '#e3b04b', TINTA, 'Reserva de gestión', 'lo que nadie previó', 'La dirección, con', 'autorización expresa'),
+         (100, 56, '#8dbbea', TINTA, 'Reserva para contingencias', 'riesgos identificados', 'Quien dirige', 'el proyecto'),
+         (160, 130, AZUL, '#fff', 'Trabajo planificado', 'la suma de las actividades', 'Quien responde de', 'cada cuenta de control'))
+s += texto(330, 26, 'Para qué es', 13, SUAVE, 'middle') + texto(500, 26, 'Quién lo usa', 13, SUAVE)
+for y, h, c, tc, t1, t2, q1, q2 in capas:
+    s += rect(190, y, 280, h, c, 'rx="4"') + texto(330, y + h / 2 - 3, t1, 15, tc, 'middle', 700) + texto(330, y + h / 2 + 16, t2, 13, tc, 'middle')
+    s += texto(500, y + h / 2 - 3, q1, 13.5) + texto(500, y + h / 2 + 15, q2, 13.5)
+def llave(x, a, b, t, c):
+    m = (a + b) / 2
+    return trazo(f'M{x + 10} {a}H{x}V{b}H{x + 10}', c, 2, '') + parrafo(x - 8, m - 9 * (len(t) - 1) + 4, t, 13, c, 'end', 600)
+s += llave(168, 162, 288, ('BAC en', 'este libro'), AZUL) + llave(88, 102, 288, ('Línea base', 'según', 'el PMI'), TINTA)
+s += texto(330, 316, 'Una petición nueva del cliente no sale de aquí: cambia el alcance y el presupuesto.', 13, SUAVE, 'middle')
+guarda('02-reservas', s)

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="240" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<text x="176.0" y="37.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="700">Trabajo que falta</text>
+<text x="176.0" y="55.0" font-size="12.5" fill="#5c5c63" text-anchor="end" font-weight="400">BAC − EV</text>
+<rect x="190.0" y="20.0" width="470.0" height="42.0" fill="#2a78d6" rx="4"/>
+<text x="204.0" y="47.0" font-size="15" fill="#fff" text-anchor="start" font-weight="700">16.000 €</text>
+<text x="176.0" y="99.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="700">Dinero que queda</text>
+<text x="176.0" y="117.0" font-size="12.5" fill="#5c5c63" text-anchor="end" font-weight="400">BAC − AC</text>
+<rect x="190.0" y="82.0" width="381.9" height="42.0" fill="#e34948" rx="4"/>
+<text x="204.0" y="109.0" font-size="15" fill="#fff" text-anchor="start" font-weight="700">13.000 €</text>
+<text x="176.0" y="175.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="700">Trabajo que compra</text>
+<text x="176.0" y="193.0" font-size="12.5" fill="#5c5c63" text-anchor="end" font-weight="400">a 0,80 € por euro</text>
+<rect x="190.0" y="158.0" width="305.5" height="42.0" fill="#e9a3a2" rx="4"/>
+<text x="204.0" y="185.0" font-size="15" fill="#1c1c1f" text-anchor="start" font-weight="700">10.400 €</text>
+<line x1="660.0" y1="14.0" x2="660.0" y2="204.0" stroke="#2a78d6" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="501.5" y1="179.0" x2="656.0" y2="179.0" stroke="#1c1c1f" stroke-width="1.5" marker-start="url(#f)" marker-end="url(#f)"/>
+<text x="577.8" y="168.0" font-size="13.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">faltarían 5.600 €</text>
+<text x="380.0" y="230.0" font-size="13.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">Para llegar, cada euro que queda tendría que hacer 1,23 € de trabajo.</text>
+</svg>

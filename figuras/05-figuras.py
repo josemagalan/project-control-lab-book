@@ -25,3 +25,22 @@ s += linea(x0, Y(1), x1, Y(1), SUAVE, 1)
 for k, c, t in (('SPI', GRIS, 'SPI: 1,00'), ('SPIt', AZUL, 'SPI(t): 0,77')):
     s += poli([(X(r['t']), Y(r[k])) for r in n], c, 3) + punto(x1, Y(n[-1][k]), c) + texto(x1 + 10, Y(n[-1][k]) + 5, t, 14, SUAVE if c == GRIS else c, peso=600)
 guarda('05-spi', s)
+
+# La nave industrial, pesada por euros y por semanas (examples.js, «decoupled»), en la semana 6.
+s = cab(760, 290)
+acts = [('Estructura y cubierta', 48000, 8, AZUL), ('Licencias', 600, 3, ROJO), ('Documentación', 800, 5, ROJO), ('Señalización', 700, 4, ROJO), ('Formación', 500, 4, ROJO), ('Entrega', 1400, 1, '#c9c7c0')]
+for y, t, k, ind, val, c in ((48, 'Si cada actividad pesa lo que cuesta', 1, 'SPI(t)', '0,97', VERDE), (176, 'Si cada actividad pesa lo que dura', 2, 'DPI', '0,74', ROJO)):
+    tot = sum(a[k] for a in acts); x = 20
+    s += texto(20, y - 12, t, 15, peso=700)
+    for a in acts:
+        w = 600 * a[k] / tot
+        s += rect(x, y, w, 50, a[3], 'stroke="#fff" stroke-width="1"')
+        if k == 2 and a[0] != 'Entrega':
+            s += texto(x + w / 2, y + 23, a[0].split(' ')[0], 12 if a[2] > 3 else 11.5, '#fff', 'middle', 600) + texto(x + w / 2, y + 40, f'{a[2]} semanas', 11.5, '#fff', 'middle')
+        elif k == 1 and a[0].startswith('Estr'):
+            s += texto(x + w / 2, y + 31, 'Estructura y cubierta: 48.000 € de 52.000', 14.5, '#fff', 'middle', 600)
+        x += w
+    s += texto(690, y + 18, ind, 14, SUAVE, 'middle', 600) + texto(690, y + 45, val, 25, c, 'middle', 700)
+s += rect(20, 258, 14, 14, AZUL) + texto(40, 270, 'va al día', 13) + rect(130, 258, 14, 14, ROJO) + texto(150, 270, 'se retrasa', 13) + rect(240, 258, 14, 14, '#c9c7c0') + texto(260, 270, 'sin empezar', 13)
+s += linea(596, 102, 611, 118, SUAVE, 1) + texto(606, 132, 'las que se retrasan: el 5 % del dinero', 13, ROJO, 'end', 600)
+guarda('05-pesos', s)

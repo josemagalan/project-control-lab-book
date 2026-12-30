@@ -62,3 +62,50 @@ def ciclo():
 for nombre, f in (('01-tres-obras', tres_obras), ('01-ciclo', ciclo)):
     with open(f'{nombre}.svg', 'w', encoding='utf-8') as fh:
         fh.write(f())
+
+from comun import cab, caja, guarda, linea, parrafo, rect, trazo  # noqa: E402
+from comun import VERDE, REJA, texto as tx  # noqa: E402
+
+
+def fabrica():
+    """Con qué se compara en una fábrica y en un proyecto, y qué margen queda."""
+    s = cab(760, 330)
+    s += tx(20, 28, 'En la fábrica', 17, peso=700) + tx(20, 48, 'cada unidad se compara con las anteriores', 13, SUAVE)
+    for i in range(12):
+        s += rect(20 + i * 60, 64, 46, 34, ROJO if i == 7 else AZUL, 'rx="5"')
+    s += tx(463, 117, 'sale mal…', 12.5, ROJO, 'middle', 600) + trazo('M446 128V138H522V104', VERDE, 2, 'marker-end="url(#f)"') + tx(534, 140, '…y se corrige en la siguiente', 12.5, VERDE, peso=600)
+    s += linea(20, 160, 740, 160, REJA, 1.5)
+    s += tx(20, 190, 'En el proyecto', 17, peso=700) + tx(20, 210, 'la única unidad se compara con un plan, y solo se corrige lo que falta', 13, SUAVE)
+    for i, f in enumerate((.25, .55, .85)):
+        y = 228 + i * 32
+        w = 560 * f
+        s += tx(20, y + 17, ('Pronto', 'A mitad', 'Al final')[i], 13, peso=600)
+        s += rect(90, y, w, 24, '#c9c7c0') + rect(90 + w, y, 560 - w, 24, '#cfe6d8')
+        s += tx(100, y + 17, 'ya no se cambia', 12.5, TINTA)
+        s += tx(90 + w + 8, y + 17, 'aquí se puede recuperar', 12.5, VERDE, peso=600) if i < 2 else tx(656, y + 17, 'casi sin margen', 12, ROJO, peso=600)
+    guarda('01-fabrica', s)
+
+
+def decisiones():
+    """La obra 2, con una semana de retraso: tres respuestas a la misma desviación."""
+    X = lambda t: 210 + 46 * t
+    s = cab(760, 400)
+    for t in range(11):
+        s += linea(X(t), 34, X(t), 372, REJA, 1) + (tx(X(t) + 23, 390, str(t + 1), 12, SUAVE, 'middle') if t < 10 else '')
+    s += tx(X(0) - 10, 390, 'Semana', 12, SUAVE, 'end') + linea(X(9), 24, X(9), 372, VERDE, 2, 'stroke-dasharray="5 4"') + tx(X(9), 18, 'entrega prevista', 12.5, VERDE, 'middle', 600)
+    casos = (('Aceptar el retraso', 'sin coste de aceleración', 5, 4, 10, ROJO), ('Acortar la estructura', '+2.000 €', 5, 3, 9, VERDE), ('Acortar la fabricación', '+800 €', 4, 4, 10, ROJO))
+    for i, (n, c, fab, est, fin, col) in enumerate(casos):
+        y = 44 + i * 112
+        s += tx(16, y + 32, n, 15, peso=700) + tx(16, y + 52, c, 13, SUAVE) + tx(16, y + 74, f'Entrega: semana {fin}', 13.5, col, peso=700)
+        def b(t0, d, yy, r, c, claro=False):
+            return rect(X(t0) + 1, yy, 46 * d - 2, 26, c, 'rx="4"') + tx(X(t0) + 23 * d, yy + 18, r, 12.5, TINTA if claro else '#fff', 'middle', 600)
+        s += b(0, 4, y + 8, 'Cimentación', '#b9342f') + b(4, est, y + 8, 'Estructura', '#b9342f') + b(4 + est, 2, y + 8, 'Montaje', '#b9342f')
+        s += b(0, fab, y + 42, 'Fabricación', '#d8d6cf', True)
+        s += trazo(f'M{X(fab)} {y + 55}H{X(4 + est) - 3}', GRIS, 1.5, 'stroke-dasharray="4 3"') + (tx((X(fab) + X(4 + est)) / 2, y + 73, 'espera a la estructura', 12, SUAVE, 'middle'))
+        if i < 2:
+            s += linea(16, y + 100, 744, y + 100, '#dddbd4', 1)
+    guarda('01-decisiones', s)
+
+
+fabrica()
+decisiones()

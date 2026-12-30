@@ -20,7 +20,18 @@ En la preparación de este libro y del portal se han usado asistentes de intelig
 
 ## Licencia {.unnumbered #licencia}
 
-El texto, las figuras propias y los ejercicios se distribuyen con la licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es){target="_blank"}: puedes copiarlos, adaptarlos y redistribuirlos, también con fines comerciales, siempre que cites la autoría. El código del repositorio tiene licencia MIT. La biblioteca KaTeX, el estilo de citas y el portal conservan su propia licencia. El detalle está en el [repositorio del libro](https://github.com/josemagalan/project-control-lab-book/blob/main/LICENSE-CONTENT.md){target="_blank"}.
+El texto, las figuras propias y los ejercicios se distribuyen con la licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es){target="_blank"}: puedes copiarlos, adaptarlos y redistribuirlos, también con fines comerciales, siempre que cites la autoría. El código del repositorio tiene licencia MIT. La biblioteca KaTeX, el estilo de citas y el portal conservan su propia licencia. Las fotografías de otros autores conservan la suya: están en la tabla siguiente. El detalle está en el [repositorio del libro](https://github.com/josemagalan/project-control-lab-book/blob/main/LICENSE-CONTENT.md){target="_blank"}.
+
+## Imágenes de otros autores {.unnumbered #imagenes}
+
+Las demás figuras del libro son propias.
+
+| Figura | Autoría y fecha | Licencia | Original en Wikimedia Commons |
+|:---|:---|:---|:---|
+| -@fig-como-ford | Autor desconocido, 1913; Library of Congress | Dominio público | [Cadena de montaje de Ford](https://commons.wikimedia.org/wiki/File:Assembly_line_at_the_Ford_Motor_Company%27s_Highland_Park_plant_LCCN2011661021.jpg){target="_blank"} |
+| -@fig-como-minuteman | Fuerza Aérea de los Estados Unidos, sin fecha | Dominio público | [Minuteman I](https://commons.wikimedia.org/wiki/File:Minuteman_I.jpg){target="_blank"} |
+
+: Fotografías que no son de los autores del libro. Se han reducido de tamaño; de la de Ford se ha quitado además el borde de la copia. {#tbl-avisos-imagenes}
 
 ## Comentarios y contacto {.unnumbered #contacto}
 

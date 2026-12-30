@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="290" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<text x="300.0" y="26.0" font-size="14.5" fill="#2a78d6" text-anchor="end" font-weight="700">Con la duración total</text>
+<text x="460.0" y="26.0" font-size="14.5" fill="#e34948" text-anchor="start" font-weight="700">Con el coste total</text>
+<text x="380.0" y="68.0" font-size="14.5" fill="#1c1c1f" text-anchor="middle" font-weight="700">Cimentación</text>
+<rect x="175.6" y="44.0" width="134.4" height="36.0" fill="#2a78d6" rx="3"/>
+<text x="167.6" y="67.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="600">0,56</text>
+<rect x="450.0" y="44.0" width="43.2" height="36.0" fill="#e34948" rx="3"/>
+<text x="501.2" y="67.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="600">0,18</text>
+<text x="380.0" y="120.0" font-size="14.5" fill="#1c1c1f" text-anchor="middle" font-weight="700">Estructura</text>
+<rect x="132.4" y="96.0" width="177.6" height="36.0" fill="#2a78d6" rx="3"/>
+<text x="124.4" y="119.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="600">0,74</text>
+<rect x="450.0" y="96.0" width="86.4" height="36.0" fill="#e34948" rx="3"/>
+<text x="544.4" y="119.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="600">0,36</text>
+<text x="380.0" y="172.0" font-size="14.5" fill="#1c1c1f" text-anchor="middle" font-weight="700">Fabricación</text>
+<rect x="307.6" y="148.0" width="2.4" height="36.0" fill="#2a78d6" rx="3"/>
+<text x="299.6" y="171.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="600">0,01</text>
+<rect x="450.0" y="148.0" width="213.6" height="36.0" fill="#e34948" rx="3"/>
+<text x="671.6" y="171.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="600">0,89</text>
+<text x="380.0" y="224.0" font-size="14.5" fill="#1c1c1f" text-anchor="middle" font-weight="700">Montaje</text>
+<rect x="221.2" y="200.0" width="88.8" height="36.0" fill="#2a78d6" rx="3"/>
+<text x="213.2" y="223.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="600">0,37</text>
+<rect x="450.0" y="200.0" width="57.6" height="36.0" fill="#e34948" rx="3"/>
+<text x="515.6" y="223.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="600">0,24</text>
+<text x="380.0" y="274.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="600">La estructura decide la fecha; la fabricación, la factura.</text>
+</svg>

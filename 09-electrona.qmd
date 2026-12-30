@@ -31,7 +31,9 @@ Electrona fabrica un equipo a partir de tres componentes, X, Y y Z. Primero ensa
 
 : El plan de Electrona. {#tbl-electrona-plan}
 
-El plan dura **17 días** y cuesta **56.000 €**. El camino crítico es A → D → H → I → J → K. La empresa ha prometido entregar el **día 20**, así que tiene un colchón de 3 días.
+El plan dura **17 días** y cuesta **56.000 €**. El camino crítico es A → D → H → I → J → K. La empresa ha prometido entregar el **día 20**, así que tiene un colchón de 3 días (figura -@fig-electrona-plan).
+
+![El plan de Electrona, con todo lo antes posible. Figura propia, generada con `figuras/09-figuras.py`.](figuras/09-plan.svg){#fig-electrona-plan fig-alt="Diagrama de barras de las once actividades. Las críticas, en rojo, forman una escalera: materiales de X e Y, fabricar Y, ensamblar YZ, transportar YZ, ensamblar XYZ y envasar, que acaba el día 17. La entrega prometida es el día 20 y entre las dos fechas hay un colchón de 3 días."}
 
 ::: {.callout-tip .ejemplo #ejemplo-electrona-plan title="Ejemplo reproducible · La línea base"}
 **Datos.** La tabla anterior, con todo lo antes posible.
@@ -179,7 +181,9 @@ PV = 49.500 €, EV = 46.500 € y AC = 50.871 €. CPI = 0,91, SPI(t) = 0,86
 
 **Decidir.** Nada que corregir. Se confirma la entrega y se comunica el sobrecoste, unos 4.400 €, un 8 %.
 
-El proyecto terminó el día 19 y costó 60.371 €. Entregó **un día antes de lo prometido y dos después de lo planificado**. Las dos cosas son ciertas, y el SPI(t) final, 17/19 = 0,89, solo cuenta la segunda.
+El proyecto terminó el día 19 y costó 60.371 €. Entregó **un día antes de lo prometido y dos después de lo planificado**. Las dos cosas son ciertas, y el SPI(t) final, 17/19 = 0,89, solo cuenta la segunda. La figura -@fig-electrona-real reúne lo que pasó.
+
+![El plan de Electrona y lo que ocurrió, con los tres controles del capítulo. Figura propia, generada con `figuras/09-figuras.py`.](figuras/09-real.svg){#fig-electrona-real fig-alt="Diagrama de barras con el plan y lo ocurrido en cada actividad. Los materiales de X e Y tardan 4 días en lugar de 3 y fabricar Y, 8 en lugar de 7, y todo lo que va detrás se mueve dos días: el proyecto acaba el 19. Fabricar X tarda 9 días en lugar de 6, pero no retrasa el final. Líneas verticales en los días 5, 10 y 14, y la fecha prometida, el 20."}
 
 ::: {.callout-tip .ejemplo #ejemplo-electrona-dia14 title="Ejemplo reproducible · Mirar atrás"}
 **Datos.** Electrona con todas sus previsiones de duración.
@@ -254,6 +258,12 @@ Escribe el informe del día 5 con el mismo formato y en menos de 120 palabras. I
 ::::
 
 ## Lo que nos llevamos {.unnumbered #resumen}
+
+La figura -@fig-electrona-controles pone los tres controles uno al lado del otro. La entrega prevista no cambió, pero en cada uno se decidió algo distinto.
+
+![Los tres controles de Electrona: qué se preveía y qué se decidió. Figura propia, generada con `figuras/09-figuras.py`.](figuras/09-controles.svg){#fig-electrona-controles fig-alt="Tres fichas sobre una línea de tiempo. Día 5: todavía parece barato; entrega el 19, coste de 56.100 a 60.100 euros; decisión, vigilar con una condición escrita. Día 10: el cliente pide un ensayo; entrega el 19, o el 21 con ensayo, coste de 58.700 a 60.400; decisión, ofrecer opciones con precio y fecha. Día 14: solo queda ensamblar; entrega el 19, coste de 60.400; decisión, confirmar la entrega y comunicar el coste."}
+
+Lo que se puede llevar a otro proyecto:
 
 - El control empieza antes que el proyecto: sin una línea base única y unas reglas de medición acordadas no hay con qué comparar.
 - Los índices dicen que algo pasa. La red y el detalle por actividades dicen dónde. La causa hay que preguntarla.

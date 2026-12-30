@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="330" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<rect x="20" y="10" width="470" height="50" rx="9" fill="#fdf3dd" stroke="#b8791b" stroke-width="1.5"/>
+<circle cx="46.0" cy="35.0" r="14" fill="#b8791b"/>
+<text x="46.0" y="40.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="72.0" y="31.0" font-size="15" fill="#1c1c1f" text-anchor="start" font-weight="700">¿Me fío del dato?</text>
+<text x="72.0" y="50.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">regla de avance, costes completos, misma línea base</text>
+<line x1="255.0" y1="60.0" x2="255.0" y2="71.0" stroke="#5c5c63" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="73" width="470" height="50" rx="9" fill="#e7f0fa" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="46.0" cy="98.0" r="14" fill="#2a78d6"/>
+<text x="46.0" y="103.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="72.0" y="94.0" font-size="15" fill="#1c1c1f" text-anchor="start" font-weight="700">¿Cuánto ha costado lo hecho?</text>
+<text x="72.0" y="113.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">CPI y CV</text>
+<line x1="255.0" y1="123.0" x2="255.0" y2="134.0" stroke="#5c5c63" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="136" width="470" height="50" rx="9" fill="#e7f0fa" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="46.0" cy="161.0" r="14" fill="#2a78d6"/>
+<text x="46.0" y="166.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="72.0" y="157.0" font-size="15" fill="#1c1c1f" text-anchor="start" font-weight="700">¿Cómo vamos de plazo?</text>
+<text x="72.0" y="176.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">SPI(t) y SV(t); a veces, DPI</text>
+<line x1="255.0" y1="186.0" x2="255.0" y2="197.0" stroke="#5c5c63" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="199" width="470" height="50" rx="9" fill="#e7f0fa" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="46.0" cy="224.0" r="14" fill="#2a78d6"/>
+<text x="46.0" y="229.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="72.0" y="220.0" font-size="15" fill="#1c1c1f" text-anchor="start" font-weight="700">¿Dónde está?</text>
+<text x="72.0" y="239.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">actividad por actividad, y en la red</text>
+<line x1="255.0" y1="249.0" x2="255.0" y2="260.0" stroke="#5c5c63" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="262" width="470" height="50" rx="9" fill="#e7f0fa" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="46.0" cy="287.0" r="14" fill="#2a78d6"/>
+<text x="46.0" y="292.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="72.0" y="283.0" font-size="15" fill="#1c1c1f" text-anchor="start" font-weight="700">¿Qué consecuencia tiene?</text>
+<text x="72.0" y="302.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">previsión y decisión</text>
+<path d="M490 35H558" fill="none" stroke="#b8791b" stroke-width="2" marker-end="url(#f)"/>
+<text x="524.0" y="28.0" font-size="13" fill="#b8791b" text-anchor="middle" font-weight="700">no</text>
+<rect x="562" y="10" width="180" height="76" rx="9" fill="#fff" stroke="#b8791b" stroke-width="1.5"/>
+<text x="652.0" y="34.0" font-size="13" fill="#1c1c1f" text-anchor="middle" font-weight="400">Primero se arregla</text>
+<text x="652.0" y="52.0" font-size="13" fill="#1c1c1f" text-anchor="middle" font-weight="400">el dato. Lo demás</text>
+<text x="652.0" y="70.0" font-size="13" fill="#1c1c1f" text-anchor="middle" font-weight="400">aún no significa nada.</text>
+<path d="M490 287H650V212" fill="none" stroke="#5c5c63" stroke-width="2" marker-end="url(#f)"/>
+<text x="650.0" y="160.0" font-size="13.5" fill="#5c5c63" text-anchor="middle" font-weight="400">Y en el siguiente</text>
+<text x="650.0" y="178.0" font-size="13.5" fill="#5c5c63" text-anchor="middle" font-weight="400">control, otra vez</text>
+<text x="650.0" y="196.0" font-size="13.5" fill="#5c5c63" text-anchor="middle" font-weight="400">desde la primera</text>
+</svg>

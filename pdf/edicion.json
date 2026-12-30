@@ -26,7 +26,7 @@
     "doi_concepto": "DOI de todas las versiones (lleva a la más reciente): {doi_concepto}.",
     "portal": "Archivo del portal: {portal}.",
     "laboratorio": "Este libro se lee junto con el Laboratorio de control de proyectos: los ejemplos y las actividades se hacen en un portal web que el PDF no contiene. Sus enlaces necesitan conexión. Versión interactiva: {site}. Fuentes: {repo}.",
-    "licencia": "Texto, figuras propias y ejercicios: licencia <a href=\"https://creativecommons.org/licenses/by/4.0/deed.es\">Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</a>. Código del repositorio: MIT. La biblioteca KaTeX, el estilo de citas y las herramientas enlazadas conservan su propia licencia; véase <a href=\"#avisos--licencia\">«Licencia»</a> en «Cómo citar, avisos y contacto». Tipografía: Noto Sans (SIL Open Font License 1.1).",
+    "licencia": "Texto, figuras propias y ejercicios: licencia <a href=\"https://creativecommons.org/licenses/by/4.0/deed.es\">Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</a>. Las fotografías de otros autores conservan su licencia, indicada en su pie. Código del repositorio: MIT. La biblioteca KaTeX, el estilo de citas y las herramientas enlazadas conservan su propia licencia; véase <a href=\"#avisos--licencia\">«Licencia»</a> en «Cómo citar, avisos y contacto». Tipografía: Noto Sans (SIL Open Font License 1.1).",
     "correspondencia": "* Autor de correspondencia. Comentarios y contacto: <a href=\"#avisos--contacto\">«Comentarios y contacto»</a>."
   },
   "adaptar": {

@@ -74,7 +74,9 @@ En el laboratorio del portal, la cimentación de la nave se retrasa una semana y
 
 : Qué se consigue al acortar cada actividad según cuándo se decide. {#tbl-decidir-acortar}
 
-Dos cosas saltan a la vista. La opción más barata, la fabricación, no sirve de nada: tiene holgura. Y **las opciones caducan**: en la semana 2 recuperar el plazo cuesta 1.500 €; en la 4, 2.000 €, y en la 8 solo queda el montaje, por 2.500 €. Una semana sin medir también tiene un precio.
+![Hasta cuándo sirve cada opción en la nave. Tres actividades recuperan la semana perdida; la fabricación, no. Figura propia, generada con `figuras/08-figuras.py`.](figuras/08-opciones.svg){#fig-decidir-opciones fig-alt="Cuatro barras sobre las semanas 1 a 9. La cimentación, por 1.500 euros, sirve hasta la semana 2. La estructura, por 2.000, hasta la 6. El montaje, por 2.500, hasta la 8. La fabricación, por 800, se puede acortar hasta la 3, pero tiene holgura y no recupera nada."}
+
+Dos cosas saltan a la vista. La opción más barata, la fabricación, no sirve de nada: tiene holgura. Y **las opciones caducan** (figura -@fig-decidir-opciones): en la semana 2 recuperar el plazo cuesta 1.500 €; en la 4, 2.000 €, y en la 8 solo queda el montaje, por 2.500 €. Una semana sin medir también tiene un precio.
 
 Al decidir, hay que mirar el efecto en las tres dimensiones. Acortar la estructura recupera el plazo, pero sube el coste previsto en 2.000 €. Y puede afectar a la calidad, que ningún índice registra.
 
@@ -134,7 +136,9 @@ Hay tres maneras de tratarlo:
 - **Aprobar el cambio.** El plan incluye el trabajo nuevo **desde hoy**. El presupuesto sube 3.000 € y la duración, una semana. El CPI y el SPI(t) no se mueven, porque lo ya hecho se sigue comparando con lo que se había prometido.
 - **Copiar la realidad en el plan.** Aprovechando el cambio, se pone como presupuesto lo que se cree que va a costar todo. Los índices valen 1. El proyecto costará y durará lo mismo. Es la **línea base de goma** del capítulo [](#sec-como){.capitulo}.
 
-Las dos últimas filas son la prueba: las tres opciones cuestan lo mismo y acaban igual de tarde. **Solo una deja ver por qué.**
+Las dos últimas filas son la prueba: las tres opciones cuestan lo mismo y acaban igual de tarde. **Solo una deja ver por qué** (figura -@fig-decidir-goma).
+
+![Tres reglas para medir el mismo coste. La regla de goma tiene las mismas marcas que la original, estiradas. Figura propia, generada con `figuras/08-figuras.py`.](figuras/08-goma.svg){#fig-decidir-goma fig-alt="Un coste final previsto de 34.000 euros medido con tres reglas. Con la original, de 28.000, sobran 6.000 y parte no es culpa del equipo. Con el cambio aprobado, la regla mide 31.000 y sobran 3.000, el sobrecoste de verdad. Copiando la realidad en el plan, la regla se estira hasta 34.000 y no sobra nada."}
 
 ::: {.callout-tip .ejemplo #ejemplo-decidir-cambio title="Ejemplo reproducible · Una puerta de carga"}
 **Datos.** La nave en la semana 4 y la petición de la puerta.

@@ -301,3 +301,12 @@ a.ampliar-figura { display: inline-block; margin: 0 0 1rem; font-size: 0.9rem; }
 
 /* Accesibilidad: en los pies de tablas y figuras, los enlaces se distinguen también por el subrayado */
 figcaption a[href], caption a[href] { text-decoration: underline !important; }
+
+img.foto { max-height: 420px; width: auto; }
+figure.foto img { max-height: 420px; width: auto; }
+
+/* En el móvil, los esquemas no se encogen hasta ser ilegibles: se desplazan de lado, como las tablas. */
+@media (max-width: 576px) {
+  .quarto-float-fig > div[aria-describedby] { overflow-x: auto; }
+  .quarto-float-fig > div[aria-describedby] img[src$=".svg"] { width: 620px; max-width: none !important; }
+}

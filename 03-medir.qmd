@@ -16,7 +16,9 @@ Al terminar el recorrido básico de este capítulo podrás:
 
 Lunes: «El programa está al 90 %». Lunes siguiente: «Al 90 %, ha salido un detalle». Tres semanas después: «Casi, al 95 %».
 
-Nadie miente. Quien informa calcula cuánto ha trabajado, no cuánto le queda, y lo que queda suele ser lo que no había visto. Mientras el avance sea una impresión, tenderá a crecer deprisa al principio y a pararse al final.
+Nadie miente. Quien informa calcula cuánto ha trabajado, no cuánto le queda, y lo que queda suele ser lo que no había visto. Mientras el avance sea una impresión, tenderá a crecer deprisa al principio y a pararse al final (figura -@fig-medir-noventa).
+
+![El 90 % que no termina nunca. Las curvas son un esquema, sin datos. Figura propia, generada con `figuras/03-figuras.py`.](figuras/03-noventa.svg){#fig-medir-noventa fig-alt="Dos curvas del avance en el tiempo. Lo que se dice sube deprisa hasta casi el 90 % y luego se queda casi plano durante la mitad del tiempo, en una zona rotulada casi terminado. Lo que hay sube en línea recta y es mucho menor. La distancia entre las dos es lo que aún nadie ha visto."}
 
 En el control integrado esto es grave, porque **el valor ganado es el presupuesto multiplicado por ese porcentaje**. El presupuesto sale del plan. El gasto sale de la contabilidad. El porcentaje sale, demasiadas veces, de una conversación. Y todos los índices del libro dependen de él.
 
@@ -60,9 +62,11 @@ La solución no es pedir sinceridad, sino acordar antes **qué se podrá comprob
 
 : Reglas para medir el avance. Las recomendaciones de duración siguen la guía de la GAO [@gao2020]. {#tbl-medir-reglas}
 
+![Cuánto valor gana un mismo paquete, hecho al 40 %, según la regla. Con el porcentaje estimado, ganaría lo que se estimara. Figura propia, generada con `figuras/03-figuras.py`.](figuras/03-reglas.svg){#fig-medir-reglas fig-alt="Cinco gráficos pequeños con el valor ganado frente al trabajo hecho. Con 0/100 no se gana nada hasta terminar. Con 25/75 y 50/50 se gana una parte al empezar y el resto al terminar. Con hitos cada 25 % la línea sube en escalones. Con medición física es una recta. Un paquete hecho al 40 % gana el 0, 25, 50, 25 y 40 %."}
+
 Las tres primeras no preguntan «¿cuánto llevas?», sino «¿has empezado?, ¿has terminado?, ¿has pasado este hito?». Son preguntas con una respuesta que otra persona puede verificar.
 
-Ninguna regla es neutral. El ejemplo siguiente aplica varias al mismo trabajo. Para aislar su efecto, el portal deja fijo el valor planificado. En un proyecto real, la regla se aplica igual al plan y al avance.
+Ninguna regla es neutral, como muestra la figura -@fig-medir-reglas. El ejemplo siguiente aplica varias al mismo trabajo. Para aislar su efecto, el portal deja fijo el valor planificado. En un proyecto real, la regla se aplica igual al plan y al avance.
 
 ::: {.callout-tip .ejemplo #ejemplo-medir-reglas title="Ejemplo reproducible · Un trabajo, varios diagnósticos"}
 **Datos.** La reforma, otra vez al final de la semana 5. Diseño (4.000 €) y demolición (2.000 €) están terminados. Instalaciones (9.000 €) va al 25 % y tabiquería (6.000 €), al 20 %. El resto no ha empezado. Gasto, 10.249 €.
@@ -116,7 +120,9 @@ Elige una regla para cada paquete y justifícala: a) recibir 40 ventanas ya fabr
 
 El coste real parece un dato firme, porque sale de la contabilidad. Pero la contabilidad y el proyecto tienen relojes distintos. La factura del taller puede llegar un mes después del trabajo, y un anticipo puede pagarse un mes antes.
 
-La regla es sencilla: **el coste real debe ser el del trabajo que se ha contado como hecho**, en la misma fecha de corte. No importa si está pagado. Importa si se ha consumido.
+La regla es sencilla: **el coste real debe ser el del trabajo que se ha contado como hecho**, en la misma fecha de corte. No importa si está pagado. Importa si se ha consumido (figura -@fig-medir-relojes).
+
+![Los relojes de la contabilidad y el del proyecto. El orden de los pasos cambia de un contrato a otro. Figura propia, generada con `figuras/03-figuras.py`.](figuras/03-relojes.svg){#fig-medir-relojes fig-alt="Línea de tiempo con cinco momentos: se firma el pedido, que es coste comprometido; se paga un anticipo, que es una salida de dinero; se hace el trabajo, resaltado, que es cuando hay coste real y valor ganado; llega la factura, que es gasto contable, y se paga el resto."}
 
 Veamos qué ocurre si no se cumple. En la obra 3, el trabajo hecho en la semana 4 vale 12.000 € y ha costado 15.000 €. Supón que faltan 3.000 € de una factura del taller que aún no ha llegado. La contabilidad dirá 12.000 €:
 
@@ -162,7 +168,9 @@ Se anotan 2.850 €, el coste del trabajo hecho. El valor ganado es 15.000 · 1
 
 Dirigir la obra, vigilarla o atender al cliente no produce una entrega. Dura lo que dura el proyecto. Se llama **esfuerzo continuo** (*level of effort*) y gana valor por el simple paso del tiempo: si se planificaron 500 € semanales de dirección, cada semana se ganan 500 €.
 
-Por definición, su valor ganado es siempre igual al planificado. **Nunca va tarde**, aunque el proyecto esté parado. El problema aparece cuando se suma al resto: tira de los índices hacia 1.
+Por definición, su valor ganado es siempre igual al planificado. **Nunca va tarde**, aunque el proyecto esté parado. El problema aparece cuando se suma al resto: tira de los índices hacia 1 (figura -@fig-medir-continuo).
+
+![Un mismo retraso, con y sin la dirección de la obra. Son 5.000 € de dirección, previstos y ganados. Los datos son inventados. Figura propia, generada con `figuras/03-figuras.py`.](figuras/03-continuo.svg){#fig-medir-continuo fig-alt="Dos comparaciones entre lo previsto y lo hecho. Solo la obra: 10.000 euros previstos y 6.000 hechos, el 60 %. La obra y la dirección sumadas: 15.000 previstos y 11.000 hechos, el 73 %. En las dos faltan los mismos 4.000 euros."}
 
 ::: {.callout-tip .ejemplo #ejemplo-medir-continuo title="Ejemplo reproducible · Un retraso diluido"}
 **Datos.** La reforma en la semana 5, a la que se añade una partida de dirección igual al 40 % del presupuesto. Se supone que cuesta justo lo previsto.

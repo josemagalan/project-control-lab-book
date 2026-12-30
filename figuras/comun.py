@@ -1,4 +1,4 @@
-"""Piezas comunes de las figuras 2 a 8. Solo biblioteca estándar."""
+"""Piezas comunes de las figuras. Solo biblioteca estándar."""
 import json
 import os
 
@@ -56,3 +56,15 @@ def ejes(X, Y, xs, ys, fx, fy, tx, ty, x0, x1, y0, y1):
 def guarda(nombre, s):
     with open(os.path.join(AQUI, nombre + '.svg'), 'w', encoding='utf-8') as f:
         f.write(s + '</svg>\n')
+
+
+def rect(x, y, w, h, c, extra=''):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>\n'
+
+
+def parrafo(x, y, lineas, tam=13, color=TINTA, ancla='start', peso=400, salto=18):
+    return ''.join(texto(x, y + i * salto, l, tam, color, ancla, peso) for i, l in enumerate(lineas))
+
+
+def trazo(d, c=SUAVE, g=2, extra='marker-end="url(#f)"'):
+    return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{g}" {extra}/>\n'

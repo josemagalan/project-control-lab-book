@@ -32,7 +32,9 @@ El **factor** es el rendimiento que suponemos para el trabajo pendiente. Los má
 
 : Tres previsiones con los mismos datos. {#tbl-proyectar-coste}
 
-Entre la primera y la última hay 11.500 €, más del 40 % del presupuesto. **Los datos son los mismos: lo que cambia es la historia que contamos sobre lo que falta.** Quien elige la fórmula sin explicar la historia está eligiendo el resultado.
+![El mismo gasto y tres historias sobre lo que falta. Las líneas de trazos no indican cuándo se gastará. Figura propia, generada con `figuras/06-figuras.py`.](figuras/06-historias.svg){#fig-proyectar-historias fig-alt="El gasto de la nave sube hasta 15.000 euros en la semana 4, que es un hecho. Desde ahí salen tres líneas de trazos, que son suposiciones: 31.000 euros si la causa ya pasó, 35.000 si lo que falta rinde como hasta ahora y 42.500 si además correr cuesta dinero. El presupuesto es 28.000."}
+
+Entre la primera y la última hay 11.500 €, más del 40 % del presupuesto (figura -@fig-proyectar-historias). **Los datos son los mismos: lo que cambia es la historia que contamos sobre lo que falta.** Quien elige la fórmula sin explicar la historia está eligiendo el resultado.
 
 Con el segundo factor, la fórmula se simplifica: EAC = BAC / CPI = 28.000 / 0,80 = 35.000 €. De cualquier EAC salen otras dos cifras útiles: lo que falta por gastar (ETC = EAC − AC) y la desviación prevista al final (VAC = BAC − EAC).
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="370" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<rect x="510.8" y="40.0" width="129.2" height="270.0" fill="#fdf1f1" />
+<line x1="80.0" y1="310.0" x2="640.0" y2="310.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="314.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0</text>
+<line x1="80.0" y1="225.6" x2="640.0" y2="225.6" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="229.6" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">10.000</text>
+<line x1="80.0" y1="141.2" x2="640.0" y2="141.2" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="145.2" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">20.000</text>
+<line x1="80.0" y1="56.9" x2="640.0" y2="56.9" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="60.9" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">30.000</text>
+<text x="80.0" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">0</text>
+<text x="123.1" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">1</text>
+<text x="166.2" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">2</text>
+<text x="209.2" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">3</text>
+<text x="252.3" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">4</text>
+<text x="295.4" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">5</text>
+<text x="338.5" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">6</text>
+<text x="381.5" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">7</text>
+<text x="424.6" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">8</text>
+<text x="467.7" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">9</text>
+<text x="510.8" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">10</text>
+<text x="553.8" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">11</text>
+<text x="596.9" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">12</text>
+<text x="640.0" y="328.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">13</text>
+<line x1="80.0" y1="310.0" x2="640.0" y2="310.0" stroke="#5c5c63" stroke-width="1" />
+<text x="360.0" y="348.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Semana</text>
+<text x="34.0" y="26.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">Euros acumulados</text>
+<polyline points="80.0,310.0 123.1,293.1 166.2,276.2 209.2,259.4 252.3,221.4 295.4,183.4 338.5,145.5 381.5,132.8 424.6,111.7 467.7,90.6 510.8,56.9 553.8,56.9 596.9,56.9 640.0,56.9" fill="none" stroke="#8a8984" stroke-width="3" stroke-linejoin="round" />
+<polyline points="80.0,310.0 123.1,298.8 166.2,287.5 209.2,276.2 252.3,259.4 295.4,230.3 338.5,201.2 381.5,172.0 424.6,142.9 467.7,132.8 510.8,118.8 553.8,104.7 596.9,90.6 640.0,56.9" fill="none" stroke="#2a78d6" stroke-width="3" stroke-linejoin="round" />
+<circle cx="510.8" cy="56.9" r="5" fill="#8a8984"/>
+<circle cx="640.0" cy="56.9" r="5" fill="#2a78d6"/>
+<text x="502.8" y="46.9" font-size="13.5" fill="#5c5c63" text-anchor="end" font-weight="600">Fin previsto: el PV se para</text>
+<text x="650.0" y="52.9" font-size="13.5" fill="#2a78d6" text-anchor="start" font-weight="700">Fin real:</text>
+<text x="650.0" y="70.9" font-size="13.5" fill="#2a78d6" text-anchor="start" font-weight="700">SPI = 1,00</text>
+<text x="278.2" y="155.6" font-size="15" fill="#5c5c63" text-anchor="end" font-weight="700">PV</text>
+<text x="398.8" y="196.9" font-size="15" fill="#2a78d6" text-anchor="start" font-weight="700">EV</text>
+<line x1="513.8" y1="280.5" x2="637.0" y2="280.5" stroke="#e34948" stroke-width="1.5" marker-start="url(#fr)" marker-end="url(#fr)"/>
+<text x="575.4" y="266.1" font-size="13.5" fill="#e34948" text-anchor="middle" font-weight="700">3 semanas tarde</text>
+</svg>

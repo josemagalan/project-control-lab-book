@@ -212,7 +212,9 @@ Si una actividad varía mucho pero el resultado no se entera, vigilarla cuesta y
 
 : Cuánto acompaña cada actividad al resultado del proyecto en la simulación. {#tbl-incertidumbre-causas}
 
-La fabricación decide el coste y no toca el plazo. La estructura decide el plazo y pesa poco en el coste. Si solo hay tiempo para una reunión semanal, la pregunta es para qué: para la fecha, con la estructura; para el dinero, con el taller.
+![Las correlaciones de la tabla, frente a frente. Figura propia, generada con `figuras/11-figuras.py`.](figuras/11-causas.svg){#fig-incertidumbre-causas fig-alt="Barras enfrentadas para las cuatro actividades de la nave. Con la duración total: cimentación 0,56, estructura 0,74, fabricación 0,01 y montaje 0,37. Con el coste total: cimentación 0,18, estructura 0,36, fabricación 0,89 y montaje 0,24."}
+
+La figura -@fig-incertidumbre-causas lo deja a la vista: la fabricación decide el coste y no toca el plazo. La estructura decide el plazo y pesa poco en el coste. Si solo hay tiempo para una reunión semanal, la pregunta es para qué: para la fecha, con la estructura; para el dinero, con el taller.
 
 Esto se sabe **antes** de empezar. Durante la ejecución interesa además lo contrario: dado el retraso de hoy, ¿quién lo ha causado? @santos2023 responden a las dos preguntas con técnicas de explicabilidad. Entrenan un modelo con las simulaciones y reparten cada previsión entre las actividades, con los llamados valores SHAP. En uno de sus ejemplos, el retraso de una actividad temprana empuja a otra a una época del año en la que cuesta mucho más avanzar. La previsión salta de 15,6 a 23,1 unidades de tiempo y el método atribuye el salto a la primera, no a la que se ve ir despacio.
 

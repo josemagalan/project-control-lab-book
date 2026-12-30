@@ -160,7 +160,9 @@ $$
 ED(t) = 4 + \frac{12{,}66 - 11}{15 - 11} = 4{,}41 \qquad\qquad DPI = \frac{4{,}41}{6} = 0{,}74
 $$
 
-Donde los índices en euros veían un 0,97, la duración ganada ve un 0,74.
+Donde los índices en euros veían un 0,97, la duración ganada ve un 0,74. La figura -@fig-tiempo-pesos muestra por qué: es el mismo proyecto, pesado de dos maneras.
+
+![La nave industrial en la semana 6, pesada por lo que cuesta y por lo que dura cada actividad. Figura propia, generada con `figuras/05-figuras.py`.](figuras/05-pesos.svg){#fig-tiempo-pesos fig-alt="Dos barras divididas en las actividades de la nave industrial. Por coste, la estructura, que va al día, ocupa casi toda la barra, y las que se retrasan, el 5 %: el SPI(t) es 0,97. Por duración, la estructura son 8 semanas de 25, y licencias, documentación, señalización y formación, que se retrasan, son 16: el DPI es 0,74."}
 
 ::: {.callout-tip .ejemplo #ejemplo-tiempo-edm title="Ejemplo reproducible · La misma semana, sin dinero"}
 **Datos.** La nave industrial en la semana 6, con la duración ganada.

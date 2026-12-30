@@ -1,5 +1,5 @@
 // Ajustes de accesibilidad sobre el HTML que genera Quarto: nombres distintos para cada navegación, el papel correcto
-// de los botones que pliegan las partes y fórmulas anchas que se desplazan con el teclado.
+// de los botones que pliegan las partes y fórmulas y figuras anchas que se desplazan con el teclado.
 (function () {
   'use strict';
   var es = (document.documentElement.lang || 'es').slice(0, 2) !== 'en';
@@ -13,11 +13,11 @@
     var previo = !!a.closest('.nav-page-previous');
     a.setAttribute('aria-label', (previo ? (es ? 'Anterior: ' : 'Previous: ') : (es ? 'Siguiente: ' : 'Next: ')) + a.textContent.replace(/\s+/g, ' ').trim());
   });
-  function formulas() {
-    document.querySelectorAll('.katex-display').forEach(function (f) {
+  function anchas() {
+    document.querySelectorAll('.katex-display, .quarto-float-fig > div[aria-describedby]').forEach(function (f) {
       if (f.scrollWidth > f.clientWidth) f.setAttribute('tabindex', '0'); else f.removeAttribute('tabindex');
     });
   }
-  window.addEventListener('load', formulas);
-  window.addEventListener('resize', formulas);
+  window.addEventListener('load', anchas);
+  window.addEventListener('resize', anchas);
 })();

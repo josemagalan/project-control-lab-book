@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="250" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<line x1="40.0" y1="120.0" x2="730.0" y2="120.0" stroke="#5c5c63" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="312" y="22" width="146" height="168" rx="9" fill="#fdecec" stroke="#e34948" stroke-width="2"/>
+<line x1="95.0" y1="78.0" x2="95.0" y2="120.0" stroke="#8a8984" stroke-width="1.5" />
+<circle cx="95.0" cy="120.0" r="6" fill="#8a8984"/>
+<text x="95.0" y="50.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="700">Se firma</text>
+<text x="95.0" y="68.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="700">el pedido</text>
+<text x="95.0" y="150.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Coste comprometido</text>
+<line x1="235.0" y1="78.0" x2="235.0" y2="120.0" stroke="#8a8984" stroke-width="1.5" />
+<circle cx="235.0" cy="120.0" r="6" fill="#8a8984"/>
+<text x="235.0" y="50.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="700">Se paga</text>
+<text x="235.0" y="68.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="700">un anticipo</text>
+<text x="235.0" y="150.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Salida de dinero</text>
+<line x1="385.0" y1="78.0" x2="385.0" y2="120.0" stroke="#e34948" stroke-width="1.5" />
+<circle cx="385.0" cy="120.0" r="9" fill="#e34948"/>
+<text x="385.0" y="50.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="700">Se hace</text>
+<text x="385.0" y="68.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="700">el trabajo</text>
+<text x="385.0" y="150.0" font-size="13" fill="#e34948" text-anchor="middle" font-weight="700">COSTE REAL (AC)</text>
+<line x1="535.0" y1="78.0" x2="535.0" y2="120.0" stroke="#8a8984" stroke-width="1.5" />
+<circle cx="535.0" cy="120.0" r="6" fill="#8a8984"/>
+<text x="535.0" y="50.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="700">Llega</text>
+<text x="535.0" y="68.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="700">la factura</text>
+<text x="535.0" y="150.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Gasto contable</text>
+<line x1="670.0" y1="78.0" x2="670.0" y2="120.0" stroke="#8a8984" stroke-width="1.5" />
+<circle cx="670.0" cy="120.0" r="6" fill="#8a8984"/>
+<text x="670.0" y="50.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="700">Se paga</text>
+<text x="670.0" y="68.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="700">el resto</text>
+<text x="670.0" y="150.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">Salida de dinero</text>
+<text x="385.0" y="172.0" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="700">y valor ganado (EV)</text>
+<text x="385.0" y="222.0" font-size="14" fill="#1c1c1f" text-anchor="middle" font-weight="600">EV y AC hablan del mismo trabajo, en la misma fecha de corte</text>
+</svg>

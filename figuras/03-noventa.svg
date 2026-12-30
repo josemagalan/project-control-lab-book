@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="350" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<line x1="80.0" y1="300.0" x2="700.0" y2="300.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="304.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">0 %</text>
+<line x1="80.0" y1="175.0" x2="700.0" y2="175.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="179.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">50 %</text>
+<line x1="80.0" y1="75.0" x2="700.0" y2="75.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="79.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">90 %</text>
+<line x1="80.0" y1="50.0" x2="700.0" y2="50.0" stroke="#e6e4de" stroke-width="1" />
+<text x="72.0" y="54.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">100 %</text>
+<line x1="80.0" y1="300.0" x2="700.0" y2="300.0" stroke="#5c5c63" stroke-width="1" />
+<text x="700.0" y="324.0" font-size="13" fill="#5c5c63" text-anchor="end" font-weight="400">Tiempo</text>
+<rect x="352.8" y="50.0" width="285.2" height="250.0" fill="#fdf1f1" />
+<line x1="80.0" y1="75.0" x2="700.0" y2="75.0" stroke="#e6e4de" stroke-width="1" />
+<polyline points="80.0,300.0 142.0,230.0 204.0,165.0 266.0,115.0 352.8,80.0 452.0,72.5 545.0,67.5 638.0,60.0 700.0,50.0" fill="none" stroke="#e34948" stroke-width="3" stroke-linejoin="round" />
+<line x1="80.0" y1="300.0" x2="700.0" y2="50.0" stroke="#2a78d6" stroke-width="3" />
+<text x="185.4" y="135.0" font-size="14.5" fill="#e34948" text-anchor="end" font-weight="700">Lo que se dice</text>
+<text x="427.2" y="205.0" font-size="14.5" fill="#2a78d6" text-anchor="start" font-weight="700">Lo que hay</text>
+<text x="495.4" y="36.0" font-size="14" fill="#e34948" text-anchor="middle" font-weight="600">«casi terminado»</text>
+<line x1="390.0" y1="167.5" x2="390.0" y2="85.0" stroke="#5c5c63" stroke-width="1.5" marker-start="url(#f)" marker-end="url(#f)"/>
+<text x="399.0" y="100.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">lo que aún</text>
+<text x="399.0" y="117.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">nadie ha visto</text>
+</svg>

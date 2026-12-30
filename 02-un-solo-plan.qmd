@@ -160,7 +160,7 @@ El taller propone empezar la fabricación una semana más tarde que en el primer
 
 ## Las reservas [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-plan-reservas}
 
-Los 28.000 € pagan el trabajo si todo va como se espera. Casi nunca va así. Hay dos reservas, y la diferencia entre ellas es quién las controla y para qué son:
+Los 28.000 € pagan el trabajo si todo va como se espera. Casi nunca va así. Hay dos reservas, y la diferencia entre ellas es quién las controla y para qué son (figura -@fig-plan-reservas):
 
 | Aspecto | Reserva para contingencias | Reserva de gestión |
 |:---|:---|:---|
@@ -169,6 +169,8 @@ Los 28.000 € pagan el trabajo si todo va como se espera. Casi nunca va así. 
 | ¿Está en la línea base? | Sí, según la guía del PMI | No |
 
 : Las dos reservas. {#tbl-plan-reservas}
+
+![Las capas del presupuesto: qué cubre cada una y quién la usa. No está a escala. Figura propia, generada con `figuras/02-figuras.py`.](figuras/02-reservas.svg){#fig-plan-reservas fig-alt="Tres capas apiladas. Abajo, el trabajo planificado, que es la suma de las actividades y el BAC de este libro. Encima, la reserva para contingencias, para riesgos identificados, que usa quien dirige el proyecto; con ella se completa la línea base según el PMI. Arriba, la reserva de gestión, para lo que nadie previó, que usa la dirección con autorización expresa."}
 
 La guía del PMI incluye la reserva para contingencias en la línea base [@pmi2025, guía, p. 60]. La de la GAO deja fuera de la línea base la reserva de gestión y advierte que no se puede usar para tapar desviaciones que ya se han producido [@gao2020]. Si se gasta en trabajo nuevo, ese trabajo entra en la línea base y el cambio queda registrado.
 

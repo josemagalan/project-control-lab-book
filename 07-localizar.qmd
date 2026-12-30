@@ -28,6 +28,8 @@ La explicación está en la red (figura -@fig-localizar-red). La cimentación, l
 
 Es la **ceguera al camino crítico**, y afecta a todos los índices de los capítulos anteriores. Ninguno sabe qué actividad espera a cuál. La duración ganada tampoco: cambia el peso de cada actividad, no su posición en la red.
 
+Pasa en obras muy grandes. El aeropuerto internacional de Denver debía abrir en octubre de 1993. El sistema automático de equipajes no funcionaba, y sin equipajes no hay aeropuerto: abrió en febrero de 1995 [@gao1995]. Mientras esperaba, perdía entre 18 y 19 millones de dólares al mes [@gao1994].
+
 ::: {.callout-tip .ejemplo #ejemplo-localizar-ceguera title="Ejemplo reproducible · ¿Cuándo salta la alarma?"}
 **Datos.** El escenario anterior: 2 semanas de retraso en la cimentación y 1 de adelanto en la fabricación.
 
@@ -125,7 +127,9 @@ Un colchón está para gastarlo. Que se use no es un fracaso. Lo que hay que pre
 
 : El colchón de Electrona. {#tbl-localizar-colchon}
 
-El momento preocupante no es el día 14, sino el **5**: con un tercio del trabajo hecho ya se han gastado dos tercios del colchón. En el 14 queda un día de colchón para muy poco trabajo, y es una situación cómoda. La misma cifra, 2 de 3, significa cosas opuestas.
+![El colchón gastado frente al trabajo hecho en Electrona. En la diagonal, los dos van a la par. Figura propia, generada con `figuras/07-figuras.py`.](figuras/07-colchon.svg){#fig-localizar-colchon fig-alt="Gráfico del colchón gastado frente al trabajo hecho, con una diagonal. El día 4, con un 24 % del trabajo, se ha gastado un 33 %. El día 5, con un 32 %, un 67 %, muy por encima de la diagonal. El día 10, con un 62 %, sigue en el 67 %, casi en la diagonal. El día 14, con un 83 %, queda por debajo."}
+
+El momento preocupante no es el día 14, sino el **5**: con un tercio del trabajo hecho ya se han gastado dos tercios del colchón. En el 14 queda un día de colchón para muy poco trabajo, y es una situación cómoda. La misma cifra, 2 de 3, significa cosas opuestas (figura -@fig-localizar-colchon).
 
 La idea viene de la cadena crítica de @goldratt1997, que coloca el margen al final del proyecto, a la vista de todos, en lugar de esconderlo dentro de cada actividad.
 
@@ -157,7 +161,9 @@ Una posibilidad: verde si se ha gastado menos colchón que trabajo hecho; ámbar
 
 ## ¿Se trabaja en el orden previsto? [[Avanzado]{.largo}[A]{.corto}]{.nivel .avanzado} {#sec-localizar-p}
 
-Hay una pista del problema sin necesidad de la red. Lipke propone comparar, actividad por actividad, el trabajo hecho con el que el plan preveía en el momento ES. Si coinciden, se está siguiendo el orden del plan. Si no, hay trabajo adelantado en unas actividades y pendiente en otras. El **factor P** es la parte que coincide [@lipke2013].
+Hay una pista del problema sin necesidad de la red. Lipke propone comparar, actividad por actividad, el trabajo hecho con el que el plan preveía en el momento ES. Si coinciden, se está siguiendo el orden del plan. Si no, hay trabajo adelantado en unas actividades y pendiente en otras. El **factor P** es la parte que coincide [@lipke2013]. La figura -@fig-localizar-orden lo dibuja.
+
+![Trabajo hecho en orden y fuera de orden. El momento ES es la fecha en la que el plan preveía el valor ganado de hoy. Es un esquema, sin datos. Figura propia, generada con `figuras/07-figuras.py`.](figuras/07-orden.svg){#fig-localizar-orden fig-alt="Tres actividades en un calendario cortado por el momento ES. La primera está hecha, como pedía el plan. A la segunda le falta trabajo que el plan ya pedía. La tercera tiene hecho todo lo que se pedía y además trabajo que todavía no tocaba. Solo cuenta para P lo hecho a la izquierda del momento ES."}
 
 En el escenario de la figura -@fig-localizar-red, en la semana 4, P = 0,86: un 14 % del valor ganado corresponde a trabajo que no tocaba todavía, mientras falta otro tanto que sí tocaba. El SPI(t) decía 1,05 y no avisaba de nada.
 

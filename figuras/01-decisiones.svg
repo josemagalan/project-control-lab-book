@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="400" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<line x1="210.0" y1="34.0" x2="210.0" y2="372.0" stroke="#e6e4de" stroke-width="1" />
+<text x="233.0" y="390.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">1</text>
+<line x1="256.0" y1="34.0" x2="256.0" y2="372.0" stroke="#e6e4de" stroke-width="1" />
+<text x="279.0" y="390.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">2</text>
+<line x1="302.0" y1="34.0" x2="302.0" y2="372.0" stroke="#e6e4de" stroke-width="1" />
+<text x="325.0" y="390.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">3</text>
+<line x1="348.0" y1="34.0" x2="348.0" y2="372.0" stroke="#e6e4de" stroke-width="1" />
+<text x="371.0" y="390.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">4</text>
+<line x1="394.0" y1="34.0" x2="394.0" y2="372.0" stroke="#e6e4de" stroke-width="1" />
+<text x="417.0" y="390.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">5</text>
+<line x1="440.0" y1="34.0" x2="440.0" y2="372.0" stroke="#e6e4de" stroke-width="1" />
+<text x="463.0" y="390.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">6</text>
+<line x1="486.0" y1="34.0" x2="486.0" y2="372.0" stroke="#e6e4de" stroke-width="1" />
+<text x="509.0" y="390.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">7</text>
+<line x1="532.0" y1="34.0" x2="532.0" y2="372.0" stroke="#e6e4de" stroke-width="1" />
+<text x="555.0" y="390.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">8</text>
+<line x1="578.0" y1="34.0" x2="578.0" y2="372.0" stroke="#e6e4de" stroke-width="1" />
+<text x="601.0" y="390.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">9</text>
+<line x1="624.0" y1="34.0" x2="624.0" y2="372.0" stroke="#e6e4de" stroke-width="1" />
+<text x="647.0" y="390.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">10</text>
+<line x1="670.0" y1="34.0" x2="670.0" y2="372.0" stroke="#e6e4de" stroke-width="1" />
+<text x="200.0" y="390.0" font-size="12" fill="#5c5c63" text-anchor="end" font-weight="400">Semana</text>
+<line x1="624.0" y1="24.0" x2="624.0" y2="372.0" stroke="#1f8a5b" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="624.0" y="18.0" font-size="12.5" fill="#1f8a5b" text-anchor="middle" font-weight="600">entrega prevista</text>
+<text x="16.0" y="76.0" font-size="15" fill="#1c1c1f" text-anchor="start" font-weight="700">Aceptar el retraso</text>
+<text x="16.0" y="96.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">sin coste de aceleración</text>
+<text x="16.0" y="118.0" font-size="13.5" fill="#e34948" text-anchor="start" font-weight="700">Entrega: semana 10</text>
+<rect x="211.0" y="52.0" width="182.0" height="26.0" fill="#b9342f" rx="4"/>
+<text x="302.0" y="70.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">Cimentación</text>
+<rect x="395.0" y="52.0" width="182.0" height="26.0" fill="#b9342f" rx="4"/>
+<text x="486.0" y="70.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">Estructura</text>
+<rect x="579.0" y="52.0" width="90.0" height="26.0" fill="#b9342f" rx="4"/>
+<text x="624.0" y="70.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">Montaje</text>
+<rect x="211.0" y="86.0" width="228.0" height="26.0" fill="#d8d6cf" rx="4"/>
+<text x="325.0" y="104.0" font-size="12.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">Fabricación</text>
+<path d="M440 99H575" fill="none" stroke="#8a8984" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="509.0" y="117.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">espera a la estructura</text>
+<line x1="16.0" y1="144.0" x2="744.0" y2="144.0" stroke="#dddbd4" stroke-width="1" />
+<text x="16.0" y="188.0" font-size="15" fill="#1c1c1f" text-anchor="start" font-weight="700">Acortar la estructura</text>
+<text x="16.0" y="208.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">+2.000 €</text>
+<text x="16.0" y="230.0" font-size="13.5" fill="#1f8a5b" text-anchor="start" font-weight="700">Entrega: semana 9</text>
+<rect x="211.0" y="164.0" width="182.0" height="26.0" fill="#b9342f" rx="4"/>
+<text x="302.0" y="182.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">Cimentación</text>
+<rect x="395.0" y="164.0" width="136.0" height="26.0" fill="#b9342f" rx="4"/>
+<text x="463.0" y="182.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">Estructura</text>
+<rect x="533.0" y="164.0" width="90.0" height="26.0" fill="#b9342f" rx="4"/>
+<text x="578.0" y="182.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">Montaje</text>
+<rect x="211.0" y="198.0" width="228.0" height="26.0" fill="#d8d6cf" rx="4"/>
+<text x="325.0" y="216.0" font-size="12.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">Fabricación</text>
+<path d="M440 211H529" fill="none" stroke="#8a8984" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="486.0" y="229.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">espera a la estructura</text>
+<line x1="16.0" y1="256.0" x2="744.0" y2="256.0" stroke="#dddbd4" stroke-width="1" />
+<text x="16.0" y="300.0" font-size="15" fill="#1c1c1f" text-anchor="start" font-weight="700">Acortar la fabricación</text>
+<text x="16.0" y="320.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">+800 €</text>
+<text x="16.0" y="342.0" font-size="13.5" fill="#e34948" text-anchor="start" font-weight="700">Entrega: semana 10</text>
+<rect x="211.0" y="276.0" width="182.0" height="26.0" fill="#b9342f" rx="4"/>
+<text x="302.0" y="294.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">Cimentación</text>
+<rect x="395.0" y="276.0" width="182.0" height="26.0" fill="#b9342f" rx="4"/>
+<text x="486.0" y="294.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">Estructura</text>
+<rect x="579.0" y="276.0" width="90.0" height="26.0" fill="#b9342f" rx="4"/>
+<text x="624.0" y="294.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">Montaje</text>
+<rect x="211.0" y="310.0" width="182.0" height="26.0" fill="#d8d6cf" rx="4"/>
+<text x="302.0" y="328.0" font-size="12.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">Fabricación</text>
+<path d="M394 323H575" fill="none" stroke="#8a8984" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="486.0" y="341.0" font-size="12" fill="#5c5c63" text-anchor="middle" font-weight="400">espera a la estructura</text>
+</svg>

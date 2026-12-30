@@ -27,7 +27,9 @@ Salvo cuando se indica un proyecto del portal, los datos son inventados para cad
 4. **¿Dónde está?** Actividad por actividad, y en la red: ¿afecta a la entrega?
 5. **¿Qué consecuencia tiene?** Previsión, comparación con lo comprometido y decisión.
 
-El orden importa. Si falla la primera respuesta, las demás sobran.
+El orden importa (figura -@fig-situaciones-preguntas). Si falla la primera respuesta, las demás sobran.
+
+![Las cinco preguntas, en orden. La primera es una puerta: si no se pasa, no se sigue. Figura propia, generada con `figuras/10-figuras.py`.](figuras/10-preguntas.svg){#fig-situaciones-preguntas fig-alt="Cinco cajas encadenadas: ¿me fío del dato?, ¿cuánto ha costado lo hecho?, ¿cómo vamos de plazo?, ¿dónde está? y ¿qué consecuencia tiene? De la primera sale una flecha con un no: primero se arregla el dato. De la última, otra que recuerda volver a empezar en el control siguiente."}
 
 ::: {.callout-tip .ejemplo #ejemplo-situaciones-orden title="Ejemplo reproducible · Un salto en el SPI"}
 **Datos.** Electrona. Entre los días 12 y 13 el SPI pasa de 0,86 a 0,93.
@@ -45,7 +47,9 @@ El plan preveía 46.500 € en el día 12 y 47.000 € en el 13: casi nada nuevo
 
 ## Un mapa de combinaciones [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-situaciones-mapa}
 
-La tabla -@tbl-situaciones-mapa cruza el coste y el plazo. La última columna es la importante: son hipótesis para comprobar, no conclusiones.
+La figura -@fig-situaciones-mapa y la tabla -@tbl-situaciones-mapa cruzan el coste y el plazo. La última columna de la tabla es la importante: son hipótesis para comprobar, no conclusiones.
+
+![El mapa de combinaciones, con las explicaciones que conviene comprobar en cada zona. Figura propia, generada con `figuras/10-figuras.py`.](figuras/10-mapa.svg){#fig-situaciones-mapa fig-alt="Plano con el plazo en horizontal y el coste en vertical. Arriba a la izquierda, barato y tarde: falta gente, esperas que no cuestan dinero o costes por anotar. Arriba a la derecha, barato y adelantado: buen rendimiento, presupuesto y plazos holgados, avance inflado o costes sin anotar. Abajo a la izquierda, caro y tarde: más difícil de lo pensado, trabajo repetido o presupuesto y plazos cortos. Abajo a la derecha, caro y adelantado: horas extra, más equipo del previsto o se adelantó lo caro. En el centro, todo cerca de 1: va bien o un problema tapa a otro."}
 
 | Coste | Plazo | Qué se sabe | Explicaciones posibles |
 |:---|:---|:---|:---|

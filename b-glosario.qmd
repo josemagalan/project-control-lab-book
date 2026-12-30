@@ -9,5 +9,5 @@ Los programas y casi toda la bibliografía están en inglés. Esta tabla da el t
 Tres avisos para leer otros textos:
 
 - La sigla **ES** es aquí la programación ganada. En los libros de redes suele ser el comienzo temprano (*earliest start*).
-- *Proyectos a la vista* llama **cronograma ganado** a la programación ganada. Es lo mismo.
+- **Cronograma ganado** es otro nombre de la programación ganada. Lo usan, por ejemplo, las versiones 1.0 y 1.1 de *Proyectos a la vista* archivadas en Zenodo. Es lo mismo.
 - **Desviación** y **variación** se usan a veces como sinónimos. En este libro, las variaciones son las restas CV, SV y SV(t).

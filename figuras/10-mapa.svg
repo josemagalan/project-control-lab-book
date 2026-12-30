@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="440" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<rect x="60.0" y="20.0" width="330.0" height="175.0" fill="#f3f2ee" rx="8"/>
+<text x="78.0" y="50.0" font-size="16.5" fill="#5c5c63" text-anchor="start" font-weight="700">Barato y tarde</text>
+<text x="78.0" y="82.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="400">Falta gente</text>
+<text x="78.0" y="104.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="400">Esperas que no cuestan dinero</text>
+<text x="78.0" y="126.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="400">Faltan costes por anotar</text>
+<rect x="410.0" y="20.0" width="330.0" height="175.0" fill="#e6f4ec" rx="8"/>
+<text x="722.0" y="50.0" font-size="16.5" fill="#1f8a5b" text-anchor="end" font-weight="700">Barato y adelantado</text>
+<text x="722.0" y="82.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="400">Buen rendimiento</text>
+<text x="722.0" y="104.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="400">Presupuesto y plazos holgados</text>
+<text x="722.0" y="126.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="400">Avance inflado o costes sin anotar</text>
+<rect x="60.0" y="215.0" width="330.0" height="175.0" fill="#fdecec" rx="8"/>
+<text x="78.0" y="289.0" font-size="16.5" fill="#e34948" text-anchor="start" font-weight="700">Caro y tarde</text>
+<text x="78.0" y="319.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="400">Más difícil de lo pensado</text>
+<text x="78.0" y="341.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="400">Trabajo repetido</text>
+<text x="78.0" y="363.0" font-size="14" fill="#1c1c1f" text-anchor="start" font-weight="400">Presupuesto y plazos cortos</text>
+<rect x="410.0" y="215.0" width="330.0" height="175.0" fill="#fdf3dd" rx="8"/>
+<text x="722.0" y="289.0" font-size="16.5" fill="#8f5d10" text-anchor="end" font-weight="700">Caro y adelantado</text>
+<text x="722.0" y="319.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="400">Horas extra</text>
+<text x="722.0" y="341.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="400">Más equipo del previsto</text>
+<text x="722.0" y="363.0" font-size="14" fill="#1c1c1f" text-anchor="end" font-weight="400">Se ha adelantado lo caro</text>
+<circle cx="400" cy="205" r="62" fill="#fff" stroke="#1c1c1f" stroke-width="1.5"/>
+<text x="400.0" y="179.0" font-size="13" fill="#1c1c1f" text-anchor="middle" font-weight="700">Todo cerca de 1</text>
+<text x="400.0" y="199.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">va bien, o un</text>
+<text x="400.0" y="216.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">problema tapa</text>
+<text x="400.0" y="233.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">a otro</text>
+<line x1="60.0" y1="410.0" x2="736.0" y2="410.0" stroke="#5c5c63" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="400.0" y="430.0" font-size="13" fill="#5c5c63" text-anchor="middle" font-weight="400">SPI(t) = 1</text>
+<text x="60.0" y="430.0" font-size="13" fill="#5c5c63" text-anchor="start" font-weight="400">tarde</text>
+<text x="740.0" y="430.0" font-size="13" fill="#5c5c63" text-anchor="end" font-weight="400">adelantado</text>
+<line x1="44.0" y1="390.0" x2="44.0" y2="22.0" stroke="#5c5c63" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="30" y="205" font-size="13" fill="#5c5c63" text-anchor="middle" transform="rotate(-90 30 205)">CPI = 1</text>
+<text x="30" y="390" font-size="13" fill="#5c5c63" transform="rotate(-90 30 390)">caro</text>
+<text x="30" y="22" font-size="13" fill="#5c5c63" text-anchor="end" transform="rotate(-90 30 22)">barato</text>
+</svg>

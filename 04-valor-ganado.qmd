@@ -127,7 +127,9 @@ $$
 TCPI = \frac{BAC - EV}{BAC - AC} = \frac{28.000 - 12.000}{28.000 - 15.000} = \frac{16.000}{13.000} = 1{,}23
 $$
 
-Queda trabajo presupuestado en 16.000 € y quedan 13.000 €. Habría que hacer 1,23 € de trabajo con cada euro, cuando hasta ahora se han hecho 0,80. Es una mejora de más del 50 %. Se puede escribir en un informe, pero hay que explicar qué va a cambiar para lograrlo.
+Queda trabajo presupuestado en 16.000 € y quedan 13.000 €. Habría que hacer 1,23 € de trabajo con cada euro, cuando hasta ahora se han hecho 0,80. Es una mejora de más del 50 % (figura -@fig-valor-tcpi). Se puede escribir en un informe, pero hay que explicar qué va a cambiar para lograrlo.
+
+![El trabajo que falta en la nave, el dinero que queda y lo que ese dinero compraría al ritmo actual. Figura propia, generada con `figuras/04-figuras.py`.](figuras/04-tcpi.svg){#fig-valor-tcpi fig-alt="Tres barras de la nave en la semana 4. Trabajo que falta, 16.000 euros. Dinero que queda, 13.000 euros. Trabajo que compra ese dinero a 0,80 euros por euro, 10.400. Faltarían 5.600 euros de trabajo."}
 
 El TCPI es la mejor vacuna contra «ya recuperaremos». Cuanto más se tarda en reconocer el problema, más sube:
 
@@ -178,7 +180,9 @@ La reforma de la oficina tenía que durar 10 semanas y duró 13. ¿Qué dice el 
 
 : El SPI de la reforma mejora mientras el proyecto acumula retraso. {#tbl-valor-defecto}
 
-El proyecto termina **tres semanas tarde con un SPI perfecto**. No es un error de cálculo. Pasada la fecha prevista, el PV se queda quieto en el BAC. El EV sigue subiendo hasta alcanzarlo, porque al final todo el trabajo se hace. El cociente acaba siempre en 1, y la SV, en 0 €.
+El proyecto termina **tres semanas tarde con un SPI perfecto**. No es un error de cálculo. Pasada la fecha prevista, el PV se queda quieto en el BAC (figura -@fig-valor-defecto). El EV sigue subiendo hasta alcanzarlo, porque al final todo el trabajo se hace. El cociente acaba siempre en 1, y la SV, en 0 €.
+
+![El valor planificado y el valor ganado de la reforma. Al final, la distancia vertical desaparece; las tres semanas, no. Figura propia, generada con `figuras/04-figuras.py`.](figuras/04-defecto.svg){#fig-valor-defecto fig-alt="Dos curvas de la reforma. El valor planificado llega a 30.000 euros en la semana 10 y se queda horizontal. El valor ganado va por debajo y lo alcanza en la semana 13, con SPI igual a 1. Entre los dos finales hay tres semanas."}
 
 El SPI falla porque responde a otra pregunta. Dice qué parte del trabajo previsto está hecha, y al terminar está hecha toda. No sabe cuándo. **Mide el plazo en dinero.** Lipke lo señaló en 2003 y propuso la solución del capítulo siguiente [@lipke2003].
 
@@ -210,7 +214,9 @@ Sobre el plazo, nada: todo proyecto terminado tiene SPI = 1. Sobre el coste, que
 
 ## De los partes y las facturas a los índices [[Básico]{.largo}[B]{.corto}]{.nivel .basico} {#sec-valor-datos}
 
-En los ejercicios, PV, EV y AC suelen venir dados. En un proyecto, no. Lo que hay es un plan, unos partes de avance y una carpeta de facturas. Esta sección recorre el camino completo con un proyecto pequeño: el cercado de una finca, al final de la semana 3.
+En los ejercicios, PV, EV y AC suelen venir dados. En un proyecto, no. Lo que hay es un plan, unos partes de avance y una carpeta de facturas. Esta sección recorre el camino completo (figura -@fig-valor-datos) con un proyecto pequeño: el cercado de una finca, al final de la semana 3.
+
+![De los papeles del proyecto a los índices, con las cifras del cercado que se calculan a continuación. Figura propia, generada con `figuras/04-figuras.py`.](figuras/04-datos.svg){#fig-valor-datos fig-alt="Esquema de arriba abajo. Del plan sale el PV, 6.600 euros. De los partes de avance, valorados con el plan, sale el EV, 3.900. De los apuntes de coste sale el AC, 4.550. El EV y el PV dan el SPI, 0,59, y el EV y el AC dan el CPI, 0,86."}
 
 **Paso 1. Del plan al PV.** Cada actividad reparte su presupuesto por igual entre sus semanas. Los presupuestos no llevan IVA.
 

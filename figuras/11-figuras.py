@@ -96,3 +96,15 @@ def corr(a, b):
     ma, mb = sum(a) / len(a), sum(b) / len(b)
     return sum((i - ma) * (j - mb) for i, j in zip(a, b)) / (sum((i - ma) ** 2 for i in a) * sum((j - mb) ** 2 for j in b)) ** .5
 for k in DUR: print(k, 'con la duración %.2f, con el coste %.2f' % (corr([q[1][k] for q in sims], T), corr([q[2][k] for q in sims], C)))
+
+# Qué actividad acompaña al plazo y cuál al coste (correlaciones de la tabla, calculadas por el portal).
+s = cab(760, 290)
+s += texto(300, 26, 'Con la duración total', 14.5, AZUL, 'end', 700) + texto(460, 26, 'Con el coste total', 14.5, ROJO, peso=700)
+for i, (n, a, b) in enumerate((('Cimentación', .56, .18), ('Estructura', .74, .36), ('Fabricación', .01, .89), ('Montaje', .37, .24))):
+    y = 44 + i * 52
+    s += texto(380, y + 24, n, 14.5, ancla='middle', peso=700)
+    for v, c, sg, x in ((a, AZUL, -1, 310), (b, ROJO, 1, 450)):
+        w = max(240 * v, 2)
+        s += rect(x - w if sg < 0 else x, y, w, 36, c, 'rx="3"') + texto(x + sg * (w + 8), y + 23, num(v, 2), 14, ancla='end' if sg < 0 else 'start', peso=600)
+s += texto(380, 274, 'La estructura decide la fecha; la fabricación, la factura.', 14, ancla='middle', peso=600)
+guarda('11-causas', s)

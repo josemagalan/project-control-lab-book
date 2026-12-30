@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" font-family="system-ui, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="760" height="270" fill="#fff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c5c63"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e34948"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<text x="16.0" y="30.0" font-size="14.5" fill="#1c1c1f" text-anchor="start" font-weight="700">La obra</text>
+<text x="92.0" y="58.0" font-size="13" fill="#5c5c63" text-anchor="end" font-weight="400">Previsto</text>
+<rect x="100.0" y="42.0" width="320.0" height="23.0" fill="#8a8984" />
+<text x="108.0" y="58.0" font-size="13" fill="#fff" text-anchor="start" font-weight="600">10.000 €</text>
+<text x="92.0" y="88.0" font-size="13" fill="#5c5c63" text-anchor="end" font-weight="400">Hecho</text>
+<rect x="100.0" y="72.0" width="192.0" height="23.0" fill="#2a78d6" />
+<text x="108.0" y="88.0" font-size="13" fill="#fff" text-anchor="start" font-weight="600">6.000 €</text>
+<text x="744.0" y="72.0" font-size="26" fill="#e34948" text-anchor="end" font-weight="700">60 %</text>
+<text x="744.0" y="92.0" font-size="12.5" fill="#5c5c63" text-anchor="end" font-weight="400">de lo previsto</text>
+<line x1="16.0" y1="124.0" x2="744.0" y2="124.0" stroke="#e6e4de" stroke-width="1.5" />
+<text x="16.0" y="152.0" font-size="14.5" fill="#1c1c1f" text-anchor="start" font-weight="700">La obra y la dirección, sumadas</text>
+<text x="92.0" y="180.0" font-size="13" fill="#5c5c63" text-anchor="end" font-weight="400">Previsto</text>
+<rect x="100.0" y="164.0" width="320.0" height="23.0" fill="#8a8984" />
+<rect x="420.0" y="164.0" width="160.0" height="23.0" fill="#e3b04b" />
+<text x="500.0" y="180.0" font-size="12.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">dirección</text>
+<text x="108.0" y="180.0" font-size="13" fill="#fff" text-anchor="start" font-weight="600">10.000 €</text>
+<text x="92.0" y="210.0" font-size="13" fill="#5c5c63" text-anchor="end" font-weight="400">Hecho</text>
+<rect x="100.0" y="194.0" width="192.0" height="23.0" fill="#2a78d6" />
+<rect x="292.0" y="194.0" width="160.0" height="23.0" fill="#e3b04b" />
+<text x="372.0" y="210.0" font-size="12.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">dirección</text>
+<text x="108.0" y="210.0" font-size="13" fill="#fff" text-anchor="start" font-weight="600">6.000 €</text>
+<text x="744.0" y="194.0" font-size="26" fill="#e34948" text-anchor="end" font-weight="700">73 %</text>
+<text x="744.0" y="214.0" font-size="12.5" fill="#5c5c63" text-anchor="end" font-weight="400">de lo previsto</text>
+<text x="380.0" y="258.0" font-size="13.5" fill="#1c1c1f" text-anchor="middle" font-weight="600">El hueco que falta mide lo mismo en los dos casos: 4.000 €</text>
+</svg>
