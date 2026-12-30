@@ -3,12 +3,15 @@ project:
   output-dir: _book
   pre-render:
     - python3 filtros/indices.py    # numera ejemplos y ejercicios (_numeracion.json)
+    - python3 filtros/glosario.py   # tabla del glosario
   post-render:
     - python3 filtros/e-ante-i.py
     - python3 filtros/busqueda.py
   resources:
     - vendor/
     - favicon.svg
+    - comentarios.js
+    - imprimir.js
 
 # Borrador en revisión: todavía sin DOI ni contador de visitas.
 book:
@@ -17,6 +20,10 @@ book:
   favicon: favicon.svg
   cover-image: figuras/portada.svg      # figuras/portada.py; misma composición que la de los otros dos libros, en terracota
   cover-image-alt: "Portada de Control a la vista. Valor ganado, programación ganada y duración ganada en un laboratorio interactivo: un panel con el avance de seis actividades en la semana 7, las curvas del plan, del valor ganado y del coste, tres fechas de final y la red con la actividad que mueve la entrega."
+  site-url: https://josemagalan.github.io/project-control-lab-book/
+  repo-url: https://github.com/josemagalan/project-control-lab-book
+  page-footer:
+    center: "Texto: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) · Código: [MIT](https://github.com/josemagalan/project-control-lab-book/blob/main/LICENSE) · [Cómo citar](avisos.qmd#como-citar) · [Comentarios y contacto](avisos.qmd#contacto) · [English edition in preparation](avisos.qmd#edicion-inglesa)"
   author:   # el equipo del portal (README de project-network-lab); con su página web y sin correos, como en el libro de algoritmos genéticos
     - name: José Manuel Galán
       orcid: 0000-0003-3360-7602
@@ -88,8 +95,10 @@ book:
     - 11-incertidumbre.qmd
   appendices:
     - a-formulas.qmd
-    - actividades.qmd
+    - b-glosario.qmd
     - b-docentes.qmd
+    - actividades.qmd
+    - avisos.qmd
 
 lang: es
 libro-version: "borrador"
@@ -121,6 +130,10 @@ format:
     css: estilos.css
     template-partials:
       - plantillas/title-metadata.html
+    include-after-body:
+      text: |
+        <script src="comentarios.js"></script>
+        <script src="imprimir.js"></script>
     html-math-method:
       method: katex
       url: "vendor/katex/"

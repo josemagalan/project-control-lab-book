@@ -1,0 +1,13 @@
+# Glosario español–inglés {#sec-glosario}
+
+Los programas y casi toda la bibliografía están en inglés. Esta tabla da el término inglés de cada concepto, su sigla y el capítulo donde se explica. Las fórmulas están en [Fórmulas y siglas](a-formulas.qmd).
+
+::: {.glosario}
+{{< include apendices/_glosario.md >}}
+:::
+
+Tres avisos para leer otros textos:
+
+- La sigla **ES** es aquí la programación ganada. En los libros de redes suele ser el comienzo temprano (*earliest start*).
+- *Proyectos a la vista* llama **cronograma ganado** a la programación ganada. Es lo mismo.
+- **Desviación** y **variación** se usan a veces como sinónimos. En este libro, las variaciones son las restas CV, SV y SV(t).

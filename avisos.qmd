@@ -1,0 +1,35 @@
+# Cómo citar, avisos y contacto {.unnumbered #sec-avisos}
+
+## Cómo citar este libro {.unnumbered #como-citar}
+
+Este libro es un **borrador en revisión**: el título es provisional y todavía no tiene DOI. Si necesitas citarlo ya, indica que es un borrador y la fecha:
+
+> Galán, J. M., Díaz-de la Fuente, S., Ahedo, V., Pereda, M., y Santos, J. I. (2026). *Control a la vista. Valor ganado, programación ganada y duración ganada en un laboratorio interactivo* [Borrador del {{< meta libro-revision >}}]. <https://josemagalan.github.io/project-control-lab-book/>
+
+Cuando se publique la versión 1.0, esta página dirá cómo citarla.
+
+## Edición en inglés {.unnumbered #edicion-inglesa}
+
+La edición en inglés está en preparación. El portal ya funciona en los dos idiomas.
+
+*An English edition is in preparation. The [interactive portal](https://josemagalan.github.io/project-control-lab/#lang=en){target="_blank"} is already available in English.*
+
+## Uso de asistentes de IA {.unnumbered #uso-ia}
+
+En la preparación de este libro y del portal se han usado asistentes de inteligencia artificial. Es un borrador que los autores están revisando.
+
+## Licencia {.unnumbered #licencia}
+
+El texto, las figuras propias y los ejercicios se distribuyen con la licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es){target="_blank"}: puedes copiarlos, adaptarlos y redistribuirlos, también con fines comerciales, siempre que cites la autoría. El código del repositorio tiene licencia MIT. La biblioteca KaTeX, el estilo de citas y el portal conservan su propia licencia. El detalle está en el [repositorio del libro](https://github.com/josemagalan/project-control-lab-book/blob/main/LICENSE-CONTENT.md){target="_blank"}.
+
+## Comentarios y contacto {.unnumbered #contacto}
+
+Nos ayuda mucho saber qué falla: una errata, un resultado que no coincide, un enlace que no funciona. Al final de cada página está el enlace **Enviar un comentario sobre esta página**. Abre un formulario de GitHub con la página y la versión del libro ya rellenas. Los comentarios enviados así son públicos.
+
+Si no tienes cuenta de GitHub, puedes escribir a cualquiera de los autores a través de su página:
+
+- [José Manuel Galán](https://sites.google.com/site/josemagalan/){target="_blank"}, Universidad de Burgos (autor de correspondencia).
+- [Silvia Díaz-de la Fuente](https://produccioncientifica.usal.es/investigadores/2300823/detalle){target="_blank"}, Universidad de Salamanca.
+- [Virginia Ahedo](https://investigacion.ubu.es/investigadores/34947/detalle){target="_blank"}, Universidad de Burgos.
+- [María Pereda](https://portalcientifico.upm.es/es/ipublic/researcher/331932){target="_blank"}, Universidad Politécnica de Madrid y Grupo Interdisciplinar de Sistemas Complejos.
+- [José Ignacio Santos](https://investigacion.ubu.es/investigadores/35543/detalle){target="_blank"}, Universidad de Burgos.

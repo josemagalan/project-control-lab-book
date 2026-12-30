@@ -6,11 +6,11 @@
 
 Libro para aprender a controlar un proyecto en marcha: cómo va, cuánto costará, cuándo terminará y qué se puede hacer. Las actividades se hacen con el portal [Control integrado de proyectos](https://josemagalan.github.io/project-control-lab/) ([repositorio](https://github.com/josemagalan/project-control-lab)). Está pensado para el grado, y sus secciones avanzadas sirven también para el máster. Continúa donde termina [*Proyectos a la vista*](https://josemagalan.github.io/project-network-lab-book/), pero puede leerse por separado.
 
-**In English.** An open textbook, in Spanish, on integrated project control: earned value, earned schedule and earned duration, from primary data to interpretation, forecasting and decisions, with activities on an interactive portal.
+**In English.** An open textbook, in Spanish, on integrated project control: earned value, earned schedule and earned duration, from primary data to interpretation, forecasting and decisions, with activities on an interactive portal. An English edition is in preparation.
 
 ## Contenido
 
-Once capítulos: diagnóstico inicial, línea base, medición del avance, valor ganado, programación y duración ganadas, previsiones, localización de problemas, decisiones, un caso completo, situaciones para interpretar y control con incertidumbre. Los apéndices reúnen fórmulas, un índice de actividades y una guía para docentes. Los proyectos y los datos de los ejemplos son inventados.
+Once capítulos: diagnóstico inicial, línea base, medición del avance, valor ganado, programación y duración ganadas, previsiones, localización de problemas, decisiones, un caso completo, situaciones para interpretar y control con incertidumbre. Los apéndices reúnen fórmulas, un glosario español–inglés, un índice de actividades y una guía para docentes. Los proyectos y los datos de los ejemplos son inventados.
 
 ## Cómo se genera
 

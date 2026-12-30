@@ -23,7 +23,7 @@ for (const name of pages) {
   if (!fs.existsSync(file)) { errors.push(`falta ${name}`); continue; }
   const { html, repeated } = read(file);
   if (repeated.length) errors.push(`${name}: identificadores duplicados: ${repeated.join(', ')}`);
-  if (/quarto-unresolved-ref|katex-error|\?@(?:sec|fig|tbl)-/.test(html)) errors.push(`${name}: referencia sin resolver`);
+  if (/quarto-unresolved-ref|>\?\?<|katex-error|\?@(?:sec|fig|tbl)-/.test(html)) errors.push(`${name}: referencia sin resolver`);
   for (const [, , raw] of html.matchAll(/<(a|img|script|link)\b[^>]*?\b(?:href|src)="([^"]+)"/g)) {
     if (/^(?:[a-z]+:|\/\/|\/)/i.test(raw)) continue;
     links++;

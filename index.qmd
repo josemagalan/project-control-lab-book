@@ -1,6 +1,6 @@
 # Cómo leer este libro {.unnumbered}
 
-**Borrador completo del 30 de diciembre de 2026.** El título es provisional. Los proyectos, los nombres y los datos de los ejemplos son inventados.
+**Borrador completo del 30 de diciembre de 2026.** El título es provisional ([cómo citarlo](avisos.qmd#como-citar)). Los proyectos, los nombres y los datos de los ejemplos son inventados.
 
 Este libro enseña a controlar un proyecto en marcha: a saber cómo va, cuánto costará, cuándo terminará y qué se puede hacer. Continúa donde termina [*Proyectos a la vista*](https://josemagalan.github.io/project-network-lab-book/), pero puede leerse sin haber leído aquel. Está pensado para estudiantes de grado.
 
@@ -28,4 +28,4 @@ Las secciones están marcadas como Básico, Avanzado o Para saber más. El recor
 | [](#sec-situaciones){.capitulo}. Interpretar situaciones | ¿Qué hay detrás de estos números? |
 | [](#sec-incertidumbre){.capitulo}. Control con incertidumbre (avanzado) | ¿Es normal esta desviación? |
 
-Con poco tiempo, lee los capítulos 1, 4, 6 y 7, y resuelve algunas situaciones del 10. Al final hay una página de fórmulas, la lista de actividades y una propuesta para clase.
+Con poco tiempo, lee los capítulos 1, 4, 6 y 7, y resuelve algunas situaciones del 10. Al final hay una página de fórmulas, un glosario español–inglés, una propuesta para clase y la lista de actividades. Si encuentras una errata, [cuéntanoslo](avisos.qmd#contacto). La edición en inglés está en preparación.

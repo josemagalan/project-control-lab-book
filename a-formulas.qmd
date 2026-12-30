@@ -7,7 +7,7 @@
 | PV | Valor planificado | Presupuesto del trabajo que debía estar hecho | BCWS, CPTP |
 | EV | Valor ganado | Presupuesto del trabajo hecho | BCWP, CPTR |
 | AC | Coste real | Lo que ha costado el trabajo hecho | ACWP, CRTR |
-| BAC | Presupuesto al finalizar | El presupuesto de todo el proyecto | |
+| BAC | Presupuesto hasta la conclusión | El presupuesto de todo el proyecto | |
 | PD | Duración planificada | La duración del plan | SAC |
 | AT | Tiempo transcurrido | La fecha de control, contada desde el comienzo | |
 | ES | Programación ganada | Cuándo preveía el plan tener hecho lo que hoy está hecho | |
@@ -65,3 +65,5 @@ Se explican en el capítulo [](#sec-incertidumbre){.capitulo}.
 - **Factor P**: parte del trabajo hecho que sigue el orden del plan.
 
 En los libros de redes, ES suele ser el comienzo temprano (*earliest start*). Aquí es siempre la programación ganada.
+
+El [glosario](#sec-glosario) da el término inglés de cada concepto.
